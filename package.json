@@ -13,7 +13,8 @@
     "development": "parcel index.html",
     "production": "parcel build dist/index.html",
     "preview": "browser-sync start --server dist --files \"dist/**/*.html,dist/css/*.css,dist/js/*.js\"",
-    "dev": "concurrently --kill-others \"npm start\" \"npm run preview\""
+    "dev": "concurrently --kill-others \"npm start\" \"npm run preview\"",
+    "build": "node scripts/build.mjs"
   },
   "author": "JG",
   "license": "ISC",
@@ -27,6 +28,7 @@
   "devDependencies": {
     "browser-sync": "^3.0.4",
     "concurrently": "^10.0.7",
+    "esbuild": "^0.28.2",
     "parcel-bundler": "^1.12.5",
     "postcss": "^8.0.9",
     "postcss-cli": "^8.0.0",

@@ -16,3 +16,4 @@ scss/_crap.scss
 dist/work/flag-beach
 dist/_not-used
 dist/*.md
+/build/
