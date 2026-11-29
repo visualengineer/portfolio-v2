@@ -11,7 +11,9 @@
     "pure": "purifycss dist/css/common-layout.css dist/index.html  --info --out dist/css/common-layout-pure.css",
     "test": "echo \"Error: no test specified\" && exit 1",
     "development": "parcel index.html",
-    "production": "parcel build dist/index.html"
+    "production": "parcel build dist/index.html",
+    "preview": "browser-sync start --server dist --files \"dist/**/*.html,dist/css/*.css,dist/js/*.js\"",
+    "dev": "concurrently --kill-others \"npm start\" \"npm run preview\""
   },
   "author": "JG",
   "license": "ISC",
@@ -21,8 +23,10 @@
     "sass": "^1.26.5",
     "terser": "^5.15.1",
     "uglify-js": "^3.10.4"
-  },  
+  },
   "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "concurrently": "^10.0.7",
     "parcel-bundler": "^1.12.5",
     "postcss": "^8.0.9",
     "postcss-cli": "^8.0.0",
