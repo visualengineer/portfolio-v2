@@ -1,9 +1,7 @@
 @use '../colors';
 @import '../mixins';
 
-
 /////// START
-
 
 @mixin flex-center {
   display: flex;
@@ -69,7 +67,7 @@
   img {
     width: 100%;
     height: 100%;
-      object-fit: cover;
+    object-fit: cover;
   }
 }
 
@@ -104,9 +102,6 @@ btn-nav {
   //transition-timing-function: ease-in;
 }
 
-
-
-
 //animation
 
 @keyframes yeah {
@@ -114,13 +109,7 @@ btn-nav {
   to {opacity: 1}
 }
 
-
 /// ///// END
-
-
-
-
-
 
 .wrapper {
   margin-right: auto;
@@ -198,7 +187,6 @@ btn-nav {
   margin-bottom: 10px; /* add a margin to the bottom of the selected row to decrease the gap with the following row */
 }
 
-
 .masonry-item {
   //grid-column-end: -1;
   max-width: 580px; //added oct 2022 to cater for images @2x
@@ -260,9 +248,6 @@ btn-nav {
   transition-duration: 150ms;
 }
 
-
-
-
 @keyframes fadeInNew {
   0% {
     opacity: 0;
@@ -294,10 +279,10 @@ btn-nav {
 }
 
 .masonry-item a:hover:after {
-    transition: opacity 0.2s;
-    transition-delay: 0.1s;
-    //animation: .75s fadeInNew ease-out forwards;
-    transition-timing-function: cubic-bezier(.78,.22,1,.99);
+  transition: opacity 0.2s;
+  transition-delay: 0.1s;
+  //animation: .75s fadeInNew ease-out forwards;
+  transition-timing-function: cubic-bezier(.78,.22,1,.99);
     opacity:1;
 } 
 /*
@@ -314,17 +299,17 @@ btn-nav {
 .masonry-item a:after, .masonry-item a:hover:after {
   content:url('../../img/icons/roll-arrow-2.svg');
   transform: scale(0.75);
-    top: 0;
-    left: 0;
+  top: 0;
+  left: 0;
     width:100%;
     height:calc(100% - 2.25rem);
     display:flex;
-    align-items:center;
-    justify-content:center;
-    //background: url('data:image/svg+xml,<svg width="209" height="209" viewBox="0 0 209 209" fill="none" xmlns="http://www.w3.org/2000/svg"><circle opacity="0.77" cx="104.5" cy="104.5" r="104.5" fill="#2C06FF"/><path d="M98.7838 63L138.316 102.532C139.561 103.778 139.561 105.645 138.316 106.89L98.7838 146.423M138.979 104.699L53.9994 104.699" stroke="#EFEFEF" stroke-width="6.22557" stroke-miterlimit="10"/></svg>') no-repeat 0px 0px;
-    //background: rgba(colors.$text-highlight, .4);
-    position:absolute;
-    margin: auto;
+  align-items:center;
+  justify-content:center;
+  //background: url('data:image/svg+xml,<svg width="209" height="209" viewBox="0 0 209 209" fill="none" xmlns="http://www.w3.org/2000/svg"><circle opacity="0.77" cx="104.5" cy="104.5" r="104.5" fill="#2C06FF"/><path d="M98.7838 63L138.316 102.532C139.561 103.778 139.561 105.645 138.316 106.89L98.7838 146.423M138.979 104.699L53.9994 104.699" stroke="#EFEFEF" stroke-width="6.22557" stroke-miterlimit="10"/></svg>') no-repeat 0px 0px;
+  //background: rgba(colors.$text-highlight, .4);
+  position:absolute;
+  margin: auto;
 } 
 
 .masonry-item a,
@@ -458,7 +443,6 @@ btn-nav {
   }
 }
 
-
 .quotemark {
   transform: rotate(180deg);
   bottom: 0px;
@@ -490,8 +474,6 @@ btn-nav {
     mask: var(--quote) no-repeat 0px 0px;
   }
 }
-
-
 
 ///////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////
@@ -525,7 +507,4 @@ btn-nav {
     padding: 6rem 0 0;
   }
 }
-
-
-
 

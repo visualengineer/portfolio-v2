@@ -30,18 +30,7 @@
       }
  }
 
-      
     </style>
-    <!-- Google tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body class="work-item">
@@ -50,15 +39,21 @@
         <a href="../../index.html"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <a href="../../index.html">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <a href="../../index.html">Work</a>
+        </div>
+        <div class="about">
+          <a href="../../about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <a href="../../pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="../../feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <a href="../../about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <a href="../../pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
     <main class="wrapper">
       
@@ -68,8 +63,6 @@
           The goal of the patients iOS and Android apps, along with the web-based 'doctor's dashboard', was to improve relationships and responsiveness between doctors and patients. Patients can log their symptoms daily, giving doctors instant, comprehensive insight into their wellbeing. This helps doctors prioritise effectively.
         </h2>
         
-
-
         <div class="tags">
           <a data-filter=".ap" href="#jumper" class="disc-btn">iOS & Android app design</a><a href="#0" class="disc-btn">Brand</a><a data-filter=".ux" href="#jumper" class="disc-btn" title="User Experience and User Interface">UI/UX</a><a href="#0" class="disc-btn">Information architecture</a>
         </div>
@@ -136,46 +129,35 @@
       <!--
         <div class="col-4-of-4"><img src="../../img/clients/prominet/screenshot-intro.png" alt="App screenshot - introduction and reassurance" title="App screenshot - introduction and reassurance" /></div>-->
 
-      
-
-
-        <picture class="fade-in">
-          <source media="(max-width:1000px)" srcset="../../img/clients/prominet/rough-1000.png" />
-          <source media="(min-width:1000px)" srcset="../../img/clients/prominet/rough-1920.png" />
-          <img src="../../img/clients/prominet/rough-1920.png" loading="lazy" decoding="async" alt="Rough workings for the app UI" title="Rough workings for the app UI" />
-        </picture>
+      <picture class="fade-in">
+        <source media="(max-width:1000px)" srcset="../../img/clients/prominet/rough-1000.png" />
+        <source media="(min-width:1000px)" srcset="../../img/clients/prominet/rough-1920.png" />
+        <img src="../../img/clients/prominet/rough-1920.png" loading="lazy" decoding="async" alt="Rough workings for the app UI" title="Rough workings for the app UI" />
+      </picture>
 
       <div class="panel-text"><h2>An example of a 'during project' ideation process into harmonizing colour, iconography and typography together. The outcome was a solid direction to implement across the app.</h2></div>
-
-
 
       <div class="color-wrap" style="background-color: rgb(1, 39, 110)">
         <div class="static-trio">
           <div class="col-full-wdith">
                      
-            
-
             <div class="player fade-in">
               <video class="player-video" src="../../video/prominet-doctors-portal.mp4#t=0.001" playsinline></video>
-                <div class="player-controls">
-                  <div class="play-btn">
-                    <button class="player-btn toggle-play noHighlights" title="Toggle Play">
-                      <svg class="" width="45" height="45" viewBox="0 0 45 45">
-                        <title>play</title>
-                        <path d="M36.77,23.42,12.36,37.48V9.37Z"></path>
-                      </svg>
-                    </button>
-                  </div>
+              <div class="player-controls">
+                <div class="play-btn">
+                  <button class="player-btn toggle-play noHighlights" title="Toggle Play">
+                    <svg class="" width="45" height="45" viewBox="0 0 45 45">
+                      <title>play</title>
+                      <path d="M36.77,23.42,12.36,37.48V9.37Z"></path>
+                    </svg>
+                  </button>
                 </div>
+              </div>
             </div>   
-
-
 
           </div>
         </div>
       </div>
-
-
 
       <div class="panel-text"><h2>This video shows the Prominet doctors portal; how they would monitor patients during cancer treatment and how they can get instant insight into patients symptoms. Also shown are various other options such as adding cancer types, treatments, doctors and viewing patient information at a glance and in granularity.</h2></div>
 
@@ -183,7 +165,7 @@
         <h3>Project navigation</h3>
         <div class="holder"><a href="../personal-projects/" class="disc-btn nudge-right">Prev</a><a href="../traffic-matters/" class="disc-btn">Next</a></div>
       </div>
-      <a href="#" class="vanillatop"></a>
+      <a href="#" class="vanillatop" aria-label="Back to top"></a>
     </main><!--close wrapper-->
 
     <footer>
@@ -197,8 +179,19 @@
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
     <script defer src="../../js/main.min.js" nonce="rAnd0mNo"></script>    
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>

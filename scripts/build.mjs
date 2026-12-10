@@ -11,13 +11,24 @@ const sandboxPaths = new Set([join('sandbox'), join('css', 'sandbox')]);
 await cp('dist', 'build', {
   recursive: true,
   filter: path => !['.DS_Store', 'play.js'].includes(basename(path)) &&
-    !sandboxPaths.has(relative('dist', path))
+  !sandboxPaths.has(relative('dist', path))
 });
+
+// Write the copyright year into the published HTML.
+const copyrightYear = new Date().getUTCFullYear();
+for (const file of await readdir('build', { recursive: true })) {
+  if (!file.endsWith('.html')) continue;
+
+  const path = join('build', file);
+  const source = await readFile(path, 'utf8');
+  const html = source.replace(/(<span data-copyright-year>)\d{4}(?=<\/span>)/g, (_, tag) => tag + copyrightYear);
+  if (html !== source) await writeFile(path, html);
+}
 
 // Compile only top-level production entry points. Sass watches the sandbox locally.
 const stylesheets = (await readdir('scss', { withFileTypes: true }))
-  .filter(file => file.isFile() && !file.name.startsWith('_') && file.name.endsWith('.scss'))
-  .map(file => `scss/${file.name}:build/css/${basename(file.name, '.scss')}.css`);
+.filter(file => file.isFile() && !file.name.startsWith('_') && file.name.endsWith('.scss'))
+.map(file => `scss/${file.name}:build/css/${basename(file.name, '.scss')}.css`);
 execFileSync('sass', [
   '--style=compressed',
   '--no-source-map',

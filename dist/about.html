@@ -49,15 +49,6 @@
           };
         })(window, "https://cal.com/embed.js", "init");
         Cal("init")
-      </script>
-    <!-- Google tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-DMMBE3ZN0W');
     </script>
   </head>
 
@@ -68,18 +59,24 @@
         <a href="index.html"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <!-- link two -->
-        <a href="index.html">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <!-- link two -->
+          <a href="index.html">Work</a>
+        </div>
+        <div class="about">
+          <!-- link four -->
+          <a href="about.html" class="current">About</a>
+        </div>
+        <div class="pro-bono">
+          <!-- link four -->
+          <a href="pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <!-- link four -->
-        <a href="about.html" class="current">About</a>
-      </div>
-      <div class="pro-bono">
-        <!-- link four -->
-        <a href="pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
 
     <div class="wrapper aboutPage">
@@ -101,9 +98,7 @@
         </li>
       </ul>
 
-        <!--<a id="#" href="#">something</a><a href="#" class="btn" download aria-describedby="#">Download</a></div>-->
-
-
+      <!--<a id="#" href="#">something</a><a href="#" class="btn" download aria-describedby="#">Download</a></div>-->
 
       <div class="content">
         <!-- class="fade-in"-->
@@ -118,11 +113,11 @@
         <section>
           <h4 id="contactDeats" class="anchor">Connect</h4>
           <p>If you would like to work with me, please get in touch:</p>
-        <p class="phone-no"><a href="&#116;&#101;&#108;:+&#052;&#052;&#032;&#055;&#055;&#057;&#054;&#032;&#050;&#054;&#055;&#056;&#053;&#050;">+&#052;&#052;&#032;(&#048;)&#032;&#055;&#055;&#057;&#054;&#032;&#050;&#054;&#055;&#056;&#053;&#050;</a></p><p class="email-ad"><a href="&#109;&#097;&#105;&#108;&#116;&#111;:&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;">&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;</a></p>
-        <div class="btn-holder">
-          <p><a href="&#109;&#097;&#105;&#108;&#116;&#111;:&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;" class="gen-btn email-me about-btn">Email me</a><a href="downloads/james-garnham-2026-cv-with-refs.pdf" class="gen-btn about-btn cv-download" target="_blank">Download CV</a><a href="#0" data-cal-link="jamesg" class="gen-btn zoom-chat about-btn">Schedule video call</a></p>
-        </div>
-        <p class="my-location"><a href="https://www.google.com/maps/place/London+Borough+of+Islington,+London/@51.5344243,-0.143522,13.18z/data=!4m5!3m4!1s0x48761b5dedeb3be5:0x54f085cb18ec65c9!8m2!3d51.5465063!4d-0.1058058" target="_blank">I'm based in Islington, London, UK</a>.</p>
+          <p class="phone-no"><a href="&#116;&#101;&#108;:+&#052;&#052;&#032;&#055;&#055;&#057;&#054;&#032;&#050;&#054;&#055;&#056;&#053;&#050;">+&#052;&#052;&#032;(&#048;)&#032;&#055;&#055;&#057;&#054;&#032;&#050;&#054;&#055;&#056;&#053;&#050;</a></p><p class="email-ad"><a href="&#109;&#097;&#105;&#108;&#116;&#111;:&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;">&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;</a></p>
+          <div class="btn-holder">
+            <p><a href="&#109;&#097;&#105;&#108;&#116;&#111;:&#106;&#097;&#109;&#101;&#115;&#064;&#106;&#097;&#109;&#101;&#115;&#103;&#097;&#114;&#110;&#104;&#097;&#109;&#046;&#099;&#111;&#109;" class="gen-btn email-me about-btn">Email me</a><a href="downloads/james-garnham-2026-cv-with-refs.pdf" class="gen-btn about-btn cv-download" target="_blank">Download CV</a><a href="#0" data-cal-link="jamesg" class="gen-btn zoom-chat about-btn">Schedule video call</a></p>
+          </div>
+          <p class="my-location"><a href="https://www.google.com/maps/place/London+Borough+of+Islington,+London/@51.5344243,-0.143522,13.18z/data=!4m5!3m4!1s0x48761b5dedeb3be5:0x54f085cb18ec65c9!8m2!3d51.5465063!4d-0.1058058" target="_blank">I'm based in Islington, London, UK</a>.</p>
         </section>
         <section class="my-intro">
           <h4 id="about" class="anchor">A bit about me</h4>
@@ -138,13 +133,9 @@
 
     I started out designing and coding HTML and Javascript in 1999 adding CSS shortly afterward. I have been coding and designing and building brands, websites, apps and bespoke printed materials for almost two decades.
 
-
   <p>I began my creative career searching for someone or an institution to teach me graphic design after a 'highly successful' career as futures trader in the City and a couple of years travelling the world. This search proved difficult so I started my own design business and taught myself to code when the web was in its infancy, this was the birth of my entrepreneurialism (well actually it started when I was much younger: franchising paper rounds, auctioning gormet sandwiches at school and selling bespoke merchadise at bootfairs.</p>
 
-
 <p>Anyway, where was I...? After coding websites for people in Southend-on-Sea one of my clients, well my only client said he had a friend in London who needed a junior web designer
-
-
 
   <p>from scratch and subsequently using brand and motion design as a key part of the design process.</p>
 
@@ -191,7 +182,6 @@
         </section>
         <!--<h4 id="rates" class="anchor">Rates</h4>
 
-
         <!--<h4 id="tools" class="anchor">Tools</h4>
 <table>
   <tr><th> Favoured</th><th>Others</th></tr>
@@ -219,8 +209,6 @@
 
         <!--
 <ul>
-
-
 
   <li>Mac</li>
   <li>Photoshop</li>
@@ -271,13 +259,11 @@
           <p>I also have an interest in theology, writing children&apos;s books and generally helping others; nature, day dreaming and design/art history and evolution; practical jokes, theology, philosophy, psychology and bourbon; Manga, Futurism and Science fiction.</p>
         </section>
 
+        <!--
 
-<!--
+        I think my ideal role would be a long termm contract with a company looking to establish itself from nothing. So I can assist a small team find their way in voice and visual.
 
-I think my ideal role would be a long termm contract with a company looking to establish itself from nothing. So I can assist a small team find their way in voice and visual.
-
--->
-
+        -->
 
         <!--<h4 id="process" class="anchor">Process</h4>
 <p>Ahhhh important?!?!? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Reprehenderit officia officiis odit porro non repellendus sit assumenda velit, unde reiciendis exercitationem ea doloribus voluptatibus excepturi harum fugiat, enim voluptatum sunt. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perspiciatis tempora laudantium suscipit commodi facilis natus, obcaecati corporis iure excepturi neque? Ipsum ratione minima sequi neque. Temporibus, soluta? Magni, tempore repudiandae.</p>
@@ -298,7 +284,7 @@ I think my ideal role would be a long termm contract with a company looking to e
     </header>
   -->
     </div>
-    <a href="#" class="vanillatop"></a>
+    <a href="#" class="vanillatop" aria-label="Back to top"></a>
     <!-- end wrapper -->
     <p>&nbsp;</p>
     <footer>
@@ -312,9 +298,8 @@ I think my ideal role would be a long termm contract with a company looking to e
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
-
 
     <script nonce="rAnd0mNo">
 /*
@@ -341,10 +326,7 @@ document.getElementById("aboutNav").addEventListener("click", function() {
         if (current.length > 0) {
           current[0].className = current[0].className.replace(" live", "");
   
-
-
         }
-
 
          // Add the 'live'' class to the current/clicked button
          this.className += " live";
@@ -352,8 +334,18 @@ document.getElementById("aboutNav").addEventListener("click", function() {
       });
     }
 
-</script>
+    </script>
 
     <script src="js/main.min.js" nonce="rAnd0mNo"></script>
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>

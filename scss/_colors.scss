@@ -29,11 +29,6 @@
   --lighter: #272727; //XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 } // goes in html tag on index page class="theme-light" //head of index page:
 
-
-
-
-
-
 .theme-blue {
   --text-1:#FFFFFF;
   --text-2:#000000;
@@ -50,33 +45,6 @@
 $signoff-bg: #f3f1ff;
 $signoff-text: #4d4d4d;
 $signoff-line: #dad3ff;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 //$text-primary: #595454; //#fff;
 //$text-highlight:#2c06ff; // #4B4545; // rgb(255, 255, 0);
@@ -109,34 +77,34 @@ $signoff-line: #dad3ff;
 
 .theme-light-old {
   //--color-primary: #{$blue-primary};
-    //--color-primary-rgb: #{hexToRGB($blue-primary)};
-    //--color-primary: // #2c06ff;
+  //--color-primary-rgb: #{hexToRGB($blue-primary)};
+  //--color-primary: // #2c06ff;
   //--color-secondary: #12093f;
-    //--color-accent: #2c06ff; //#2b06ee; //rgba(43, 6, 238, 0.9) //new rgba(44, 6, 255, 0.68); //rgba(43, 6, 238, 1); //
+  //--color-accent: #2c06ff; //#2b06ee; //rgba(43, 6, 238, 0.9) //new rgba(44, 6, 255, 0.68); //rgba(43, 6, 238, 1); //
   //--color-accent: #{$blue-accent};
   //--color-accent-rgb: #{hexToRGB($blue-accent)};
-    //
+  //
   //--font-color: #{$text-primary};
-    //
+  //
   //--color-panel: #{$blue-panel};
-    //--color-panel-rgb: #{hexToRGB($blue-panel)};
+  //--color-panel-rgb: #{hexToRGB($blue-panel)};
   //--color-darker: #{$blue-darker};
   //--color-darker-new: #{#2804f5};
   //--lighter: #{$field-fill};
 }
 .theme-dark-old {
   //--color-primary: #{$black-primary};
-    //--color-primary-rgb: #{hexToRGB($black-primary)};
-    //--color-primary: #111222;
+  //--color-primary-rgb: #{hexToRGB($black-primary)};
+  //--color-primary: #111222;
   //--color-secondary: #010101;
-    //--color-accent: rgba(17, 17, 17, 0.68);
+  //--color-accent: rgba(17, 17, 17, 0.68);
   //--color-accent: #{$black-accent};
   //--color-accent-rgb: #{hexToRGB($black-accent)};
-    //
+  //
   //--font-color: #{$black-text};
-    //
+  //
   //--color-panel: #{$black-panel};
-    //--color-panel-rgb: #{hexToRGB($black-panel)};
+  //--color-panel-rgb: #{hexToRGB($black-panel)};
   //--color-darker: #{$black-darker};
   //--color-darker-new: #{$black-darker};
   //--lighter: #{#030303};

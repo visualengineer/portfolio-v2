@@ -39,16 +39,6 @@
           */
 
     </style>
-    <!-- Google tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body class="work-item">
@@ -58,18 +48,24 @@
         <a href="../../index.html"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <!-- link two -->
-        <a href="../../index.html">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <!-- link two -->
+          <a href="../../index.html">Work</a>
+        </div>
+        <div class="about">
+          <!-- link three -->
+          <a href="../../about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <!-- link four -->
+          <a href="../../pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="../../feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <!-- link three -->
-        <a href="../../about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <!-- link four -->
-        <a href="../../pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
     <main class="wrapper">
       <!--<header></header>-->
@@ -88,16 +84,13 @@
 
       <div class="hero-img">
         <!--across via content consistent across the five schools. When there is so much information and function, legability and quality typography is key to great user experience.-->
-       <!--<img sizes="(min-width: 1920px) 1920px, 100vw" srcset="../../img/clients/mill-hill-schools/mill-hill-schools-hero-1920.jpg 1920w, ../../img/clients/mill-hill-schools/mill-hill-schools-hero-768.jpg 768w" src="../../img/clients/mill-hill-schools/mill-hill-schools-hero-1920.jpg" alt="Mill Hills Schools website design, UX, UI and IA" />--> 
+        <!--<img sizes="(min-width: 1920px) 1920px, 100vw" srcset="../../img/clients/mill-hill-schools/mill-hill-schools-hero-1920.jpg 1920w, ../../img/clients/mill-hill-schools/mill-hill-schools-hero-768.jpg 768w" src="../../img/clients/mill-hill-schools/mill-hill-schools-hero-1920.jpg" alt="Mill Hills Schools website design, UX, UI and IA" />--> 
        
-
-       <picture class="fade-in">
-        <source media="(max-width: 768px)" srcset="../../img/clients/mill-hill-schools/mill-hill-schools-hero-768.jpg" />
-        <source media="(min-width: 769px)" srcset="../../img/clients/mill-hill-schools/hero-mock-1920.avif 1x, ../../img/clients/mill-hill-schools/hero-mock-1920-@2x.avif 2x" type="image/avif" />
-        <img src="../../img/clients/mill-hill-schools/hero-mock-1920.webp" alt="Mill Hill Schools website - Grimsdell preprep homepage" />
-      </picture>
-
-
+        <picture class="fade-in">
+          <source media="(max-width: 768px)" srcset="../../img/clients/mill-hill-schools/mill-hill-schools-hero-768.jpg" />
+          <source media="(min-width: 769px)" srcset="../../img/clients/mill-hill-schools/hero-mock-1920.avif 1x, ../../img/clients/mill-hill-schools/hero-mock-1920-@2x.avif 2x" type="image/avif" />
+          <img src="../../img/clients/mill-hill-schools/hero-mock-1920.webp" alt="Mill Hill Schools website - Grimsdell preprep homepage" />
+        </picture>
 
       </div>
       <div class="panel-text">
@@ -165,7 +158,6 @@
 
       <div class="panel-text"><h2>A small sample of the Mill Hill Schools design style guide. This exhaustive guide formed the blueprint for the component library, which in turn, laid the foundation for successful brand and style implementation across mobile, tablet and desktop.</h2></div>
 
-
       <picture>
         <!--<source media="(max-width:500px)" srcset="../../img/clients/mill-hill-schools/mill-hill-mobile-768.avif" type="image/avif" />
         <source media="(max-width:500px)" srcset="../../img/clients/mill-hill-schools/mill-hill-mobile-768.webp" type="image/webp" />-->
@@ -177,8 +169,6 @@
       </picture>
 
       <div class="panel-text"><h2>Some of the components for mobile: videos and imagery, to news, headers and promo boxes.</h2></div>
-
-
 
       <picture>
         <!--<source media="(max-width:768px)" srcset="../../img/clients/mill-hill-schools/millhill-footer.avif 1x, ../../img/clients/mill-hill-schools/millhill-footer@2x.avif 2x" type="image/avif" />
@@ -197,91 +187,91 @@
         <h3>Project navigation</h3>
         <div class="holder"><a href="../logos/" class="disc-btn nudge-right">Prev</a><a href="../my-stylist/" class="disc-btn">Next</a></div>
       </div>
- <!--  
-      <div class="color-wrap none">
-        <h3 class="jumper">Other projects like this</h3>
-        <div class="controls"><a href="#0" class="disc-btn control" data-filter="all">All</a><a href="#0" class="disc-btn control" data-filter=".ar">Art Direction</a><a href="#0" class="disc-btn control" data-filter=".ap">App/web app</a><a href="#0" class="disc-btn control" data-filter=".br">Brand</a><a data-filter=".ia" href="#jumper" class="disc-btn" title="Information architecture">IA</a><a href="#0" class="disc-btn control" data-filter=".ux" title="User Experience and User Interface">UI/UX</a><a href="#0" class="disc-btn control" data-filter=".ph">Photography</a><a href="#0" class="disc-btn control" data-filter=".pr">Print</a><a href="#0" class="disc-btn control" data-filter=".gu">Guidelines</a></div>
-      // app/web-app .ap  |  art direction .ar  |  brand – .br  |   e-comm - .ec  |   guidelines – .gu  |  naming – .na  |   photography – .ph  |  print – .pr  |  strategy – .st  |  UI/UX - .ux |  CONTENT STRATEGY!?!?!?! ICONOGRAPHY admin stsyem 
+      <!--  
+           <div class="color-wrap none">
+             <h3 class="jumper">Other projects like this</h3>
+             <div class="controls"><a href="#0" class="disc-btn control" data-filter="all">All</a><a href="#0" class="disc-btn control" data-filter=".ar">Art Direction</a><a href="#0" class="disc-btn control" data-filter=".ap">App/web app</a><a href="#0" class="disc-btn control" data-filter=".br">Brand</a><a data-filter=".ia" href="#jumper" class="disc-btn" title="Information architecture">IA</a><a href="#0" class="disc-btn control" data-filter=".ux" title="User Experience and User Interface">UI/UX</a><a href="#0" class="disc-btn control" data-filter=".ph">Photography</a><a href="#0" class="disc-btn control" data-filter=".pr">Print</a><a href="#0" class="disc-btn control" data-filter=".gu">Guidelines</a></div>
+           // app/web-app .ap  |  art direction .ar  |  brand – .br  |   e-comm - .ec  |   guidelines – .gu  |  naming – .na  |   photography – .ph  |  print – .pr  |  strategy – .st  |  UI/UX - .ux |  CONTENT STRATEGY!?!?!?! ICONOGRAPHY admin stsyem 
 
-      <div class="project-jumper filtered">
+           <div class="project-jumper filtered">
 
-        <div class="mix ia ux">
-          <a href="../../work/bates-wells"><img src="../../img/thumbnails/bates-wells-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Bates Wells</strong><br />A City law firm's fresh start!</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ar br ph pr">
-          <a href="../../work/christianity-magazine"><img src="../../img/thumbnails/christianity-magazine-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Christianity Magazine</strong><br />A contemporary vision for a faith of ancient origin</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ar br ph pr ia ux">
-          <a href="../../work/clarisford"><img src="../../img/thumbnails/clarisford-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Clarisford</strong><br />New, elegant foundations for property developers</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ar br gu na pr ia ux">
-          <a href="../../work/iksuda-therapeutics"><img src="../../img/thumbnails/iksuda-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Iksuda</strong><br />Branding cancer’s nemesis</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ar br gu ph pr ia ux">
-          <a href="../../work/istesso"><img src="../../img/thumbnails/istesso-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Istesso</strong><br />Finding nature's rhythm</p>
-          <hr class="small" />
-        </div>
+             <div class="mix ia ux">
+               <a href="../../work/bates-wells"><img src="../../img/thumbnails/bates-wells-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Bates Wells</strong><br />A City law firm's fresh start!</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ar br ph pr">
+               <a href="../../work/christianity-magazine"><img src="../../img/thumbnails/christianity-magazine-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Christianity Magazine</strong><br />A contemporary vision for a faith of ancient origin</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ar br ph pr ia ux">
+               <a href="../../work/clarisford"><img src="../../img/thumbnails/clarisford-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Clarisford</strong><br />New, elegant foundations for property developers</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ar br gu na pr ia ux">
+               <a href="../../work/iksuda-therapeutics"><img src="../../img/thumbnails/iksuda-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Iksuda</strong><br />Branding cancer’s nemesis</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ar br gu ph pr ia ux">
+               <a href="../../work/istesso"><img src="../../img/thumbnails/istesso-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Istesso</strong><br />Finding nature's rhythm</p>
+               <hr class="small" />
+             </div>
          
-        <div class="mix br ia ux">
-          <a href="../../work/mill-hill-schools"><img src="../../img/thumbnails/mill-hill-schools-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Mill Hill Schools</strong><br />Helping historic schools excel online</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ap ar br gu na ux">
-          <a href="../../work/my-stylist"><img src="../../img/thumbnails/my-stylist-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>My Stylist</strong><br />Fabulising women across the nation</p>
-          <hr class="small" />
-        </div>
-       <div class="mix ar br ux">
-          <a href="../../work/origami-energy"><img src="../../img/thumbnails/origami-energy-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Origami Energy</strong><br />A new disruptive energy force</p>
-          <hr class="small" />
-        </div>
-        <div class="mix ap ar br ux">
-          <a href="../../work/prominet"><img src="../../img/thumbnails/prominet-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Prominet</strong><br />Intelligently connecting cancer patients & doctors</p>
-          <hr class="small" />
-        </div>
-       <div class="mix br pr ux">
-          <a href="../../work/trustees-unlimited"><img src="../../img/thumbnails/trustees-unlimited-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Trustees Unlimited</strong><br />Visualising the aspiration to change society</p>
-          <hr class="small" />
-        </div>
-        <div class="mix br na pr ux">
-          <a href="../../work/traffic-matters"><img src="../../img/thumbnails/traffic-matters-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Traffic Matters</strong><br />Smart traffic evaluation and filtration</p>
-          <hr class="small" />
-        </div>
-        <div class="mix br pr ux">
-          <a href="../../work/logos"><img src="../../img/thumbnails/logos-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>A visual smörgåsbord</strong><br />A collection of graphic marks</p>
-          <hr class="small" />
-        </div>
-        <div class="mix br pr ux">
-          <a href="../../work/ocd"><img src="../../img/thumbnails/ocd-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>OCD?</strong><br />Creating a mark for passionate coders</p>
-          <hr class="small" />
-        </div>
-        <div class="mix br pr ux">
-          <a href="../../work/veblen-wine"><img src="../../img/thumbnails/veblen-wine-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
-          <p class="micro"><strong>Veblen Wine</strong><br />Establishing trust in fine wine investment</p>
-          <hr class="small" />
-        </div>
-        <div class="gap"></div>
-        <div class="gap"></div>
-        <div class="gap"></div>
-      </div>
-      </div>-->
-      <a href="#" class="vanillatop"></a>
+             <div class="mix br ia ux">
+               <a href="../../work/mill-hill-schools"><img src="../../img/thumbnails/mill-hill-schools-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Mill Hill Schools</strong><br />Helping historic schools excel online</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ap ar br gu na ux">
+               <a href="../../work/my-stylist"><img src="../../img/thumbnails/my-stylist-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>My Stylist</strong><br />Fabulising women across the nation</p>
+               <hr class="small" />
+             </div>
+            <div class="mix ar br ux">
+               <a href="../../work/origami-energy"><img src="../../img/thumbnails/origami-energy-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Origami Energy</strong><br />A new disruptive energy force</p>
+               <hr class="small" />
+             </div>
+             <div class="mix ap ar br ux">
+               <a href="../../work/prominet"><img src="../../img/thumbnails/prominet-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Prominet</strong><br />Intelligently connecting cancer patients & doctors</p>
+               <hr class="small" />
+             </div>
+            <div class="mix br pr ux">
+               <a href="../../work/trustees-unlimited"><img src="../../img/thumbnails/trustees-unlimited-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Trustees Unlimited</strong><br />Visualising the aspiration to change society</p>
+               <hr class="small" />
+             </div>
+             <div class="mix br na pr ux">
+               <a href="../../work/traffic-matters"><img src="../../img/thumbnails/traffic-matters-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Traffic Matters</strong><br />Smart traffic evaluation and filtration</p>
+               <hr class="small" />
+             </div>
+             <div class="mix br pr ux">
+               <a href="../../work/logos"><img src="../../img/thumbnails/logos-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>A visual smörgåsbord</strong><br />A collection of graphic marks</p>
+               <hr class="small" />
+             </div>
+             <div class="mix br pr ux">
+               <a href="../../work/ocd"><img src="../../img/thumbnails/ocd-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>OCD?</strong><br />Creating a mark for passionate coders</p>
+               <hr class="small" />
+             </div>
+             <div class="mix br pr ux">
+               <a href="../../work/veblen-wine"><img src="../../img/thumbnails/veblen-wine-327@2x.webp" aria-label="Portfolio item"  width="654" height="440" loading="lazy" class="thumb" alt="" /></a>
+               <p class="micro"><strong>Veblen Wine</strong><br />Establishing trust in fine wine investment</p>
+               <hr class="small" />
+             </div>
+             <div class="gap"></div>
+             <div class="gap"></div>
+             <div class="gap"></div>
+           </div>
+           </div>-->
+      <a href="#" class="vanillatop" aria-label="Back to top"></a>
     </main><!--close wrapper-->
 
     <footer>
@@ -295,8 +285,19 @@
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
     <script defer src="../../js/main.min.js" nonce="rAnd0mNo"></script>    
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>

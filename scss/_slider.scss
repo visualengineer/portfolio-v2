@@ -165,7 +165,7 @@
     text-shadow: 0 0.25em 0.5em rgba(0, 0, 0, 0.1);*/
   opacity: 1;
   cursor: pointer;
-  transition: opacity 150ms ease, border 300ms ease-in-out;
+  transition: opacity 260ms ease-out, border 300ms ease-in-out;
   transform: translateY(-50%);
   line-height: 1;
   border: none;
@@ -173,6 +173,19 @@
 .glide__arrow:focus {
   outline: none;
 }
+@media (hover: hover) and (pointer: fine) {
+  .glide--idle-arrows:not(.glide--arrows-visible) .glide__arrow:not(:focus-visible) {
+    opacity: 0;
+    pointer-events: none;
+    transition-duration: 400ms, 300ms;
+  }
+}
+
+.glide__arrow:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
 .glide__arrow:hover {
   /*border-color: white;*/
 }

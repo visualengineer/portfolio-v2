@@ -194,7 +194,6 @@
   transition: opacity 0.5s ease;
 }
 
-
 ///////////////////////////////////////////////////// S T A T I C  I T E M S ///////////////////////////////////////
 .static-trio {
   //background: darken($background-primary, 5%);
@@ -318,8 +317,6 @@
   text-align: center;
   margin: 0 auto 2rem;
 }
-
-
 
 .shadow-none {
   box-shadow: none !important;
@@ -646,7 +643,6 @@ grid-row-gap: 0px;
   }
 }
 
-
 .static-quad2 div:first-child img,
 .static-quad2 div:nth-child(2) img,
 .static-quad2 div:nth-child(3) img {
@@ -698,8 +694,6 @@ grid-row-gap: 0px;
   //border: 4px solid red;
 }
 
-
-
 // this CSS (.static-trio > div) below is duplication!??!?!?! ///////////
 // this CSS below is duplication!??!?!?! ///////////
 
@@ -746,9 +740,6 @@ grid-row-gap: 0px;
     //max-height: 70vh; //was 60vh added oct 2022 to fit larger images in the quad //removed 2023 to fix iksuda shadow gap on mobile
   }
 }
-
-
-
 
 .static-quad > div img,
 .static-quad > div.player,
@@ -937,7 +928,6 @@ grid-row-gap: 0px;
 ////////////////////////////////////////////////////////////////////////////////////////////////////
 @import '_videoPlayer';
 
-
 ////////////////////////////////////////////////////////////////////////////////////////////////////
 // JS animation classes for fading /////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -947,7 +937,7 @@ grid-row-gap: 0px;
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 500ms ease-in, 
-  transform 500ms ease-in;
+    transform 500ms ease-in;
 }
 
 .fade-in.appear {
@@ -1049,12 +1039,228 @@ grid-row-gap: 0px;
 ////////////////////////////////////////////////////////////////////////////
 .quote {
   color: #FFF;
-  background-color:var(--highlight); //colors.$text-highlight; //#161e36; //colors.$text-highlight;//colors.$blue-accent; // //colors.$text-primary; rgb(16, 17, 95); 
+  background-color: #1000dc;
 }
-
 
 .quote h2 {
   color: #FFF !important;
 }
 
+.project-contact {
+  --contact-blue: #2c06ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 84px 22px 96px;
+  background: var(--contact-blue);
+  color: #fff;
+  text-align: center;
+
+  @include respond(768) {
+    flex-direction: row;
+    gap: clamp(2rem, 7vw, 100px);
+    min-height: 474px;
+    padding: 32px 2rem 64px;
+    text-align: left;
+  }
+
+  .project-contact__portrait {
+    position: relative;
+    width: 215px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    flex: none;
+    overflow: hidden;
+    border-radius: 50%;
+
+    @include respond(768) {
+      width: 262px;
+    }
+
+    img {
+      position: absolute;
+      inset: -26.24% auto auto -63.09%;
+      width: 357.39%;
+      max-width: none;
+      height: auto;
+      transform: rotate(-1.98deg);
+    }
+
+    &::after {
+      position: absolute;
+      inset: 42.94% auto auto -13.54%;
+      width: 23.62%;
+      height: 30.68%;
+      background: #0c0900;
+      content: '';
+    }
+  }
+
+  .project-contact__content {
+    max-width: 345px;
+    font-family: 'Helvetica Neue', $font;
+
+    h2,
+    p {
+      margin: 0;
+      color: inherit;
+      font-family: inherit;
+      line-height: 1.3;
+      text-wrap: wrap;
+    }
+
+    h2 {
+      font-size: 1.625rem;
+      font-weight: 500;
+      line-height: 1.04;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 1.3rem;
+    }
+
+    .gen-btn {
+      margin-top: 25px;
+      padding: 16px 32px;
+      background-color: #fff;
+      color: var(--contact-blue);
+      font-size: 1.2375rem;
+      line-height: 1.36;
+
+      &:hover {
+        background-color: #efefff;
+      }
+
+      &:focus-visible {
+        outline: 2px solid #fff;
+        outline-offset: 4px;
+      }
+    }
+  }
+}
+
+.work-item .comments-page {
+  max-width: 1600px;
+  padding: 8rem clamp(1.3rem, 4.5vw, 4.5rem) 4rem;
+}
+
+.comments-heading {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  width: auto;
+  text-align: left;
+}
+
+.comments-list {
+  column-gap: clamp(1.75rem, 3.5vw, 4rem);
+  column-rule: 1px solid var(--bg-5);
+
+  @include respond(1000) {
+    column-count: 2;
+  }
+
+  @include respond(1666) {
+    column-count: 3;
+  }
+
+  .testimonial {
+    break-inside: avoid;
+    max-width: none;
+    margin: 0;
+    padding: 2rem 0 2.5rem;
+    border-top: 1px solid var(--bg-5);
+    color: var(--text-1);
+    background-color: transparent;
+  }
+
+  .testimonial--lead {
+    column-span: all;
+    padding-top: 0;
+    border-top: 0;
+
+    @include respond(1000) {
+      blockquote {
+        column-count: 2;
+        column-gap: clamp(1.75rem, 3.5vw, 4rem);
+      }
+    }
+  }
+
+  blockquote p {
+    color: inherit;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    line-height: 1.4;
+  }
+
+  .testimonial--medium blockquote p {
+    font-size: 1.5rem;
+    font-weight: 700;
+
+    @include respond(1300) {
+      font-size: 1.8rem;
+    }
+  }
+
+  .testimonial--condensed blockquote p {
+    font-family: 'Aptos Narrow', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    line-height:1.1;
+  }
+
+  .testimonial--upright blockquote p,
+  .testimonial--compact blockquote p {
+    font-style: normal;
+  }
+
+  .testimonial--compact blockquote p {
+    font-family: $font;
+    font-size: 1.15rem;
+
+    @include respond(1300) {
+      font-size: 1.35rem;
+    }
+  }
+
+  .testimonial--short {
+    text-align: center;
+  }
+
+  .testimonial--short blockquote p {
+    font-family: Helvetica;
+    font-size: 1.7rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.2;
+
+    @include respond(1300) {
+      font-size: 2rem;
+    }
+  }
+
+  blockquote p + p {
+    margin-top: 1em;
+  }
+
+  blockquote p:first-child::before {
+    content: open-quote;
+  }
+
+  blockquote p:last-child::after {
+    content: close-quote;
+  }
+
+  figcaption a {
+    color: inherit;
+    text-decoration: underline dotted;
+    text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
+    text-decoration-thickness: 0.75px;
+    text-underline-offset: 0.12em;
+  }
+}
 

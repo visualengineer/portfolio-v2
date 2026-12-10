@@ -1,13 +1,13 @@
 button, input[type="submit"], input[type="reset"] {
-	background: var(--text-1); // colors.$text-primary;
-	color: var(--bg-1) !important;
-	border: none;
+  background: var(--text-1); // colors.$text-primary;
+  color: var(--bg-1) !important;
+  border: none;
   padding: 1rem 1.5rem;
   border-radius: 0.25rem;
   font-size: 1.25rem;
-	//font: inherit;
-	cursor: pointer;
-	outline: inherit;
+  //font: inherit;
+  cursor: pointer;
+  outline: inherit;
 }
 
 // GENERIC BUTTON

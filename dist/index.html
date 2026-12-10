@@ -9,7 +9,7 @@
     <meta name="msapplication-TileColor" content="#0000ff" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="The portfolio of freelance designer James Garnham, 20+ years of branding, ui/ux, website design and print design experience" />
-    <title>James Garnham - Freelance senior UI/UX designer, coder, animator based in London</title>
+    <title>James Garnham - Freelance senior UI/UX designer, design engineer, coder, animator based in London</title>
     <link rel="apple-touch-icon" sizes="180x180" href="img/icons/browser/apple-touch-icon.png" />
     <link rel="icon" href="img/icons/browser/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="img/icons/browser/favicon-32x32.png" />
@@ -20,38 +20,35 @@
     <link rel="mask-icon" href="img/icons/browser/safari-pinned-tab.svg" color="#5bbad5" />
     <link rel="stylesheet" media="screen" href="css/home.css" />
     <link rel="stylesheet" media="screen" href="css/main.css" />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body id="home">
     <nav class="infopop">
       <div class="james">
-        <a href="#top"><strong>James Garnham</strong></a>
+        <a href="#top">James Garnham</a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <a href="/" class="current">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <a href="/" class="current">Work</a>
+        </div>
+        <div class="about">
+          <a href="about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <a href="pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <a href="about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <a href="pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
 
     <main class="wrapper">
       <header>
         <h1>An experienced, multi-disciplinary designer.</h1>
-        <p class="intro">
+        <h2>
           I help organisations connect powerfully and emotively with their audience through UI/UX design, brand, code and bespoke print.
         </p>
       </header>
@@ -76,18 +73,18 @@
                   alt="Alvie Health - UI/UX App Design, brand and strategy"
                   title="Alvie Health - UI/UX App Design, brand and strategy"
                   class="masonry-content"
-                />
+                  />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; Mobile App UI/UX &middot; <span class="quotemark"></span></span>
           </div>
 
-        <div class="masonry-item fade-in">
+          <div class="masonry-item fade-in">
             <a href="work/istesso/">
               <img src="img/home/istesso-2.jpg" width="580" height="854" alt="Istesso - Brand, print and UI/UX design" title="Istesso - Brand, print and UI/UX design" class="masonry-content" />
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
-        </div>
+          </div>
 
           <div class="masonry-item fade-in">
             <a href="work/iksuda-therapeutics/">
@@ -98,7 +95,7 @@
                 <source srcset="img/home/iksuda.webp" type="image/webp">-->
                 <img src="img/home/iksuda.svg" width="580" height="580" alt="Iksuda Therapeutics - Brand, UI/UX design and Print" title="Iksuda Therapeutics - Brand, UI/UX design and Print" class="masonry-content" />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
           <div class="masonry-item fade-in">
@@ -106,21 +103,21 @@
               <picture>
                 <img src="img/home/charterhouse-lagos@2x.png" width="580" height="580" alt="Charterhouse Lagos - Responsive website design, UI/UX" title="Charterhouse Lagos - Responsive website design, UI/UX" class="masonry-content" />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>   
 
-           <div class="masonry-item fade-in">
+          <div class="masonry-item fade-in">
             <a href="work/ampere-analysis/">
-                <img src="img/home/ampere-large@2x.png" width="1160" height="1708" alt="Ampere Analysis — strategy, brand and website design" class="masonry-content" />
-             </a>
+              <img src="img/home/ampere-large@2x.png" width="1160" height="1708" alt="Ampere Analysis — strategy, brand and website design" class="masonry-content" />
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Communications</span>
           </div>
-            <!--<img src="https://placehold.co/580x580?text=Co+mix" width="580" height="580" alt="x" title="x" class="masonry-content" />-->
+          <!--<img src="https://placehold.co/580x580?text=Co+mix" width="580" height="580" alt="x" title="x" class="masonry-content" />-->
           <div class="masonry-item fade-in">
             <a href="work/co-mix/"><!--https://picsum.photos/seed/co-mix/580/580-->
-                <img src="img/home/co-mix.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
-             </a>
+              <img src="img/home/co-mix.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>   
           <div class="masonry-item fade-in">
@@ -147,7 +144,6 @@
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; <span class="quotemark"></span> - <strong>Being polished</strong></span>
           </div>
 
-
           <div class="masonry-item fade-in">
             <a href="work/trinity-london/">
               <img src="img/home/trinity.png" width="1160" height="1160" alt="Trinity - Brand and UI/UX design" title="Trinity - Brand and UI/UX design" class="masonry-content" />
@@ -157,21 +153,21 @@
 
           <div class="masonry-item fade-in">
             <a href="work/city-spare-space/">
-                <img src="img/home/city-spare-space@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
-             </a>
+              <img src="img/home/city-spare-space@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>    
 
-           <div class="masonry-item fade-in">
+          <div class="masonry-item fade-in">
             <a href="work/sarasin-partners/">
-                <img src="img/home/sarasin@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
-             </a>
+              <img src="img/home/sarasin@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>       
  
         </div><!-- end masonry-->
       </div><!-- end masonry wrapper -->
-        <a href="index-archive.html"><h2>Archived projects</h2></a>
+      <a href="index-archive.html"><h2>Archived projects</h2></a>
       <div class="logo-strip">
         <h2>Some brands I've worked with</h2>
         <a href="about.html">
@@ -179,14 +175,7 @@
         </a>
       </div>
     </main><!-- end wrapper -->
-    <a href="#" class="vanillatop"></a>
-
-
-
-
-
-
-
+    <a href="#" class="vanillatop" aria-label="Back to top"></a>
 
     <footer>
       <div class="footerBut"><a href="about.html" class="gen-btn">Get in touch</a></div>
@@ -199,7 +188,7 @@
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
 
     <script nonce="rAnd0mNo">
@@ -293,5 +282,15 @@ $(".grid").imagesLoaded()
 */
     </script>
     <script src="js/main.min.js" nonce="rAnd0mNo"></script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>

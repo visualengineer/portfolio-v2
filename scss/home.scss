@@ -1,7 +1,6 @@
 @use '_colors';
 @import 'mixins';
 
-
 .wrapper {
   margin-right: auto;
   margin-left: auto;
@@ -66,17 +65,11 @@
   }
 }
 
-
-
 // Below declaratin added Mar 2024 to fix Safari animation flicker bug on blue arrows:
 .masonry-item, .masonry-item a, .masonry-item a:hover, .masonry-item a:after, .masonry-item a:hover:after, .masonry-content { 
--webkit-backface-visibility: hidden;
--webkit-transform-style: preserve-3d;
+  -webkit-backface-visibility: hidden;
+  -webkit-transform-style: preserve-3d;
 }
-
-
-
-
 
 .masonry-item {
   max-width: 580px; //added oct 2022 to cater for images @2x
@@ -106,18 +99,18 @@
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
   box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
   overflow: hidden; //added Mar 2024 - to fix Safari bug
-        //overflow: hidden; https://stackoverflow.com/questions/39842614/image-in-second-and-third-column-randomly-disappear-on-hover
-        //-webkit-backface-visibility: hidden; /* actual workaround */
-        //backface-visibility: hidden; /* perhaps this is not needed */
-        //width: auto;
-        //border: none;
-        //width: 100%;
-        //height: 100%;
-        //-webkit-backface-visibility: hidden;
-        //-moz-backface-visibility: hidden;
-        //-ms-backface-visibility: hidden;
-        //border: none;
-        //outline: none;
+  //overflow: hidden; https://stackoverflow.com/questions/39842614/image-in-second-and-third-column-randomly-disappear-on-hover
+  //-webkit-backface-visibility: hidden; /* actual workaround */
+  //backface-visibility: hidden; /* perhaps this is not needed */
+  //width: auto;
+  //border: none;
+  //width: 100%;
+  //height: 100%;
+  //-webkit-backface-visibility: hidden;
+  //-moz-backface-visibility: hidden;
+  //-ms-backface-visibility: hidden;
+  //border: none;
+  //outline: none;
   @include respond(500) {
     border-radius: .75rem;
   }
@@ -136,9 +129,6 @@
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
-
-
-
 
 @keyframes fadeInNew {
   0% {
@@ -171,30 +161,28 @@
 }
 
 .masonry-item a:hover:after {
-    transition: opacity 0.2s;
-    transition-delay: 0.1s;
-    //animation: .75s fadeInNew ease-out forwards;
-    transition-timing-function: cubic-bezier(.78,.22,1,.99);
+  transition: opacity 0.2s;
+  transition-delay: 0.1s;
+  //animation: .75s fadeInNew ease-out forwards;
+  transition-timing-function: cubic-bezier(.78,.22,1,.99);
     opacity:1;
 } 
-
 
 .masonry-item a:after, .masonry-item a:hover:after {
   content:url('../img/icons/roll-arrow-2.svg');
   transform: scale(0.75);
-    top: 0;
-    left: 0;
+  top: 0;
+  left: 0;
     width:100%;
-    height:calc(100% - 2.25rem);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    //background: url('data:image/svg+xml,<svg width="209" height="209" viewBox="0 0 209 209" fill="none" xmlns="http://www.w3.org/2000/svg"><circle opacity="0.77" cx="104.5" cy="104.5" r="104.5" fill="#2C06FF"/><path d="M98.7838 63L138.316 102.532C139.561 103.778 139.561 105.645 138.316 106.89L98.7838 146.423M138.979 104.699L53.9994 104.699" stroke="#EFEFEF" stroke-width="6.22557" stroke-miterlimit="10"/></svg>') no-repeat 0px 0px;
-    //background: rgba(colors.$text-highlight, .4);
-    position:absolute;
-    margin: auto;
+  height:calc(100% - 2.25rem);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  //background: url('data:image/svg+xml,<svg width="209" height="209" viewBox="0 0 209 209" fill="none" xmlns="http://www.w3.org/2000/svg"><circle opacity="0.77" cx="104.5" cy="104.5" r="104.5" fill="#2C06FF"/><path d="M98.7838 63L138.316 102.532C139.561 103.778 139.561 105.645 138.316 106.89L98.7838 146.423M138.979 104.699L53.9994 104.699" stroke="#EFEFEF" stroke-width="6.22557" stroke-miterlimit="10"/></svg>') no-repeat 0px 0px;
+  //background: rgba(colors.$text-highlight, .4);
+  position:absolute;
+  margin: auto;
 } 
-
 
 // height on container auto? fixed????!?!?
 .masonry-item img {
@@ -220,29 +208,26 @@
 }
 */
 
-
-
 .masonry-item a,
 .masonry-content { // this was below before
-    //border-radius: 4px;
-    //width: 100%;
-    //height: 100%;
+  //border-radius: 4px;
+  //width: 100%;
+  //height: 100%;
   //overflow: hidden;
-    //border: none;
-    //-webkit-transform-style: preserve-3d;
-    //-webkit-backface-visibility: hidden;
-    //border: none;
-    //width: 100%;
-    //height: 100%;
+  //border: none;
+  //-webkit-transform-style: preserve-3d;
+  //-webkit-backface-visibility: hidden;
+  //border: none;
+  //width: 100%;
+  //height: 100%;
 
-    // the three lines below stop a bit of jump but break 2 cols on ipad
-    //-webkit-backface-visibility: hidden; //fixes chrome ani jump bug
-    //-webkit-transform: translateZ(0) scale(1, 1); //fixes chrome ani jump bug
-    //transform: translateZ(0); //fixes chrome ani jump bug
+  // the three lines below stop a bit of jump but break 2 cols on ipad
+  //-webkit-backface-visibility: hidden; //fixes chrome ani jump bug
+  //-webkit-transform: translateZ(0) scale(1, 1); //fixes chrome ani jump bug
+  //transform: translateZ(0); //fixes chrome ani jump bug
 
-    //outline: 1px solid #fff;
+  //outline: 1px solid #fff;
 }
-
 
 .masonry-item:hover img {
   @include respond(1300) {
@@ -300,7 +285,6 @@
   }
 }
 
-
 .quotemark {
   transform: rotate(180deg);
   bottom: 0px;
@@ -332,7 +316,6 @@
     mask: var(--quote) no-repeat 0px 0px;
   }
 }
-
 
 ///////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////
@@ -366,7 +349,4 @@
     padding: 6rem 0 0;
   }
 }
-
-
-
 

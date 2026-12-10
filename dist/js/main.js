@@ -8,20 +8,26 @@
 function setTheme(themeName) {
   localStorage.setItem('theme', themeName);
   document.documentElement.className = themeName;
+  const isDark = themeName === 'theme-dark';
+  const themeButton = document.querySelector('.nav-theme-toggle');
+  const themeSlider = document.getElementById('slider');
+
+  if (themeButton) themeButton.setAttribute('aria-pressed', String(isDark));
+  if (themeSlider) themeSlider.checked = !isDark;
 }
 /*
 var today = new Date().getHours();
 if (today >= 20.02 && today <= 21) {
-  setTheme('theme-dark');
+setTheme('theme-dark');
 } else {
-  setTheme('theme-light');
+setTheme('theme-light');
 }
 
 var today = new Date().getHours();
 if (today >= 19.43 && today <= 19.44) {
-  document.body.style.background = 'Red';
+document.body.style.background = 'Red';
 } else {
-  document.body.style.background = 'Black';
+document.body.style.background = 'Black';
 }
 */
 // function to toggle between light and dark theme with slider at bottom of index page
@@ -34,26 +40,22 @@ function toggleTheme() {
   }
 }
 /* ocument.addEventListener(
-  'click',
-  function toggleTheme() {
-    if (localStorage.getItem('theme') === 'theme-dark') {
-      setTheme('theme-light');
-    } else {
-      setTheme('theme-dark');
-    }
+'click',
+function toggleTheme() {
+if (localStorage.getItem('theme') === 'theme-dark') {
+setTheme('theme-light');
+} else {
+setTheme('theme-dark');
+}
 
-    // If the click happened inside the the container, bail
-    //if (!event.target.closest('.dont-click-me')) return;
+// If the click happened inside the the container, bail
+//if (!event.target.closest('.dont-click-me')) return;
 
-    // Otherwise, run our code...
-  },
-  false
+// Otherwise, run our code...
+},
+false
 );
 */
-
-
-
-
 
 /* begin begin Back to Top button  */
 // Vanillatop : Lightweight plugin in vanilla javascript to animate scrolling to the top of the page.
@@ -68,23 +70,23 @@ function toggleTheme() {
 (function () {
   document.addEventListener('DOMContentLoaded', function () {
     var anchorToTop = document.querySelector('.vanillatop'),
-      offset = 400, // browser window scroll (in pixels) after which the "back to top" link is shown
-      scrollDuration = 10000;
+    offset = 400, // browser window scroll (in pixels) after which the "back to top" link is shown
+    scrollDuration = 10000;
     //document.querySelector('.disc-btn').classList.remove('mixitup-control-active'); taken out Nov 25th
     function scrollToTop(duration) {
       /*var start = window.pageYOffset,
-        startTime = Math.floor(Date.now());
+      startTime = Math.floor(Date.now());
 
       function scroll() {
-        Math.easeInOutQuad = function (t) {
-          return t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
-        };
-        var time = Math.min(1, (Math.floor(Date.now()) - startTime) / duration);
-        window.scroll(0, Math.ceil(Math.easeInOutQuad(time) * (0 - start) + start));
-        if (window.pageYOffset === 0) {
-          callback();
-        }
-        requestAnimationFrame(scroll);
+      Math.easeInOutQuad = function (t) {
+      return t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+      };
+      var time = Math.min(1, (Math.floor(Date.now()) - startTime) / duration);
+      window.scroll(0, Math.ceil(Math.easeInOutQuad(time) * (0 - start) + start));
+      if (window.pageYOffset === 0) {
+      callback();
+      }
+      requestAnimationFrame(scroll);
       }
       scroll();*/
     }
@@ -108,59 +110,55 @@ function toggleTheme() {
 })();
 /* end begin Back to Top button  */
 
-
 // Immediately invoked function to set the theme on initial load
 (function () {
   if (localStorage.getItem('theme') === 'theme-dark') {
     setTheme('theme-dark');
-    document.getElementById('slider').checked = false; //slider not present on pages other than index.html currently
   } else {
     setTheme('theme-light');
-    document.getElementById('slider').checked = true; //slider not present on pages other than index.html currently
   }
 })();
 
 /*
 
 $('body').on('click', function () {
-                if ($('body').hasClass('theme-1')) {
-                  $('body').addClass('theme-2');
-                  $('body').removeClass('theme-1');
-                } else if ($('body').hasClass('theme-2')) {
-                  $('body').addClass('theme-3');
-                  $('body').removeClass('theme-2');
-                } else if ($('body').hasClass('theme-3')) {
-                  $('body').addClass('theme-4');
-                  $('body').removeClass('theme-3');
-                } else if ($('body').hasClass('theme-4')) {
-                  $('body').addClass('theme-5');
-                  $('body').removeClass('theme-4');
-                } else if ($('body').hasClass('theme-5')) {
-                  $('body').addClass('theme-1');
-                  $('body').removeClass('theme-5');
-                }
-              });
+if ($('body').hasClass('theme-1')) {
+$('body').addClass('theme-2');
+$('body').removeClass('theme-1');
+} else if ($('body').hasClass('theme-2')) {
+$('body').addClass('theme-3');
+$('body').removeClass('theme-2');
+} else if ($('body').hasClass('theme-3')) {
+$('body').addClass('theme-4');
+$('body').removeClass('theme-3');
+} else if ($('body').hasClass('theme-4')) {
+$('body').addClass('theme-5');
+$('body').removeClass('theme-4');
+} else if ($('body').hasClass('theme-5')) {
+$('body').addClass('theme-1');
+$('body').removeClass('theme-5');
+}
+});
 
-
-              */
+*/
 
 // if your safari and cannot smooth scroll do some javascript smooth scrolling:
 /*
 const links = document.querySelectorAll('.subnav li a');
 
 for (const link of links) {
-  link.addEventListener('click', clickHandler);
+link.addEventListener('click', clickHandler);
 }
 
 function clickHandler(e) {
-  e.preventDefault();
-  const href = this.getAttribute('href');
-  const offsetTop = document.querySelector(href).offsetTop;
+e.preventDefault();
+const href = this.getAttribute('href');
+const offsetTop = document.querySelector(href).offsetTop;
 
-  scroll({
-    top: offsetTop,
-    behavior: 'smooth',
-  });
+scroll({
+top: offsetTop,
+behavior: 'smooth',
+});
 }
 */
 
@@ -168,18 +166,18 @@ function clickHandler(e) {
 const links = document.querySelectorAll('.subnav li a');
 
 for (const link of links) {
-  link.addEventListener('click', clickHandler);
+link.addEventListener('click', clickHandler);
 }
 
 function clickHandler(e) {
-  e.preventDefault();
-  const href = this.getAttribute('href');
-  const offsetTop = document.querySelector(href).offsetTop;
+e.preventDefault();
+const href = this.getAttribute('href');
+const offsetTop = document.querySelector(href).offsetTop;
 
-  scroll({
-    top: offsetTop,
-    behavior: 'smooth',
-  });
+scroll({
+top: offsetTop,
+behavior: 'smooth',
+});
 }
 */
 
@@ -218,18 +216,18 @@ if (document.querySelector('.subnav') && document.querySelector('.aboutPage')) {
 const subnav = document.querySelector('.subnav');
 
 window.onscroll = function () {
-  subSwitch();
+subSwitch();
 };
 function subSwitch() {
-  if (window.innerHeight < 768) {
-    if (document.documentElement.scrollHeight <= window.innerHeight + document.documentElement.scrollTop + 300) {
-      subnav.classList.add('stopfixed');
-      //stopFixed = true;
-    } else {
-      subnav.classList.remove('stopfixed');
-      //subnav.classList.add('backdown');
-    }
-  }
+if (window.innerHeight < 768) {
+if (document.documentElement.scrollHeight <= window.innerHeight + document.documentElement.scrollTop + 300) {
+subnav.classList.add('stopfixed');
+//stopFixed = true;
+} else {
+subnav.classList.remove('stopfixed');
+//subnav.classList.add('backdown');
+}
+}
 }
 //subnav.classList.add('backdown');
 //subnav.style.bottom = '300px'
@@ -287,19 +285,19 @@ for (var i = 0; i < dispBtn.length; i++) {
 let beenClicked = false;
 
 dispBtn.addEventListener('click', function () {
-  console.log('dickhead');
+console.log('dickhead');
 */
 /*
- if (!beenClicked) {
-    console.log('dickhead');
-    console.log(e.target);
-    beenClicked = true;
-  } else {
-    dispBtn.classList.remove('mixitup-control-active');
-    mixer.filter('all');
+if (!beenClicked) {
+console.log('dickhead');
+console.log(e.target);
+beenClicked = true;
+} else {
+dispBtn.classList.remove('mixitup-control-active');
+mixer.filter('all');
 
-    beenClicked = false;
-  }
+beenClicked = false;
+}
 
 });
 */
@@ -311,18 +309,18 @@ const dispBtn = document.querySelector('.mixitup-control-active');
 let beenClicked = false;
 
 if (dispBtn) {
-  dispBtn.addEventListener('click', switchOff);
-  beenClicked = true;
-  console.log('dickhead');
+dispBtn.addEventListener('click', switchOff);
+beenClicked = true;
+console.log('dickhead');
 }
 function switchOff() {
-  if (!beenClicked) {
-    beenClicked = true;
-  } else {
-    dispBtn.classList.remove('mixitup-control-active');
-    mixer.filter('all');
-    beenClicked = false;
-  }
+if (!beenClicked) {
+beenClicked = true;
+} else {
+dispBtn.classList.remove('mixitup-control-active');
+mixer.filter('all');
+beenClicked = false;
+}
 }
 
 */
@@ -339,9 +337,9 @@ function switchOff() {
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 const menuDesk = document.getElementsByTagName('nav')[0] || false;
 if (menuDesk !== false)
-  window.onscroll = function () {
-    addShadow();
-  };
+window.onscroll = function () {
+  addShadow();
+};
 function addShadow() {
   if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
     menuDesk.classList.add('active');
@@ -354,60 +352,28 @@ function addShadow() {
 //////////////////////  B E G I N  S L I D ER  ////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-function activityWatcher() {
-  //The number of seconds that have passed
-  //since the user was active.
-  var secondsSinceLastActivity = 0;
-  const arrows = document.querySelectorAll('.glide__arrow');
-  //var arrows = document.getElementsByClassName('glide__arrows')[0];
-  //Five minutes. 60 x 5 = 300 seconds.
-  var maxInactivity = 1;
+for (const carousel of document.querySelectorAll('.glide')) {
+  if (!carousel.querySelector('.glide__arrow')) continue;
 
-  //Setup the setInterval method to run
-  //every second. 1000 milliseconds = 1 second.
-  setInterval(function () {
-    secondsSinceLastActivity++;
-    //console.log(secondsSinceLastActivity + ' seconds since the user was last active');
-    //if the user has been inactive or idle for longer
-    //then the seconds specified in maxInactivity
-    if (secondsSinceLastActivity > maxInactivity) {
-      //console.log('User has been inactive for more than ' + maxInactivity + ' seconds');
-      //document.getElementsByClassName('glide__arrows')[0].style.visibility = 'hidden';
-      //document.getElementsByClassName('glide__arrows')[0].classList.add('hide');
-      arrows.forEach((item) => item.classList.add('hide'));
-      //hide the pause button on video
-      //document.querySelector('.toggle-play').classList.add('hide');
-      //console.log(document.querySelector('.toggle-play'));
-      //Redirect them to your logout.php page.
-      //location.href = 'logout.php';
-    }
-  }, 1000);
+  let arrowsTimeout;
+  carousel.classList.add('glide--idle-arrows');
 
-  //The function that will be called whenever a user is active
-  function activity() {
-    //reset the secondsSinceLastActivity variable
-    //back to 0
-    secondsSinceLastActivity = 0;
-    //document.getElementsByClassName('glide__arrows')[0].style.visibility = 'visible';
-    //arrows.classList.remove('hide');
-    arrows.forEach((item) => item.classList.remove('hide'));
-    //show the pause button on video
-    //document.querySelector('.toggle-play').classList.remove('hide');
-    //console.log(document.querySelector('.toggle-play'));
+  function hideArrows() {
+    clearTimeout(arrowsTimeout);
+    carousel.classList.remove('glide--arrows-visible');
   }
 
-  //An array of DOM events that should be interpreted as
-  //user activity.
-  var activityEvents = ['mousedown', 'mousemove', 'keydown', 'scroll', 'touchstart'];
+  function showArrows(event) {
+    if (event.pointerType !== 'mouse') return;
+    clearTimeout(arrowsTimeout);
+    carousel.classList.add('glide--arrows-visible');
+    arrowsTimeout = setTimeout(hideArrows, 700);
+  }
 
-  //add these events to the document.
-  //register the activity function as the listener parameter.
-  activityEvents.forEach(function (eventName) {
-    document.addEventListener(eventName, activity, true);
-  });
+  carousel.addEventListener('pointerenter', showArrows);
+  carousel.addEventListener('pointermove', showArrows);
+  carousel.addEventListener('pointerleave', hideArrows);
 }
-
-activityWatcher();
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -419,19 +385,19 @@ if (document.querySelector('.player')) {
   const video = player.querySelector('.player-video');
 
   /*
-var videosContainer = document.getElementsByClassName("videos")[0];
-var menu = document.getElementsByClassName("menu")[0];
-var menuOptions = menu.getElementsByClassName("options")[0];
-*/
+  var videosContainer = document.getElementsByClassName("videos")[0];
+  var menu = document.getElementsByClassName("menu")[0];
+  var menuOptions = menu.getElementsByClassName("options")[0];
+  */
   /*
   const progress = player.querySelector('.progress');
   const progressFilled = player.querySelector('.filled-progress');
-*/
+  */
   const toggle = player.querySelector('.toggle-play');
   /*
-const skippers = player.querySelectorAll('[data-skip]');
-const ranges = player.querySelectorAll('.player-slider');
-*/
+  const skippers = player.querySelectorAll('[data-skip]');
+  const ranges = player.querySelectorAll('.player-slider');
+  */
   // Logic
   if (document.querySelector('.toggle-play')) {
 
@@ -459,16 +425,15 @@ const ranges = player.querySelectorAll('.player-slider');
       }
     }
 
-
     /*
-  function skip() {
+    function skip() {
     video.currentTime += parseFloat(this.dataset.skip);
-  }
+    }
 
-  function rangeUpdate() {
+    function rangeUpdate() {
     video[this.name] = this.value;
-  }
-  */
+    }
+    */
 
     //function progressUpdate() {
     // const percent = (video.currentTime / video.duration) * 100;
@@ -481,46 +446,46 @@ const ranges = player.querySelectorAll('.player-slider');
     console.log(video.currentTime);
     console.log(video.duration);
 
-        if (video.currentTime === video.duration) {
-          progressFilled.style.visibility = 'hidden';
+    if (video.currentTime === video.duration) {
+    progressFilled.style.visibility = 'hidden';
 
-          console.log(progressFilled);
+    console.log(progressFilled);
 
-          if ((progressFilled.style.visibility = 'hidden')) {
-            progressFilled.style.flexBasis = '0';
-            console.log(progressFilled);
-          }
-          if ((progressFilled.style.flexBasis = '0')) {
-            progressFilled.style.visibility = 'visible';
-            console.log(progressFilled);
-          }
-          console.log(progressFilled);
-        }
-  */
+    if ((progressFilled.style.visibility = 'hidden')) {
+    progressFilled.style.flexBasis = '0';
+    console.log(progressFilled);
+    }
+    if ((progressFilled.style.flexBasis = '0')) {
+    progressFilled.style.visibility = 'visible';
+    console.log(progressFilled);
+    }
+    console.log(progressFilled);
+    }
+    */
     /*
 
-  var result = '';
-  var i = 0;
-  do {
+    var result = '';
+    var i = 0;
+    do {
     i += 1;
     result += i + ' ';
-  }
-  while (i > 0 && i < 5);
-  // Despite i == 0 this will still loop as it starts off without the test
+    }
+    while (i > 0 && i < 5);
+    // Despite i == 0 this will still loop as it starts off without the test
 
-  console.log(result);
+    console.log(result);
 
-  */
+    */
 
     //progressFilled.style.transform = `scaleX(${percent}%)`;
     //console.log(percent);
     //}
     /*
-  function scrub(e) {
+    function scrub(e) {
     const scrubTime = (e.offsetX / progress.offsetWidth) * video.duration;
     video.currentTime = scrubTime;
-  }
-  */
+    }
+    */
     // Event listeners
     if(video){
       video.addEventListener('click', togglePlay);
@@ -532,10 +497,10 @@ const ranges = player.querySelectorAll('.player-slider');
       toggle.addEventListener('click', togglePlay);
     }
     /*
-  skippers.forEach((button) => button.addEventListener('click', skip));
-  ranges.forEach((range) => range.addEventListener('change', rangeUpdate));
-  ranges.forEach((range) => range.addEventListener('mousemove', rangeUpdate));
-  */
+    skippers.forEach((button) => button.addEventListener('click', skip));
+    ranges.forEach((range) => range.addEventListener('change', rangeUpdate));
+    ranges.forEach((range) => range.addEventListener('mousemove', rangeUpdate));
+    */
     let mousedown = false;
     //progress.addEventListener('click', scrub);
     //progress.addEventListener('mousemove', (e) => mousedown && scrub(e));
@@ -543,7 +508,6 @@ const ranges = player.querySelectorAll('.player-slider');
     // progress.addEventListener('mouseup', () => (mousedown = false));
   }
 }
-
 
 ////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////
@@ -557,18 +521,18 @@ let scroll_position = 0;
 let scroll_direction;
 
 window.addEventListener('scroll', function(e){
-  if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-    scroll_direction = (document.body.getBoundingClientRect()).top > scroll_position ? 'up' : 'down';
-    scroll_position = (document.body.getBoundingClientRect()).top;
-    //console.log(scroll_direction);
+if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+scroll_direction = (document.body.getBoundingClientRect()).top > scroll_position ? 'up' : 'down';
+scroll_position = (document.body.getBoundingClientRect()).top;
+//console.log(scroll_direction);
 
-  if (scroll_direction == 'up') {
-    //document.getElementById("navbar").style.top = "0";
-    $mainHeader.classList.remove('minimise');
-  } else {
-    //document.getElementById("navbar").style.top = "-50px";
-    $mainHeader.classList.add('minimise');
-  }
+if (scroll_direction == 'up') {
+//document.getElementById("navbar").style.top = "0";
+$mainHeader.classList.remove('minimise');
+} else {
+//document.getElementById("navbar").style.top = "-50px";
+$mainHeader.classList.add('minimise');
+}
 }
 });
 */
@@ -591,9 +555,9 @@ const appearOnScroll = new IntersectionObserver
 (function(
   entries,
   appearOnScroll
-  ) {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) {
+) {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) {
       return
     } else {
       entry.target.classList.add('appear');
@@ -601,7 +565,7 @@ const appearOnScroll = new IntersectionObserver
     }
   })
 },
-appearOptions);
+  appearOptions);
 
 faders.forEach(fader => {
   appearOnScroll.observe(fader);

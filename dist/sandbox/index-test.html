@@ -23,16 +23,6 @@
     <link rel="stylesheet" media="screen" href="../css/sandbox/home-test.css" />
     <link rel="stylesheet" media="screen" href="../css/main.css" />
 
-
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body id="home">
@@ -41,15 +31,21 @@
         <a href="#top"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <a href="#0.html" class="current">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <a href="#0.html" class="current">Work</a>
+        </div>
+        <div class="about">
+          <a href="../about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <a href="../pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="../feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <a href="../about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <a href="../pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
 
     <div class="wrapper">
@@ -72,131 +68,119 @@
           </div>
         </div>
 
-  <!--   
-        <div class="wrapper-2">
-          <div class="wrapper__inner">
+        <!--   
+              <div class="wrapper-2">
+                <div class="wrapper__inner">
 
-                 
-
-
-            <div class="search-wrapper">
-              <div class="search-wrapper__inner">
-                <input type="text" class="search" placeholder="search">
-              </div>
-            </div>
-
-            <div class="product-wrapper">
-              <div class="product-wrapper__inner">
-                
-                 
-                    <div class="masonry-item brand" data-item="brand">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item1</p>
-                        <p class="price">$1</p>
-                      </div>
+                  <div class="search-wrapper">
+                    <div class="search-wrapper__inner">
+                      <input type="text" class="search" placeholder="search">
                     </div>
+                  </div>
+
+                  <div class="product-wrapper">
+                    <div class="product-wrapper__inner">
+                
+                          <div class="masonry-item brand" data-item="brand">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item1</p>
+                              <p class="price">$1</p>
+                            </div>
+                          </div>
         
+                         <div class="masonry-item brand" data-item="brand">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item2</p>
+                              <p class="price">$1</p>
+                            </div>
+                        </div>
+        
+                       <div class="masonry-item brand" data-item="brand">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item3</p>
+                              <p class="price">$1</p>
+                            </div>
+                        </div>
           
-                   <div class="masonry-item brand" data-item="brand">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item2</p>
-                        <p class="price">$1</p>
-                      </div>
-                  </div>
-        
-  
-                 <div class="masonry-item brand" data-item="brand">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item3</p>
-                        <p class="price">$1</p>
-                      </div>
-                  </div>
-          
-                  <div class="masonry-item strategy" data-item="strategy">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item4</p>
-                        <p class="price">$2</p>
-                      </div>
-                  </div>
+                        <div class="masonry-item strategy" data-item="strategy">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item4</p>
+                              <p class="price">$2</p>
+                            </div>
+                        </div>
      
-                  <div class="masonry-item product-design" data-item="product-design">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item5</p>
-                        <p class="price">$2</p>
-                      </div>
-                  </div>
+                        <div class="masonry-item product-design" data-item="product-design">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item5</p>
+                              <p class="price">$2</p>
+                            </div>
+                        </div>
 
-                  <div class="masonry-item ui-ux" data-item="ui-ux">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item6</p>
-                        <p class="price">$3</p>
-                      </div>
-                  </div>
+                        <div class="masonry-item ui-ux" data-item="ui-ux">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item6</p>
+                              <p class="price">$3</p>
+                            </div>
+                        </div>
         
-     
-                  <div class="masonry-item ui-ux" data-item="ui-ux">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item7</p>
-                        <p class="price">$3</p>
-                      </div>
-                  </div>
+                        <div class="masonry-item ui-ux" data-item="ui-ux">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item7</p>
+                              <p class="price">$3</p>
+                            </div>
+                        </div>
         
-              
-                   <div class="masonry-item strategy" data-item="strategy">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item8</p>
-                        <p class="price">$4</p>
-                      </div>
-                  </div>
+                         <div class="masonry-item strategy" data-item="strategy">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item8</p>
+                              <p class="price">$4</p>
+                            </div>
+                        </div>
         
-     
-                   <div class="masonry-item strategy" data-item="strategy">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item9</p>
-                        <p class="price">$4</p>
-                      </div>
-                  </div>
+                         <div class="masonry-item strategy" data-item="strategy">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item9</p>
+                              <p class="price">$4</p>
+                            </div>
+                        </div>
         
-    
-                   <div class="masonry-item product-design" data-item="product-design">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item10</p>
-                        <p class="price">$5</p>
-                      </div>
-                  </div>
+                         <div class="masonry-item product-design" data-item="product-design">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item10</p>
+                              <p class="price">$5</p>
+                            </div>
+                        </div>
         
+                        <div class="masonry-item product-design" data-item="product-design">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item11</p>
+                              <p class="price">$5</p>
+                            </div>
+                        </div>
+        
+                        <div class="masonry-item product-design" data-item="product-design">
+                            <div class="img"></div>
+                            <div class="card-content">
+                              <p class="name">item12</p>
+                              <p class="price">$5</p>
+                            </div>
+                        </div>
 
-                  <div class="masonry-item product-design" data-item="product-design">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item11</p>
-                        <p class="price">$5</p>
-                      </div>
-                  </div>
-        
-     
-                  <div class="masonry-item product-design" data-item="product-design">
-                      <div class="img"></div>
-                      <div class="card-content">
-                        <p class="name">item12</p>
-                        <p class="price">$5</p>
-                      </div>
-                  </div>
-
-                  </div>
-               </div>
-          </div>
-        </div>-->
+                        </div>
+                     </div>
+                </div>
+              </div>-->
 
         <div class="masonry">
           <div class="masonry-item fade-in brand product-design" data-item="brand product-design">
@@ -204,7 +188,7 @@
               <picture>
                 <img src="../img/home/alvie@2x.png" width="1160" height="1160" alt="Alvie Health - UI/UX App Design, brand and strategy" title="Alvie Health - UI/UX App Design, brand and strategy" class="masonry-content" />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; Mobile App UI/UX &middot; <span class="quotemark"></span></span>
           </div>
 
@@ -230,7 +214,7 @@
                 <source srcset="../img/home/iksuda.webp" type="image/webp">-->
                 <img src="../img/home/iksuda.svg" width="580" height="580" alt="Iksuda Therapeutics - Brand, UI/UX design and Print" title="Iksuda Therapeutics - Brand, UI/UX design and Print" class="masonry-content" />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
           <div class="masonry-item fade-in" data-item="brand ui-ux">
@@ -238,7 +222,7 @@
               <picture>
                 <img src="../img/home/charterhouse-lagos@2x.png" width="580" height="580" alt="Charterhouse Lagos - Responsive website design, UI/UX" title="Charterhouse Lagos - Responsive website design, UI/UX" class="masonry-content" />
               </picture>
-             </a>
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>   
           <!--<img src="../img/home/trustees-unlimited.png" alt="Trustees Unlimited - Brand and UI/UX design" class="masonry-content" />-->
@@ -339,8 +323,8 @@
 
           <div class="masonry-item fade-in brand strategy ui-ux" data-item="brand strategy ui-ux">
             <a href="../work/city-spare-space/">
-                <img src="../img/home/city-spare-space@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
-             </a>
+              <img src="../img/home/city-spare-space@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+            </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>    
 
@@ -351,7 +335,6 @@
             <span class="info">Strategy &middot; UI/UX &middot; Iconography</span>
           </div>
           
-
           <div class="masonry-item fade-in ui-ux" data-item="ui-ux">
             <a href="../work/bates-wells/">
               <img src="../img/home/bates-wells.jpg" width="580" height="580" alt="Bates Wells - UI/UX design" title="Bates Wells - UI/UX design" class="masonry-content" />
@@ -378,7 +361,7 @@
       </div>
       <!-- end masonry wrapper -->
     </div>
-    <a href="#" class="vanillatop"></a>
+    <a href="#" class="vanillatop" aria-label="Back to top"></a>
     <!-- end wrapper -->
     <!--  QUOTES:
     “He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed
@@ -390,16 +373,13 @@ As well as producing beautiful, bespoke feature designs for us for a number of y
  
 Ruth Mawhinney, Editor, Christianity magazine
 
-
-
-
 -->
-<div class="logo-strip">
-  <h2>Some brands I've worked with</h2>
-  <a href="../about.html">
-    <img src="../img/home/logo-animation-1200-960.gif" width="480" height="384" alt="A selection of brands I have worked with" />
-  </a>
-</div>
+    <div class="logo-strip">
+      <h2>Some brands I've worked with</h2>
+      <a href="../about.html">
+        <img src="../img/home/logo-animation-1200-960.gif" width="480" height="384" alt="A selection of brands I have worked with" />
+      </a>
+    </div>
 
     <footer>
       <div class="footerBut"><a href="../about.html" class="gen-btn">Get in touch</a></div>
@@ -412,12 +392,10 @@ Ruth Mawhinney, Editor, Christianity magazine
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
 
-
-
-<script nonce="rAnd0mNo">
+    <script nonce="rAnd0mNo">
    (() => {
 const buttons = document.querySelectorAll('.btn-nav');
 const items = document.querySelectorAll('.masonry-item');
@@ -444,7 +422,6 @@ const img = document.querySelectorAll('.img');
       });
     });
 
-
 // Loop through the buttons and add the active class to the current/clicked button
 for (var i = 0; i < buttons.length; i++) {
       buttons[i].addEventListener("click", function() {
@@ -460,18 +437,8 @@ for (var i = 0; i < buttons.length; i++) {
       });
     }
 
-
-
-
-
   })
 })();
-
-
-
-
-
-
 
 // search box
 
@@ -503,8 +470,17 @@ for (var i = 0; i < buttons.length; i++) {
     
     */
 
-
-</script>
+    </script>
     <script src="../js/main.min.js" nonce="rAnd0mNo"></script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>

@@ -1,7 +1,6 @@
 @use '_colors';
 @use '_mixins' as *;
 
-
 nav {
   //text-align: center;
   z-index: 200;
@@ -16,7 +15,7 @@ nav {
   width: 100%;
   //margin: 0 1.5rem;
   padding: 1rem 1.3rem;
-  transition: box-shadow 0.75s;
+  transition: box-shadow 0.75s, background-color 0.25s;
   //transition: all 0.5s linear;
   top: 0;
   left: 0;
@@ -33,7 +32,7 @@ nav {
   //color: var(--text-1);
   background: var(--bg-1);
   //@include outLine;
-  @include respond(500) {
+  @include respond(666) {
     padding: 1.5rem 1.25rem;
     height: 5rem;
     //background-color: red;
@@ -75,7 +74,6 @@ nav {
   }
 }
 
-
 nav > div {
   align-self: start;
   //@include outLine;
@@ -97,7 +95,7 @@ div[data-content='item'] {
   flex-basis: 100%; //remove @ 768px;
   //flex: 30; desktop
   //@include outLine;
-  @include respond(500) {
+  @include respond(666) {
     flex: 30;
     //padding-left: 0.9rem; //was 1.4rem
     padding-left: 3.4vw;
@@ -112,39 +110,73 @@ div[data-content='item'] {
     padding-left: 0.4rem;
   }
 }
-.work {
-  flex-basis: 4rem;
-  //flex: 1; desktop
-  //width: 10%;
-  //@include outLine;
-}
-.pro-bono {
-  //flex-basis: 5.6rem; //was 5.8rem 5/2/21
-  //flex: 1; 
-  //width: 20%;
-  //@include outLine;
+.nav-links {
+  display: flex;
+  flex-basis: 100%;
+  gap: 0.65rem;
+  min-width: 0;
+  overflow-x: auto;
+  white-space: nowrap;
 
-  @include respond(500) {
-    margin-right:1.2rem
-  }
-  @include respond(1300) {
-    margin-right:0.8rem
-  }
-  @include respond(1500) {
-    margin-right:0.5rem
+  @include respond(666) {
+    flex-basis: auto;
+    gap: 1.3rem;
+    margin-inline-end: 0.75rem;
+    overflow: visible;
   }
 }
-.about {
-  flex-basis: 4.6rem; //was 4.75 
-  //flex: 1; desktop
-  //width: 10%;
-  //@include outLine;
+
+.nav-links > .pro-bono {
+  display: none;
 }
 
 a.current {
   color: var(--highlight) !important;
 }
 
+.nav-theme-toggle {
+  --theme-icon: url('../img/icons/theme-sun.svg');
+  position: absolute;
+  inset-block-start: 0.45rem;
+  inset-inline-end: 0.85rem;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+
+  @include respond(666) {
+    position: relative;
+    inset: auto;
+    top: -0.5rem;
+    align-self: flex-start;
+  }
+
+  &::before {
+    content: '';
+    width: 1.35rem;
+    height: 1.35rem;
+    background-color: var(--text-1);
+    -webkit-mask: var(--theme-icon) center / contain no-repeat;
+    mask: var(--theme-icon) center / contain no-repeat;
+  }
+
+  &:hover::before {
+    background-color: var(--highlight);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--highlight);
+    outline-offset: 2px;
+  }
+}
+
+.theme-dark .nav-theme-toggle {
+  --theme-icon: url('../img/icons/theme-moon.svg');
+}
 
 .active {
   transition: box-shadow 0.5s;
@@ -156,6 +188,20 @@ a.current {
   //box-shadow: 3px 3px 6px 0px rgba(19, 100, 61, 0.16);
   //box-shadow: -1px -16px 11px 18px rgba(44, 6, 255, 0.68);
   //border-bottom: 1px yellow solid;
+}
+
+nav.active {
+  transition: box-shadow 0.5s, background-color 0.25s;
+
+  @supports (backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px)) {
+    background-color: color-mix(in srgb, var(--bg-1) 86%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+}
+
+.theme-dark nav.active {
+  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.5);
 }
 
 nav a {
@@ -172,7 +218,7 @@ nav a:hover {
   //border-bottom: 1px dotted colors.$text-highlight;
   text-decoration: none;
 }
- // added October 2022
+// added October 2022
 /* nav.minimise {
   transform: translate3d(0, -3rem, 0);
   transition: all 0.5s linear;

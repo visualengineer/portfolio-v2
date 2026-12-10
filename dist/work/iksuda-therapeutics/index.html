@@ -38,16 +38,6 @@
       }
       */
     </style>
-    <!-- Google tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body class="work-item">
@@ -57,18 +47,24 @@
         <a href="../../index.html"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <!-- link two -->
-        <a href="../../index.html">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <!-- link two -->
+          <a href="../../index.html">Work</a>
+        </div>
+        <div class="about">
+          <!-- link three -->
+          <a href="../../about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <!-- link four -->
+          <a href="../../pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="../../feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <!-- link three -->
-        <a href="../../about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <!-- link four -->
-        <a href="../../pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
     <main class="wrapper">
       <!--<header></header>-->
@@ -97,34 +93,33 @@
       </div>
 
       <div class="col-full-wdith"><!--
-        <img srcset="../../img/clients/iksuda/web-shots-768.jpg 768w, ../../img/clients/iksuda/web-shots.jpg 1920w" sizes="(min-wdith: 1920px) 1920px, 100vw" src="../../img/clients/iksuda/web-shots.jpg" alt="Iksuda Therapeutics website screenshots" />
+            <img srcset="../../img/clients/iksuda/web-shots-768.jpg 768w, ../../img/clients/iksuda/web-shots.jpg 1920w" sizes="(min-wdith: 1920px) 1920px, 100vw" src="../../img/clients/iksuda/web-shots.jpg" alt="Iksuda Therapeutics website screenshots" />
 
-        <img alt="Ferrari"
-        src="ferrari.png"
-        sizes=" (min-width: 1023px) 780px,
-                (min-width: 675px) 620px,
-                100vw"
-        sreset="ferrari-320.png 320w, 
-                ferrari-640.png 640W,
-                ferrari-960.png 960w,
-                ferrari-1280.png 1280w,
-                ferrari-1920.png 1920w,
-                ferrari-2560.png 2560w">
+            <img alt="Ferrari"
+            src="ferrari.png"
+            sizes=" (min-width: 1023px) 780px,
+                    (min-width: 675px) 620px,
+                    100vw"
+            sreset="ferrari-320.png 320w, 
+                    ferrari-640.png 640W,
+                    ferrari-960.png 960w,
+                    ferrari-1280.png 1280w,
+                    ferrari-1920.png 1920w,
+                    ferrari-2560.png 2560w">
 
-
-<img alt="Iksuda Therapeutics website screenshots"
-src="../../img/clients/iksuda/web-shots-768.jpg"
-sizes=" (min-width: 1023px) 780px,
-        (min-width: 675px) 620px,
-        100vw"
-sreset="../../img/clients/iksuda/web-shots-768.jpg 768w, 
-        ../../img/clients/iksuda/web-shots.jpg 1920w">
--->
-<picture class="fade-in" loading="lazy">
-  <source media="(min-width: 768px)" srcset="../../img/clients/iksuda/web-shots.jpg" />
-  <source media="(min-width: 320px)" srcset="../../img/clients/iksuda/web-shots-768.jpg" />
-  <img src="../../img/clients/iksuda/web-shots-768.jpg" width="1920" height="1360" alt="Iksuda Therapeutics website screenshots" />
-</picture>
+    <img alt="Iksuda Therapeutics website screenshots"
+    src="../../img/clients/iksuda/web-shots-768.jpg"
+    sizes=" (min-width: 1023px) 780px,
+            (min-width: 675px) 620px,
+            100vw"
+    sreset="../../img/clients/iksuda/web-shots-768.jpg 768w, 
+            ../../img/clients/iksuda/web-shots.jpg 1920w">
+    -->
+        <picture class="fade-in" loading="lazy">
+          <source media="(min-width: 768px)" srcset="../../img/clients/iksuda/web-shots.jpg" />
+          <source media="(min-width: 320px)" srcset="../../img/clients/iksuda/web-shots-768.jpg" />
+          <img src="../../img/clients/iksuda/web-shots-768.jpg" width="1920" height="1360" alt="Iksuda Therapeutics website screenshots" />
+        </picture>
 
       </div>
 
@@ -138,8 +133,8 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
               <li class="glide__slide"><img src="../../img/clients/iksuda/iksuda-cards-3.jpg" width="580" height="700" alt="Iksuda Therapeutics Business cards" /></li>
             </ul>
             <div class="glide__arrows" data-glide-el="controls">
-              <button class="glide__arrow glide__arrow--left" data-glide-dir="<"></button>
-              <button class="glide__arrow glide__arrow--right" data-glide-dir=">"></button>
+              <button class="glide__arrow glide__arrow--left" data-glide-dir="<" aria-label="Previous slide"></button>
+              <button class="glide__arrow glide__arrow--right" data-glide-dir=">" aria-label="Next slide"></button>
             </div>
             <div class="glide__bullets" data-glide-el="controls[nav]">
               <button class="glide__bullet" data-glide-dir="=0" aria-label="Slider nav item"></button>
@@ -177,7 +172,6 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
         <!--
         <img sizes="(min-wdith: 1920px) 1920px" srcset="../../img/clients/iksuda/iksuda-diagram-assets-320.png 320w, ../../img/clients/iksuda/iksuda-diagram-assets-640.png 640w, ../../img/clients/iksuda/iksuda-diagram-assets.png 1920w" src="../../img/clients/iksuda/iksuda-diagram-assets-320.png" alt="Iksuda diagram assets">-->
 
-
         <img srcset="../../img/clients/iksuda/iksuda-diagram-assets-768@2x.png 767w, ../../img/clients/iksuda/iksuda-diagram-assets@2x.png" sizes="(min-wdith: 1920px) 1920px, 100vw" src="../../img/clients/iksuda/iksuda-diagram-assets@2x.png" width="3840" height="3544" alt="Iksuda diagram assets" loading="lazy" />
         <!--
         <picture>
@@ -187,16 +181,14 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
         </picture>
         -->
 
-
-       <!--<picture>
-          <source media="(max-width: 1920px)" srcset="../../img/clients/iksuda/iksuda-diagram-assets-320.png" />
-          <source media="(min-width: 640px)" srcset="../../img/clients/iksuda/iksuda-diagram-assets-640@2x.png" />
-          <img src="../../img/clients/iksuda/iksuda-diagram-assets.png" alt="Chris standing up holding his daughter Elva" />
-        </picture>--> 
+        <!--<picture>
+           <source media="(max-width: 1920px)" srcset="../../img/clients/iksuda/iksuda-diagram-assets-320.png" />
+           <source media="(min-width: 640px)" srcset="../../img/clients/iksuda/iksuda-diagram-assets-640@2x.png" />
+           <img src="../../img/clients/iksuda/iksuda-diagram-assets.png" alt="Chris standing up holding his daughter Elva" />
+         </picture>--> 
 
         <!--<img srcset="../../img/clients/iksuda/iksuda-diagram-assets-320.png 320w, ../../img/clients/iksuda/iksuda-diagram-assets-320@2x.png 640w"
         sizes="(max-width: 1920px) 320w, 640pw" src="../../img/clients/iksuda/iksuda-diagram-assets.png" alt="Iksuda diagram assets" />-->
-
 
       </div>
       <div class="panel-text">
@@ -245,25 +237,25 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
         <cite>Dave Simpson &ndash; CEO</cite>
       </div>
 
-     <!--<div class="color-wrap white">
-        <div class="gridwrap">
-          <div class="box a"><span class="signoff-header nudge">Site URL</span><a href="https://iksuda.com" target="_blank">iksuda.com</a></div>
-          <div class="box b">
-            <span class="signoff-header nudge">Personal project comment</span>
-            The team at Iksuda was headed up by an 'Essex boy' so it was surprising and refreshing to see the combination of down-to-earth and straight-talking, fused with pioneering scientific passion. The rest of the leadership team being from 'up-North' meant that the whole business was very direct and 'does what it says on the tin'. That really is the DNA that is intrisic to their own brand now - bold, no-nonsense colours and large clear, simple typography. It was a real privilege to be involved with this project.
-          </div>
-          <div class="box c">
-            <span class="signoff-header">Tags</span>
-            <div class="tags"><a data-filter=".na" href="#jumper" class="disc-btn">Naming</a><a data-filter=".br" href="#jumper" class="disc-btn">Brand</a><a data-filter=".ux" href="#jumper" class="disc-btn" title="User Experience and User Interface">UI/UX</a><a data-filter=".ph" href="#jumper" class="disc-btn">Photography</a><a data-filter=".pr" href="#jumper" class="disc-btn">Print</a></div>
-          </div>
-        </div>
-      </div>-->
+      <!--<div class="color-wrap white">
+         <div class="gridwrap">
+           <div class="box a"><span class="signoff-header nudge">Site URL</span><a href="https://iksuda.com" target="_blank">iksuda.com</a></div>
+           <div class="box b">
+             <span class="signoff-header nudge">Personal project comment</span>
+             The team at Iksuda was headed up by an 'Essex boy' so it was surprising and refreshing to see the combination of down-to-earth and straight-talking, fused with pioneering scientific passion. The rest of the leadership team being from 'up-North' meant that the whole business was very direct and 'does what it says on the tin'. That really is the DNA that is intrisic to their own brand now - bold, no-nonsense colours and large clear, simple typography. It was a real privilege to be involved with this project.
+           </div>
+           <div class="box c">
+             <span class="signoff-header">Tags</span>
+             <div class="tags"><a data-filter=".na" href="#jumper" class="disc-btn">Naming</a><a data-filter=".br" href="#jumper" class="disc-btn">Brand</a><a data-filter=".ux" href="#jumper" class="disc-btn" title="User Experience and User Interface">UI/UX</a><a data-filter=".ph" href="#jumper" class="disc-btn">Photography</a><a data-filter=".pr" href="#jumper" class="disc-btn">Print</a></div>
+           </div>
+         </div>
+       </div>-->
 
       <div class="work-nav" id="jumper">
         <h3>Project navigation</h3>
         <div class="holder"><a href="../clarisford/" class="disc-btn nudge-right">Prev</a><a href="../istesso/" class="disc-btn">Next</a></div>
       </div>
-      <a href="#" class="vanillatop"></a>
+      <a href="#" class="vanillatop" aria-label="Back to top"></a>
     </main><!--close wrapper-->
 
     <footer>
@@ -277,7 +269,7 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
     <script defer src="../../js/main.min.js" nonce="rAnd0mNo"></script>
     <script defer src="../../js/glide.min.js" nonce="rAnd0mNo"></script>
@@ -326,6 +318,17 @@ sreset="../../img/clients/iksuda/web-shots-768.jpg 768w,
         },
       };
       new Glide('.glide', config).mount();
+    </script>
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
     </script>
   </body>
 </html>

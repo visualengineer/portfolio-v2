@@ -5,9 +5,16 @@
 $font: system-ui, -apple-system, BlinkMacSystemFont, 'Inter UI', 'SegoeUI', 'HelveticaNeue', Helvetica, Arial, sans-serif;
 
 // Master font size and line height set in reset ////////////////////////////////////////////////////////////
-::selection {
+::selection,
+.comments-list blockquote mark {
   color: var(--bg-1);
   background: var(--highlight); //colors.$text-highlight;
+}
+
+.comments-list blockquote mark {
+  padding-block: calc(0.5lh - 0.5em);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 p,
@@ -26,7 +33,6 @@ ul,
   }
 }
 
-
 // added 2024 for flags experiemnt
 .nanoText {
   font-size: 1rem;
@@ -44,7 +50,7 @@ ul,
   text-align: center;
   vertical-align: middle;
 }
- th {
+th {
   font-size: 80% !important;
   font-weight: 500;
   background: var(--bg-4); //var(--bg-4); //colors.$blue-darkest;
@@ -72,7 +78,6 @@ tr:nth-child(even) {
   background-color: var(--bg-1); //darken(colors.$blue-primary, 5%);
 }
 
-
 .testgrid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -91,8 +96,6 @@ tr:nth-child(even) {
   margin-right: auto;
   filter: drop-shadow(1px 1px 3px rgb(2, 6, 131));
 }
-
-
 
 /*
 .grid > div:first-child {
@@ -118,7 +121,6 @@ tr:nth-child(even) {
 .testgrid > div:nth-child(5n-4) {
   border-left: 0;
 }
-
 
 .testgrid > div:nth-child(10n + 6),
 .testgrid > div:nth-child(10n + 7),
@@ -156,7 +158,6 @@ th, td {
     display: inline;
 }
 */
-
 
 p.micro {
   font-size: 1rem;
@@ -246,10 +247,10 @@ p a, .footLeft a {
 p a:not(.gen-btn, .disc-btn) {
   border-bottom: 1px dotted currentColor;
 }
-  // text-decoration: underline dotted;
-  // text-decoration-thickness: 1px;
-  // text-underline-offset: 0.08em;
-  // text-decoration-skip-ink: auto;
+// text-decoration: underline dotted;
+// text-decoration-thickness: 1px;
+// text-underline-offset: 0.08em;
+// text-decoration-skip-ink: auto;
 
 p a:hover {
   color: var(--highlight); //colors.$text-highlight;
@@ -266,25 +267,55 @@ p a:hover {
   }
 }
 
-h1 {
-  //font-weight: 600;
-  line-height: 1.3;
+// H1 and H2 typography
+h1,
+h2,
+p {
+  text-wrap: balance;
 }
-h2 {
-  font-weight: 400;
+
+h1 {
+  font-weight: 500;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+
+  @include respond(1300) {
+    line-height: 1.075;
+  }
+}
+h2,
+.quote blockquote p {
+  font-weight: 350;
+  line-height: 1.2;
+
+  @include respond(1300) {
+    line-height: 1.075;
+  }
 }
 
 h1,
-h2, .panel-text ol {
-  color: var(--text-1); //colors.$text-primary;
+h2 {
+  font-size: 1.3rem;
+}
+
+.panel-text ol {
   font-size: 1.5rem;
+
+  @include respond(1300) {
+    line-height: 1.17;
+  }
+}
+
+h1,
+h2,
+.panel-text ol {
+  color: var(--text-1); //colors.$text-primary;
   @include respond(500) {
     font-size: 2rem;
     //color: blue;
   }
   @include respond(1300) {
     font-size: 2.4rem;
-    line-height: 1.17;
     //color: red;
   }
   @include respond(2016) {
@@ -294,6 +325,31 @@ h2, .panel-text ol {
 
 .istesso h2, .istesso .asterisk,  .istesso .asterisk a {
   color: var(--text-2);
+}
+
+.col-full-wdith p,
+.col-full-wdith h2 {
+  //background: green;
+  //margin: 3rem;
+  padding-top: 3rem;
+  text-align: center;
+}
+
+.col-full-wdith h2 {
+  font-weight: 500;
+  //font-size: 200%;
+}
+
+.static-trio > div p a,
+h2 a {
+  color: var(--text-1); //colors.$text-primary;
+  border-bottom: 1px dotted;
+}
+
+.static-trio > div p a:hover,
+h2 a:hover {
+  color:  var(--highlight); //colors.$text-highlight;
+  border-bottom: 0px dotted;
 }
 
 .panel-text ol {
@@ -329,8 +385,8 @@ h2, .panel-text ol {
   }
 }
 
-
-.panel-text cite {
+.panel-text cite,
+.quote figcaption {
   display: block;
   font-size: 1.5rem;
   padding-top: 1rem !important;
@@ -459,32 +515,6 @@ a:hover.disc-btn {
   color: #7d69f0;
   font-size: 0.8rem;
   width: 16rem;
-}
-
-.col-full-wdith p,
-.col-full-wdith h2 {
-  //background: green;
-  //margin: 3rem;
-  padding-top: 3rem;
-  text-align: center;
-}
-
-.col-full-wdith h2 {
-  font-weight: 600;
-  //font-size: 200%;
-}
-
-////// to be put somewhere /////////
-.static-trio > div p a,
-h2 a {
-  color: var(--text-1); //colors.$text-primary;
-  border-bottom: 1px dotted;
-}
-
-.static-trio > div p a:hover,
-h2 a:hover {
-  color:  var(--highlight); //colors.$text-highlight;
-  border-bottom: 0px dotted;
 }
 
 // .aboutPage li :first-child { margin-top: 0 !important;  background: red;}

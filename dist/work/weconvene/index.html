@@ -36,19 +36,7 @@
 
       }
 
-
-
     </style>
-    <!-- Google tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
-    </script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-DMMBE3ZN0W');
-    </script>
   </head>
 
   <body class="work-item">
@@ -57,15 +45,21 @@
         <a href="../../index.html"><strong>James Garnham</strong></a>
       </div>
       <div class="break"></div>
-      <div class="work">
-        <a href="../../index.html">Work</a>
+      <div class="nav-links">
+        <div class="work">
+          <a href="../../index.html">Work</a>
+        </div>
+        <div class="about">
+          <a href="../../about.html">About</a>
+        </div>
+        <div class="pro-bono">
+          <a href="../../pro-bono.html">Pro bono</a>
+        </div>
+        <div class="comments-link">
+          <a href="../../feedback.html">Feedback</a>
+        </div>
       </div>
-      <div class="about">
-        <a href="../../about.html">About</a>
-      </div>
-      <div class="pro-bono">
-        <a href="../../pro-bono.html">Pro bono</a>
-      </div>
+      <button class="nav-theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" onclick="toggleTheme()"></button>
     </nav>
     <main class="wrapper">
       
@@ -78,15 +72,12 @@
       </header>
       <div class="hero-img">
        
-
         <picture class="fade-in">
           <source media="(max-width: 800px)" srcset="../../img/clients/weconvene/weconvene-hero-800-2@2x.webp" />
           <source media="(min-width: 801px)" srcset="../../img/clients/weconvene/weconvene-hero@2x.webp" />
           <img src="../../img/clients/weconvene/weconvene-hero@2x.webp" alt="Weconvene quiz app start screens for mobile and presentation" />
         </picture>
   
-
-
       </div>
 
       <div class="panel-text">
@@ -132,14 +123,12 @@
       </div>
  -->
 
-
-<picture>
-  <source media="(max-width: 800px)" srcset="../../img/clients/weconvene/weconvene-thought-800@2x.webp" />
-  <source media="(min-width: 801px)" srcset="../../img/clients/weconvene/weconvene-thought-1300@2x.webp" />
-  <source media="(min-width: 1301px)" srcset="../../img/clients/weconvene/weconvene-thought@2x.webp" />
-  <img src="../../img/clients/weconvene/weconvene-thought@2x.webp" class="fade-in" loading="lazy" alt="Some of the thinking behind the brand and ui/ux" title="Some of the thinking behind the brand and ui/ux" />
-</picture>
-
+      <picture>
+        <source media="(max-width: 800px)" srcset="../../img/clients/weconvene/weconvene-thought-800@2x.webp" />
+        <source media="(min-width: 801px)" srcset="../../img/clients/weconvene/weconvene-thought-1300@2x.webp" />
+        <source media="(min-width: 1301px)" srcset="../../img/clients/weconvene/weconvene-thought@2x.webp" />
+        <img src="../../img/clients/weconvene/weconvene-thought@2x.webp" class="fade-in" loading="lazy" alt="Some of the thinking behind the brand and ui/ux" title="Some of the thinking behind the brand and ui/ux" />
+      </picture>
 
       <div class="panel-text"><h2>Some of the original working thoughts behind the brand and user interface. It was great to have the opportunity to bring the brand to life! The connection between the ‘c’ and the ‘o’ became the basis for the thought behind the playful, ‘fun’ dots that give life in static or animated form on the canvas.</h2></div>
 
@@ -149,11 +138,7 @@
         <img src="../../img/clients/weconvene/anatomy@2x.webp" class="fade-in" loading="lazy" alt="The anatomy of the brand and user interface on a participants mobile" title="The anatomy of the brand and user interface on a participants mobile" />
       </picture>
 
-      
-
-
       <div class="panel-text"><h2>Shown above is the &OpenCurlyQuote;anatomy&CloseCurlyQuote; of the quiz app. Utilising the new brand, form now informs function.</h2></div>
-
 
       <picture>
         <source media="(max-width: 768px)" srcset="../../img/clients/weconvene/iconography-768@2x.webp" />
@@ -161,60 +146,50 @@
         <img src="../../img/clients/weconvene/iconography@2x.webp" class="fade-in" loading="lazy" alt="The anatomy of the brand and user interface on a participants mobile" title="The anatomy of the brand and user interface on a participants mobile" />
       </picture>
 
-
-
       <div class="panel-text"><h2>Shown above are some of the quiz icons and their respective application screens. These inform users, both negatively and positively, as they progress through the quiz.</h2></div>
  
+      <div class="player">
+        <video class="player-video" src="../../video/weconvenedots.mp4#t=0.001" playsinline></video>
+        <div class="player-controls">
+          <div class="play-btn">
+            <button class="player-btn toggle-play noHighlights" title="Toggle Play">
+              <svg class="" width="45" height="45" viewBox="0 0 45 45">
+                <title>play</title>
+                <path d="M36.77,23.42,12.36,37.48V9.37Z"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
 
-        <div class="player">
-          <video class="player-video" src="../../video/weconvenedots.mp4#t=0.001" playsinline></video>
-            <div class="player-controls">
-              <div class="play-btn">
-                <button class="player-btn toggle-play noHighlights" title="Toggle Play">
-                  <svg class="" width="45" height="45" viewBox="0 0 45 45">
-                    <title>play</title>
-                    <path d="M36.77,23.42,12.36,37.48V9.37Z"></path>
-                  </svg>
-                </button>
+      <picture>
+        <source media="(max-width: 768px)" srcset="../../img/clients/weconvene/dots-colourways-768@2x.webp" />
+        <source media="(min-width: 769px)" srcset="../../img/clients/weconvene/dots-colourways@2x.webp" />
+        <img src="../../img/clients/weconvene/dots-colourways@2x.webp" class="fade-in" loading="lazy" alt="The flexibility of the colour ways with the fun dots" title="The flexibility of the colour ways with the fun dots" />
+      </picture>
+
+      <div class="panel-text"><h2>Shown above are is the particle animation with a little interaction and some examples of how the ‘fun’ dots can work in differing colour ways. Notice each screen has a dot colour that disappears. Noice.</h2></div>
+
+      <picture>
+        <source media="(max-width: 800px)" srcset="../../img/clients/weconvene/promoscreen-800@2x.webp" />
+        <source media="(min-width: 801px)" srcset="../../img/clients/weconvene/promoscreen@2x.webp" />
+        <img src="../../img/clients/weconvene/promoscreen@2x.webp" class="fade-in" loading="lazy" alt="The flexibility of the colour ways with the fun dots" title="The flexibility of the colour ways with the fun dots" />
+      </picture>
+
+      <div class="panel-text"><h2>One of a number of screens to promote the quiz application on an accompanying promotional website.</h2></div>
+      <!--
+              <div class="col-full-wdith weconvene">
+                <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
               </div>
-            </div>
-        </div>
+              <br>-->
 
-
-
-        <picture>
-          <source media="(max-width: 768px)" srcset="../../img/clients/weconvene/dots-colourways-768@2x.webp" />
-          <source media="(min-width: 769px)" srcset="../../img/clients/weconvene/dots-colourways@2x.webp" />
-          <img src="../../img/clients/weconvene/dots-colourways@2x.webp" class="fade-in" loading="lazy" alt="The flexibility of the colour ways with the fun dots" title="The flexibility of the colour ways with the fun dots" />
-        </picture>
-
-
-
-        <div class="panel-text"><h2>Shown above are is the particle animation with a little interaction and some examples of how the ‘fun’ dots can work in differing colour ways. Notice each screen has a dot colour that disappears. Noice.</h2></div>
-
-        <picture>
-          <source media="(max-width: 800px)" srcset="../../img/clients/weconvene/promoscreen-800@2x.webp" />
-          <source media="(min-width: 801px)" srcset="../../img/clients/weconvene/promoscreen@2x.webp" />
-          <img src="../../img/clients/weconvene/promoscreen@2x.webp" class="fade-in" loading="lazy" alt="The flexibility of the colour ways with the fun dots" title="The flexibility of the colour ways with the fun dots" />
-        </picture>
-
-
-
-
-        <div class="panel-text"><h2>One of a number of screens to promote the quiz application on an accompanying promotional website.</h2></div>
-<!--
-        <div class="col-full-wdith weconvene">
-          <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
-        </div>
-        <br>-->
-
-<!--
-        <div class="col-full-wdith">
-          <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
-          <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="" title="" />
-        </div>
-        <div class="panel-text"><h2>Here are the Veblen wine cards.</h2></div>
--->
+      <!--
+              <div class="col-full-wdith">
+                <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
+                <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="" title="" />
+              </div>
+              <div class="panel-text"><h2>Here are the Veblen wine cards.</h2></div>
+      -->
       <!--
       <div class="col-full-wdith">
         <img src="../../img/clients/weconvene/veblen-wine-cards-2.jpg" alt="" title="" />
@@ -222,75 +197,73 @@
       <div class="panel-text"><h2>Here are the Veblen wine cards.</h2></div>
 -->
 
-
-<div class="color-wrap">
-  <div class="static-quad from-left slide-in">
-    <div><img src="../../img/clients/weconvene/question1@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question one" title="Example of user interface on question one" /></div>
-    <div><img src="../../img/clients/weconvene/question2@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question two" title="Example of user interface on question two" /></div>
-    <div><img src="../../img/clients/weconvene/question3@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question three" title="Example of user interface on question three" /></div>
-    <div><img src="../../img/clients/weconvene/question4@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question four" title="Example of user interface on question four" /></div>
-  </div>
-</div>
-<div class="panel-text"><h2>A few of the question screens, showing four types: ordering, two truths one lie, rating and a basic question.</h2></div>
-<div class="col-full-wdith weconvene">
-  <picture>
-    <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/2-480@2x.jpg" />
-    <source media="(min-width: 701px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
-    <img src="../../img/clients/weconvene/2-768@2x.jpg" class="fade-in" loading="lazy"  alt="Screenshot from promo website" title="Screenshot from promo website" />
-  </picture>
-</div>
-<div class="panel-text"><h2>Another screenshot from the promotional website. I really like the way the brand elements spring into life in this visual! They give a good sense of the collaborative fun that can be had with the app.</h2></div>
-
-
-<!--
-<div class="split5050 weconvene">
-  <div>
-    <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="" title="" />
-  </div>
-  <div>
-    <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
-  </div>
-</div>
-<div class="panel-text"><h2>A couple of promotional screens from the promo website for the quiz.</h2></div>
--->
-<!--
-      <div class="two-col-right veblen">
-        <div>
-          <h4 class="col-header">Business cards</h4>
-          <p>The business cards are gold foiled into GFSmith xyz.</p>
-        </div>
-        <div>
-          <picture>
-            <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/3-768@2x.jpg" />
-            <source media="(max-width: 4000px)" srcset="../../img/clients/weconvene/3-768@2x.jpg" />
-            <img src="./../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
-          </picture>
+      <div class="color-wrap">
+        <div class="static-quad from-left slide-in">
+          <div><img src="../../img/clients/weconvene/question1@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question one" title="Example of user interface on question one" /></div>
+          <div><img src="../../img/clients/weconvene/question2@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question two" title="Example of user interface on question two" /></div>
+          <div><img src="../../img/clients/weconvene/question3@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question three" title="Example of user interface on question three" /></div>
+          <div><img src="../../img/clients/weconvene/question4@2x.png" class="fade-in" loading="lazy"  alt="Example of user interface on question four" title="Example of user interface on question four" /></div>
         </div>
       </div>
+      <div class="panel-text"><h2>A few of the question screens, showing four types: ordering, two truths one lie, rating and a basic question.</h2></div>
+      <div class="col-full-wdith weconvene">
+        <picture>
+          <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/2-480@2x.jpg" />
+          <source media="(min-width: 701px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
+          <img src="../../img/clients/weconvene/2-768@2x.jpg" class="fade-in" loading="lazy"  alt="Screenshot from promo website" title="Screenshot from promo website" />
+        </picture>
+      </div>
+      <div class="panel-text"><h2>Another screenshot from the promotional website. I really like the way the brand elements spring into life in this visual! They give a good sense of the collaborative fun that can be had with the app.</h2></div>
 
-      <div class="two-col-left veblen">
+      <!--
+      <div class="split5050 weconvene">
         <div>
-          <picture>
-            <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
-            <source media="(max-width: 4000px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
-            <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="Origami Energy sitemap" />
-          </picture>
+          <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="" title="" />
         </div>
         <div>
-          <h4 class="col-header">Building dreams</h4>
-          <p>I had a lot of fun putting this illustration together, taking elements from the article and bringing them to life! That is my wife laying down in the backgound?!</p>
+          <img src="../../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
         </div>
       </div>
+      <div class="panel-text"><h2>A couple of promotional screens from the promo website for the quiz.</h2></div>
+      -->
+      <!--
+            <div class="two-col-right veblen">
+              <div>
+                <h4 class="col-header">Business cards</h4>
+                <p>The business cards are gold foiled into GFSmith xyz.</p>
+              </div>
+              <div>
+                <picture>
+                  <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/3-768@2x.jpg" />
+                  <source media="(max-width: 4000px)" srcset="../../img/clients/weconvene/3-768@2x.jpg" />
+                  <img src="./../img/clients/weconvene/3-768@2x.jpg" alt="" title="" />
+                </picture>
+              </div>
+            </div>
 
-      <div class="color-wrap weconvene">
-        <div class="static-trio">
-          <div class="col-full-wdith"><img src="../../img/clients/weconvene/3-768@2x.jpg" alt="Istesso website homepage" /><img src="../../img/clients/weconvene/2-768@2x.jpg" alt="Istesso website homepage" /></div>
-        </div>
-      </div>
-      <div class="panel-text">
-        <h2>This is the homepage of the Istesso website, it had three image variations that randomly changed when users visited the site, all based on the theme of Finding Nature's rhythm. Shown here are Icelandic fjords showing the veins of consistent water movement over years of flow.</h2>
-      </div>
--->
+            <div class="two-col-left veblen">
+              <div>
+                <picture>
+                  <source media="(max-width: 700px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
+                  <source media="(max-width: 4000px)" srcset="../../img/clients/weconvene/2-768@2x.jpg" />
+                  <img src="../../img/clients/weconvene/2-768@2x.jpg" alt="Origami Energy sitemap" />
+                </picture>
+              </div>
+              <div>
+                <h4 class="col-header">Building dreams</h4>
+                <p>I had a lot of fun putting this illustration together, taking elements from the article and bringing them to life! That is my wife laying down in the backgound?!</p>
+              </div>
+            </div>
+
+            <div class="color-wrap weconvene">
+              <div class="static-trio">
+                <div class="col-full-wdith"><img src="../../img/clients/weconvene/3-768@2x.jpg" alt="Istesso website homepage" /><img src="../../img/clients/weconvene/2-768@2x.jpg" alt="Istesso website homepage" /></div>
+              </div>
+            </div>
+            <div class="panel-text">
+              <h2>This is the homepage of the Istesso website, it had three image variations that randomly changed when users visited the site, all based on the theme of Finding Nature's rhythm. Shown here are Icelandic fjords showing the veins of consistent water movement over years of flow.</h2>
+            </div>
+      -->
 
       <!--
       <div class="color-wrap">
@@ -304,7 +277,6 @@
           </div>
         </div>
       </div>
-
 
       <div class="slider-wrap veblen">
         <div class="glide">
@@ -374,7 +346,7 @@
         <h3>Project navigation</h3>
         <div class="holder"><a href="../veblen-wine/" class="disc-btn nudge-right">Prev</a><a href="../christianity-magazine/" class="disc-btn">Next</a></div>
       </div>
-      <a href="#" class="vanillatop"></a>
+      <a href="#" class="vanillatop" aria-label="Back to top"></a>
     </main><!--close wrapper-->
 
     <footer>
@@ -388,8 +360,19 @@
       <div class="container">
         <input type="checkbox" onchange="toggleTheme()" id="slider" class="switch" aria-label="Theme colour switcher" />
       </div>
-      <div class="footerText"><span class="footLeft">&copy; 2024 <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
+      <div class="footerText"><span class="footLeft">&copy; <span data-copyright-year>2026</span> <a href="/old/">James Garnham</a></span><span class="footRight">Yep, I coded this.</span></div>
     </footer>
     <script defer src="../../js/main.min.js" nonce="rAnd0mNo"></script>    
+
+    <!-- Google tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+    </script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-DMMBE3ZN0W');
+    </script>
   </body>
 </html>
