@@ -1,22 +1,27 @@
 
 import { cp, rm, readdir, readFile, writeFile } from 'node:fs/promises';
-import { join, basename } from 'node:path';
+import { join, basename, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { transform } from 'esbuild';
 
 // Create a fresh production folder
 await rm('build', { recursive: true, force: true });
 
+const sandboxPaths = new Set([join('sandbox'), join('css', 'sandbox')]);
 await cp('dist', 'build', {
   recursive: true,
-filter: path => !['.DS_Store', 'play.js'].includes(basename(path))
+  filter: path => !['.DS_Store', 'play.js'].includes(basename(path)) &&
+    !sandboxPaths.has(relative('dist', path))
 });
 
-// Compile and compress Sass
+// Compile only top-level production entry points. Sass watches the sandbox locally.
+const stylesheets = (await readdir('scss', { withFileTypes: true }))
+  .filter(file => file.isFile() && !file.name.startsWith('_') && file.name.endsWith('.scss'))
+  .map(file => `scss/${file.name}:build/css/${basename(file.name, '.scss')}.css`);
 execFileSync('sass', [
   '--style=compressed',
   '--no-source-map',
-  'scss:build/css'
+  ...stylesheets
 ], {
   stdio: 'inherit'
 });

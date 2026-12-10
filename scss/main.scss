@@ -5,7 +5,7 @@
 @use '_main-nav';
 @use '_client-pages';
 @use '_about-probono';
-@use '_forms';
+@use '_controls';
 @use '_icons';
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////
@@ -22,7 +22,7 @@ html {
   overscroll-behavior: none; //Added this 2024 to stop overscroll on Safari Web:
 }
 
-header {
+header:not(:where(.hero-text)) {
   margin-top: 7rem;
   margin-right: auto;
   margin-left: auto;

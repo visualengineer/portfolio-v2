@@ -416,7 +416,8 @@ grid-row-gap: 0px;
   }
 }
 //split paras
-.two-col-left div:nth-child(2) p {
+.two-col-left div:nth-child(2) p,
+.two-col-right div:nth-child(1) p {
   @include respond(768) {
     columns: 2; //make the text go to top
     column-gap: 2rem;
@@ -468,18 +469,7 @@ grid-row-gap: 0px;
     margin: 0 $mexl 0 $la * 1.35;
   }
 }
-//split paras
-.two-col-right div:nth-child(1) p {
-  @include respond(768) {
-    columns: 2; //make the text go to top
-    column-gap: 2rem;
-    column-fill: balance;
-  }
-  @include respond(1300) {
-    columns: 1;
-  }
-}
-
+// right col styles merged above at 419
 //image
 .two-col-right div:nth-child(2) {
   background-color: red;
@@ -594,7 +584,6 @@ grid-row-gap: 0px;
   }
   @include respond(768) {
     gap: 3vw;
-    grid-template-columns: 1fr 1fr;
   }
 
   @include respond(1000) {

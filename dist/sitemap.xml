@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://jamesgarnham.com</loc>
+        <loc>https://jamesgarnham.com/</loc>
         <lastmod>2023-01-10</lastmod>
         <changefreq>always</changefreq>
         <priority>1</priority>
@@ -19,16 +19,10 @@
         <priority>0.5</priority>
     </url>
     <url>
-        <loc>https://jamesgarnham.com/index.html</loc>
-        <lastmod>2023-01-10</lastmod>
-        <changefreq>always</changefreq>
-        <priority>0.5</priority>
+        <loc>https://jamesgarnham.com/index-archive.html</loc>
     </url>
     <url>
-        <loc>https://jamesgarnham.com/downloads/james-garnham-cv.pdf</loc>
-        <lastmod>2023-01-10</lastmod>
-        <changefreq>always</changefreq>
-        <priority>0.5</priority>
+        <loc>https://jamesgarnham.com/work/city-spare-space/</loc>
     </url>
     <url>
         <loc>https://jamesgarnham.com/work/iksuda-therapeutics/</loc>
@@ -113,5 +107,20 @@
         <lastmod>2023-01-10</lastmod>
         <changefreq>always</changefreq>
         <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://jamesgarnham.com/work/alvie-health/</loc>
+    </url>
+    <url>
+        <loc>https://jamesgarnham.com/work/ampere-analysis/</loc>
+    </url>
+    <url>
+        <loc>https://jamesgarnham.com/work/trinity-london/</loc>
+    </url>
+    <url>
+        <loc>https://jamesgarnham.com/work/personal-projects/</loc>
+    </url>
+    <url>
+        <loc>https://jamesgarnham.com/work/bates-wells/</loc>
     </url>
 </urlset>

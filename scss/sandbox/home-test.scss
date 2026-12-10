@@ -1,5 +1,5 @@
-@use '_colors';
-@import 'mixins';
+@use '../colors';
+@import '../mixins';
 
 
 /////// START
@@ -312,7 +312,7 @@ btn-nav {
 */
 
 .masonry-item a:after, .masonry-item a:hover:after {
-  content:url('../img/icons/roll-arrow-2.svg');
+  content:url('../../img/icons/roll-arrow-2.svg');
   transform: scale(0.75);
     top: 0;
     left: 0;
@@ -471,7 +471,7 @@ btn-nav {
   margin-right: 0.25rem;
   background-color: var(--text-1);
   mask: var(--quote) no-repeat 0px 1px;
-  //background: url('../img/icons/quote.svg') no-repeat 0px 1px;
+  //background: url('../../img/icons/quote.svg') no-repeat 0px 1px;
   //background-color: rgba(44,6,255,0.4);
   //colors.$text-primary;
   background-size: 90%;

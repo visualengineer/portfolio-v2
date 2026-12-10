@@ -10,13 +10,14 @@
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="The portfolio of freelance designer James Garnham, 20+ years of branding, ui/ux, website design and print design experience" />
     <title>James Garnham - Freelance senior UI/UX designer, coder, animator based in London</title>
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="img/icons/browser/apple-touch-icon.png" />
+    <link rel="icon" href="img/icons/browser/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/icons/browser/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="img/icons/browser/favicon-16x16.png" />
     <link rel="canonical" href="https://jamesgarnham.com/" />
-    <link rel="manifest" href="site.webmanifest" />
-    <link rel="mask-icon" href="safari-pinned-tab.svg" color="#5bbad5" />
+    <link rel="manifest" href="img/icons/browser/site.webmanifest" />
+    <meta name="msapplication-config" content="img/icons/browser/browserconfig.xml" />
+    <link rel="mask-icon" href="img/icons/browser/safari-pinned-tab.svg" color="#5bbad5" />
     <link rel="stylesheet" media="screen" href="css/home.css" />
     <link rel="stylesheet" media="screen" href="css/main.css" />
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
@@ -37,7 +38,7 @@
       </div>
       <div class="break"></div>
       <div class="work">
-        <a href="#0.html" class="current">Work</a>
+        <a href="/" class="current">Work</a>
       </div>
       <div class="about">
         <a href="about.html">About</a>
@@ -47,38 +48,48 @@
       </div>
     </nav>
 
-    <div class="wrapper">
+    <main class="wrapper">
       <header>
+        <h1>An experienced, multi-disciplinary designer.</h1>
         <p class="intro">
-          
-          <strong class="">An experienced, multi-disciplined designer.</strong><br />I help organisations connect powerfully and emotively with the heart of their audience through UI/UX design, brand, code and bespoke print.
+          I help organisations connect powerfully and emotively with their audience through UI/UX design, brand, code and bespoke print.
         </p>
       </header>
       <div class="masonry-wrapper">
         <div class="masonry">
-          <div class="masonry-item fade-in one">
+          <div class="masonry-item fade-in">
             <a href="work/alvie-health/">
               <picture>
-                <img src="img/home/alvie@2x.png" width="1160" height="1160" alt="Alvie Health - UI/UX App Design, brand and strategy" title="Alvie Health - UI/UX App Design, brand and strategy" class="masonry-content" />
+                <img
+                  src="img/home/alvie@2x.png"
+                  srcset="img/home/alvie.png 580w, img/home/alvie@2x.png 1160w"
+                  sizes="(min-width: 2016px) 580px,
+                         (min-width: 1300px) 29vw,
+                         (min-width: 1200px) calc(46.7vw - 1.25rem),
+                         (min-width: 1000px) calc(46vw - 1.25rem),
+                         (min-width: 768px) calc(45vw - 1.25rem),
+                         (min-width: 666px) min(80vw, 580px),
+                         (min-width: 500px) 86vw,
+                         100vw"
+                  width="1160"
+                  height="1160"
+                  alt="Alvie Health - UI/UX App Design, brand and strategy"
+                  title="Alvie Health - UI/UX App Design, brand and strategy"
+                  class="masonry-content"
+                />
               </picture>
              </a>
             <span class="info">Strategy &middot; Brand &middot; Mobile App UI/UX &middot; <span class="quotemark"></span></span>
           </div>
 
-          <div class="masonry-item fade-in two">
-            <a href="work/trinity-london/">
-              <img src="img/home/trinity.png" width="1160" height="1160" alt="Trinity - Brand and UI/UX design" title="Trinity - Brand and UI/UX design" class="masonry-content" />
+        <div class="masonry-item fade-in">
+            <a href="work/istesso/">
+              <img src="img/home/istesso-2.jpg" width="580" height="854" alt="Istesso - Brand, print and UI/UX design" title="Istesso - Brand, print and UI/UX design" class="masonry-content" />
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
-          </div>
+        </div>
 
-          <div class="masonry-item fade-in three">
-            <a href="work/prominet/">
-              <img src="img/home/prominet.png" width="580" height="580" alt="Prominet - Cancer symptoms app" title="Prominet - Cancer symptoms app" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; Mobile App UI/UX</span>
-          </div>    
-          <div class="masonry-item fade-in four">
+          <div class="masonry-item fade-in">
             <a href="work/iksuda-therapeutics/">
               <picture>
                 <!--<source srcset="img/home/iksuda.svg" type="image/svg">
@@ -90,7 +101,7 @@
              </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
-          <div class="masonry-item fade-in five">
+          <div class="masonry-item fade-in">
             <a href="work/charterhouse-lagos/">
               <picture>
                 <img src="img/home/charterhouse-lagos@2x.png" width="580" height="580" alt="Charterhouse Lagos - Responsive website design, UI/UX" title="Charterhouse Lagos - Responsive website design, UI/UX" class="masonry-content" />
@@ -98,29 +109,21 @@
              </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>   
-          <!--<img src="img/home/trustees-unlimited.png" alt="Trustees Unlimited - Brand and UI/UX design" class="masonry-content" />-->
-          <div class="masonry-item fade-in six">
-            <a href="work/trustees-unlimited/">
-              <img src="img/home/trustees-unlimited.svg" width="580" height="580" alt="Trsutees Unlimted - Brand and UI/UX design" title="Trsutees Unlimted - Brand and UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print - <strong>Being polished</strong></span>
-          </div>
 
-          <div class="masonry-item fade-in seven">
-            <a href="work/mill-hill-schools/">
-              <img src="img/home/mill-hill-schools.jpg" width="1160" height="1160" alt="Mill Hill Schools - Content strategy and UI/UX design" title="Mill Hill Schools - Content strategy and UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; UI/UX</span>
+           <div class="masonry-item fade-in">
+            <a href="work/ampere-analysis/">
+                <img src="img/home/ampere-large@2x.png" width="1160" height="1708" alt="Ampere Analysis — strategy, brand and website design" class="masonry-content" />
+             </a>
+            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Communications</span>
           </div>
-
-          <div class="masonry-item fade-in eight">
-            <a href="work/traffic-matters/">
-              <img src="img/home/score@2x.png" width="580" height="851" alt="Score - Brand, social media advertising campaign and UI/UX design" title="Score - Brand, social media advertising campaign and UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Web app &middot; Coding &middot; <span class="quotemark"></span></span>
-          </div>
-
-          <div class="masonry-item fade-in nine">
+            <!--<img src="https://placehold.co/580x580?text=Co+mix" width="580" height="580" alt="x" title="x" class="masonry-content" />-->
+          <div class="masonry-item fade-in">
+            <a href="work/co-mix/"><!--https://picsum.photos/seed/co-mix/580/580-->
+                <img src="img/home/co-mix.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+             </a>
+            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
+          </div>   
+          <div class="masonry-item fade-in">
             <a href="work/my-stylist/">
               <picture>
                 <source srcset="img/home/my-stylist@2x.avif" type="image/avif">
@@ -130,134 +133,60 @@
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Web app</span>
           </div>
 
-          <div class="masonry-item fade-in ten">
-            <a href="work/logos/">
-              <img src="img/home/trustees-unlimited-rejected-580.svg" width="580" height="580" alt="Various logos" title="Various logos" class="masonry-content" />
-            </a>
-            <span class="info">A selection of smaller design applications</span>
-          </div>
-          <!--
           <div class="masonry-item fade-in">
-            <a href="work-item.html">
-              <img src="img/home/ocd.gif" alt="OCD brand and logo" title="OCD brand and logo" class="masonry-content" />
+            <a href="work/mill-hill-schools/">
+              <img src="img/home/mill-hill-schools.jpg" width="1160" height="1160" alt="Mill Hill Schools - Content strategy and UI/UX design" title="Mill Hill Schools - Content strategy and UI/UX design" class="masonry-content" />
             </a>
-          </div>-->
-
-          <div class="masonry-item fade-in eleven">
-            <a href="work/weconvene/">
-              <img src="img/home/weconvene-2@2x.png" width="1160" height="1160" alt="Weconvene quiz app" title="Weconvene quiz app" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX</span>
+            <span class="info">Strategy &middot; UI/UX</span>
           </div>
 
-          <div class="masonry-item fade-in twelve">
-            <a href="work/clarisford/">
-              <img src="img/home/clarisford-3.jpg" width="580" height="580" alt="Clarisford - Brand and UI/UX design" title="Clarisford - Brand and UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
-          </div>
-
-          <div class="masonry-item fade-in thirteen">
-            <a href="work/veblen-wine/">
-              <img src="img/home/veblen-wine-2@2x.webp" width="1160" height="1160" alt="Veblen Wine - Brand, print and marketing" title="Veblen Wine - Brand, print and marketing" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print</span>
-          </div>
-
-          <div class="masonry-item fade-in fourteen">
-            <a href="work/personal-projects/">
-              <img src="img/home/personal-projects.jpg" width="580" height="580" alt="Personal projects" title="Personal projects" class="masonry-content" />
-            </a>
-            <span class="info">Various personal projects</span>
-          </div>
-
-          <div class="masonry-item fade-in fifteen">
-            <a href="work/istesso/">
-              <img src="img/home/istesso-2.jpg" width="580" height="854" alt="Istesso - Brand, print and UI/UX design" title="Istesso - Brand, print and UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
-          </div>
-
-          <div class="masonry-item fade-in sixteen">
+          <div class="masonry-item fade-in">
             <a href="work/awake/">
               <img src="img/home/awake-logo.svg" width="580" height="573" alt="Awake logo" title="Veblen Wine - Brand, print and marketing" class="masonry-content" />
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; <span class="quotemark"></span> - <strong>Being polished</strong></span>
           </div>
 
-          <div class="masonry-item fade-in seventeen">
-            <a href="work/christianity-magazine/">
-              <picture>
-                <source srcset="img/home/christianity-magazine.avif" type="image/avif">
-                <img src="img/home/christianity-magazine.jpg" width="580" height="580" alt="Christianity Magazine - Editorial and brand design" title="Christianity Magazine - Editorial and brand design" class="masonry-content" />
-              </picture>
+
+          <div class="masonry-item fade-in">
+            <a href="work/trinity-london/">
+              <img src="img/home/trinity.png" width="1160" height="1160" alt="Trinity - Brand and UI/UX design" title="Trinity - Brand and UI/UX design" class="masonry-content" />
             </a>
-            <span class="info">Strategy &middot; Brand &middot; Editorial design &middot; <span class="quotemark"></span></span>
+            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
 
-          <div class="masonry-item fade-in eighteen">
+          <div class="masonry-item fade-in">
             <a href="work/city-spare-space/">
                 <img src="img/home/city-spare-space@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
              </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>    
 
-          <div class="masonry-item fade-in nineteen">
-            <a href="work/origami-energy/">
-              <img src="img/home/origami.svg" width="580" height="430" alt="Origami Energy - UI/UX design, brand and iconography evolution" title="Origami Energy - UI/UX design, brand and iconography evolution" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; UI/UX &middot; Iconography</span>
-          </div>
-          
-
-          <div class="masonry-item fade-in twenty">
-            <a href="work/bates-wells/">
-              <img src="img/home/bates-wells.jpg" width="580" height="580" alt="Bates Wells - UI/UX design" title="Bates Wells - UI/UX design" class="masonry-content" />
-            </a>
-            <span class="info">Strategy &middot; UI/UX - <strong>Being polished</strong></span>
-          </div> 
-          <!--
-          <div class="masonry-item fade-in">
-            <a href="work/we-convene">
-              <img src="img/home/we-convene.png" alt="We Convene - UI/UX design & coding HTML, CSS and JS" title="We Convene - UI/UX design & coding HTML, CSS and JS" class="masonry-content" />
-            </a>
-          </div>-->
-        </div>
-        <!-- end masonry-->
-
-        <!--<div class="masonry-footer">
-          <p>
-            Created with &#10084; with
-            <a href="//w3bits.com/tools/masonry-generator/" target="_blank" rel="external noopener nofollow"
-              >CSS Masonry Generator</a
-            >
-          </p>
-        </div>-->
+           <div class="masonry-item fade-in">
+            <a href="work/sarasin-partners/">
+                <img src="img/home/sarasin@2x.png" width="580" height="580" alt="x" title="x" class="masonry-content" />
+             </a>
+            <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
+          </div>       
+ 
+        </div><!-- end masonry-->
+      </div><!-- end masonry wrapper -->
+        <a href="index-archive.html"><h2>Archived projects</h2></a>
+      <div class="logo-strip">
+        <h2>Some brands I've worked with</h2>
+        <a href="about.html">
+          <img src="img/home/logo-animation-1200-960.gif" width="480" height="384" alt="A selection of brands I have worked with" />
+        </a>
       </div>
-      <!-- end masonry wrapper -->
-    </div>
+    </main><!-- end wrapper -->
     <a href="#" class="vanillatop"></a>
-    <!-- end wrapper -->
-    <!--  QUOTES:
-    “He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed
-    until we find an opportunity to have him back.” Ade Spooner Creative Director Virgin Media
-
-‘James Garnham is a hugely talented art director and a brilliant verbal and visual communicator. He combines creative vision with a real ability to listen to what is needed and affable, honest and humorous personality which makes him really great to work with. He has an almost unique ability to combine passion, perfectionism and masses of creativity with an open willingness to take feedback and implement changes. Because of these skills, he developed a great relationship with our in house magazine designer, as well as the rest of the editorial team.
- 
-As well as producing beautiful, bespoke feature designs for us for a number of years, in 2011 James was the chief architect of a full scale redesign of Christianity magazine. He listened to and clearly understood our brand values, and produced a logo and style guide which perfectly reflected them. The totally transformed magazine had an overwhelmingly positive reaction from the readers. In a climate where print magazine circulations are rapidly declining, Christianity magazine has held steady. This is, I believe, largely down to a fresh, contemporary design which supports its content.’
- 
-Ruth Mawhinney, Editor, Christianity magazine
 
 
 
 
--->
-<div class="logo-strip">
-  <h2>Some brands I've worked with</h2>
-  <a href="about.html">
-    <img src="img/home/logo-animation-1200-960.gif" width="480" height="384" alt="A selection of brands I have worked with" />
-  </a>
-</div>
+
+
+
 
     <footer>
       <div class="footerBut"><a href="about.html" class="gen-btn">Get in touch</a></div>

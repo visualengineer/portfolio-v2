@@ -243,6 +243,14 @@ p a, .footLeft a {
   }
 }
 
+p a:not(.gen-btn, .disc-btn) {
+  border-bottom: 1px dotted currentColor;
+}
+  // text-decoration: underline dotted;
+  // text-decoration-thickness: 1px;
+  // text-underline-offset: 0.08em;
+  // text-decoration-skip-ink: auto;
+
 p a:hover {
   color: var(--highlight); //colors.$text-highlight;
   //outline: 1px dotted #000;
@@ -383,7 +391,7 @@ h4, h5 {
   padding-bottom: 0.5rem;
 }
 
-header p {
+header:not(:where(.hero-text)) p {
   & a {
     color: var(--text-1); //colors.$text-primary;
     //text-underline-position: below;

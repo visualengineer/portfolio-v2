@@ -52,8 +52,6 @@
     column-gap: 2.5rem;
   }
   @include respond(1000) {
-    columns: 2;
-    column-gap: 2.5rem;
     row-gap: 2.5rem;
   }
   @include respond(1300) {
@@ -71,7 +69,7 @@
 
 
 // Below declaratin added Mar 2024 to fix Safari animation flicker bug on blue arrows:
-.masonry-item, .masonry-content, .masonry-item a, .masonry-item a:hover, .masonry-item a:after, .masonry-item a:hover:after, .masonry-item a:after, .masonry-item a:hover:after { 
+.masonry-item, .masonry-item a, .masonry-item a:hover, .masonry-item a:after, .masonry-item a:hover:after, .masonry-content { 
 -webkit-backface-visibility: hidden;
 -webkit-transform-style: preserve-3d;
 }
@@ -334,72 +332,6 @@
     mask: var(--quote) no-repeat 0px 0px;
   }
 }
-
-
-////// Order added Mar 2024 - not really working - remove from HTML adn then delete here //// use with counter?
-
-.one {
-  order:1;
-}
-.two {
-  order:2;
-}
-.three {
-  order:3;
-}
-.four {
-  order:4;
-}
-.five {
-  order:5;
-}
-.six {
-  order:6;
-}
-.seven {
-  order:7;
-}
-.eight {
-  order:8;
-}
-.nine {
-  order:9;
-}
-.ten {
-  order:10;
-}
-.eleven {
-  order:11;
-}
-.twelve {
-  order:12;
-}
-.thirteen {
-  order:13;
-}
-.fourteen {
-  order:14;
-}
-.fifteen {
-  order:15;
-}
-.sixteen {
-  order:16;
-}
-.seventeen {
-  order:17;
-}
-.eighteen {
-  order:18;
-}
-.nineteen {
-  order:19;
-}
-.twenty {
-  order:20;
-}
-
-
 
 
 ///////////////////////////////////////////////////////////////////////

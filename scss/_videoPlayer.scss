@@ -134,6 +134,8 @@ transition: opacity 150ms;
 */
 
 .player-btn {
+  display: grid;
+  place-items: center;
   position: relative;
   background: rgba(44, 6, 255, 0.5);
   //background-color: rgba(0, 0, 0, 0.7); //background: none;
@@ -141,6 +143,7 @@ transition: opacity 150ms;
   top: calc(50% - 3rem);
   left: calc(50% - 3rem);
   border: 0;
+  padding: 0;
   //color: white;
   text-align: center;
   width: 6rem;
@@ -155,6 +158,11 @@ transition: opacity 150ms;
 
   svg {
     fill: #ffffff;
+
+    // Centre the play triangle within its 45-unit viewBox.
+    > path {
+      transform: translateY(-0.925px);
+    }
   }
 
   &:hover,
