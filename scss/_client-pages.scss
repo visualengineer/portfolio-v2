@@ -129,8 +129,8 @@
 
 .tags {
   //background: red;
-  margin-top: 3rem;
-  margin-bottom: 3rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
   @include respond(1500) {
     margin-bottom: 4rem;
   }
@@ -761,30 +761,26 @@ grid-row-gap: 0px;
     //background-color: red;
   }
   @include respond(1000) {
-    //width: 90vw;
+    --panel-left-padding: 3.75vw;
+    --panel-inline-space: max(0px, calc(100% - 60vw));
     font-size: 100%;
-    //margin-right: 15vw;
-    //margin-bottom: 5vw;
-    padding: 6vh 18vw 6vw 3.75vw;
+    padding-block: 6vh 6vw;
+    padding-left: min(var(--panel-left-padding), var(--panel-inline-space));
+    padding-right: max(0px, calc(var(--panel-inline-space) - var(--panel-left-padding)));
   }
   @include respond(1200) {
-    padding-left: 3.25vw;
-  }
-  @include respond(1300) {
-    //width: 90vw;
-    padding-left: 3.25vw;
-    //padding: 4rem 10rem 4rem 0.5rem;
+    --panel-left-padding: 3.25vw;
   }
   @include respond(1500) {
-    //background-color: red;
-    padding: 7vh 14vw 5vw 16vw;
+    --panel-left-padding: 16vw;
+    padding-block: 7vh 5vw;
   }
   @include respond(2016) {
-    //margin: 0 20vw;
+    --panel-left-padding: 22rem;
+    --panel-inline-space: max(0px, calc(min(100%, 1920px) - 60vw));
     margin: 0 auto 0 auto;
     max-width: 1920px;
-    padding: 4rem 22rem 6rem 22rem;
-    //background-color: darken($background-primary, 5%);
+    padding-block: 4rem 6rem;
     background: var(--bg-3);
   }
 }
@@ -1042,7 +1038,8 @@ grid-row-gap: 0px;
   background-color: #1000dc;
 }
 
-.quote h2 {
+.quote h2,
+.panel-text.quote > p {
   color: #FFF !important;
 }
 
@@ -1192,9 +1189,13 @@ grid-row-gap: 0px;
   blockquote p {
     color: inherit;
     margin: 0;
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: $font;
     font-style: italic;
     line-height: 1.4;
+
+    @include respond(1000) {
+      font-family: Georgia, 'Times New Roman', serif;
+    }
   }
 
   .testimonial--medium blockquote p {
@@ -1207,10 +1208,13 @@ grid-row-gap: 0px;
   }
 
   .testimonial--condensed blockquote p {
-    font-family: 'Aptos Narrow', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
     font-style: normal;
     font-weight: 600;
     line-height:1.1;
+
+    @include respond(1000) {
+      font-family: 'Aptos Narrow', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+    }
   }
 
   .testimonial--upright blockquote p,
@@ -1232,11 +1236,14 @@ grid-row-gap: 0px;
   }
 
   .testimonial--short blockquote p {
-    font-family: Helvetica;
     font-size: 1.7rem;
     font-style: normal;
     font-weight: 700;
     line-height: 1.2;
+
+    @include respond(1000) {
+      font-family: Helvetica;
+    }
 
     @include respond(1300) {
       font-size: 2rem;

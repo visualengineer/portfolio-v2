@@ -1,6 +1,10 @@
 @use '_colors';
 @import 'mixins';
 
+#home header {
+  margin-bottom: 2rem; //too compressed on mobile
+}
+
 .wrapper {
   margin-right: auto;
   margin-left: auto;
