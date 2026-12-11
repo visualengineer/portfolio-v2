@@ -97,6 +97,20 @@ h2,
   }
 }
 
+:where(.work-item[class*='project--']) :is(h1, h2) {
+  @include respond(500) {
+    font-size: 1.5rem;
+  }
+
+  @include respond(1300) {
+    font-size: 1.65rem;
+  }
+
+  @include respond(2016) {
+    font-size: 2.1rem;
+  }
+}
+
 h4, h5 {
   font-size: 1.3rem;
   font-weight: 600;
@@ -528,7 +542,8 @@ input[type='text'] + label {
 
 // Buttons, project navigation and sign-offs
 
-a.disc-btn {
+a.disc-btn,
+.tags > span.disc-btn {
   font-size: 0.875rem;
   border: 1px solid  var(--bg-5);
   text-decoration: none;

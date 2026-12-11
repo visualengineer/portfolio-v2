@@ -1,3 +1,4 @@
+@use 'sass:meta';
 @use '_colors';
 @use '_mixins' as *;
 @use '_typography' as *;
@@ -46,73 +47,93 @@
   //background-color: red;
 }
 
-.hero-text {
-  //width: 90vw;
-  margin: 7rem auto 0 auto;
-  padding: 0 1.3rem;
-  //background-color: red;
-  @include respond(500) {
-    font-size: 75%; //needs checking
-    padding: 0 2.45rem;
-    //background-color: red;
-  }
+.hero-text,
+.wrapper > .hero-img:first-child {
+  margin: 7rem auto 0;
+
   @include respond(1000) {
-    //width: 90vw;
-    font-size: 100%;
-    padding: 0 2.5rem;
-    margin-right: 15vw;
     margin-bottom: 5vw;
-    //margin: 18vh 18vw 5vw 18vw;
   }
+
   @include respond(1300) {
-    //width: 90vw;
-    margin: 10rem 10rem 4rem 0.5rem;
+    margin-block: 10rem 4rem;
   }
+
   @include respond(1500) {
-    //background-color: red;
-    margin: 18vh 14vw 5vw 14vw;
+    margin-block: 18vh 5vw;
   }
+
   @include respond(2016) {
-    //margin: 0 20vw;
-    margin: 9.5vh auto 0 auto; //top was 14vh 25/11/20
     max-width: 1920px;
-    padding: 10rem 22rem 1rem 22rem;
-    //background-color: darken($background-primary, 5%);
     background: var(--bg-3);
+    border-bottom: 1px solid var(--bg-1);
   }
 }
 
-//if image appears first give hero-image the hero-text attributes
-.wrapper > .hero-img:first-child {
-  margin: 7rem auto 0 auto;
-  //padding: 0 1.3rem;
-  //background-color: red;
+.hero-text,
+.panel-text,
+.project-role {
+  --case-text-gutter: 1.3rem;
+  --case-text-start: 0px;
+  --case-text-end: 0px;
+
   @include respond(500) {
-    //padding: 0 2.5rem;
-    //background-color: red;
+    --case-text-gutter: 2.45rem;
   }
+
   @include respond(1000) {
-    //width: 90vw;
-    //margin-right: 15vw;
-    margin-bottom: 5vw;
-    margin-top: 5rem; // added 25th Nov to correct ipad landscape view with nav
-    //margin: 18vh 18vw 5vw 18vw;
+    --case-text-gutter: 2.5rem;
+    --case-text-end: 15vw;
   }
+
   @include respond(1300) {
-    //width: 90vw;
-    margin: 10rem 0 4rem 0;
+    --case-text-start: 0.5rem;
+    --case-text-end: 10rem;
   }
+
   @include respond(1500) {
-    //background-color: red;
-    margin: 18vh 0 5vw 0;
+    --case-text-start: 14vw;
+    --case-text-end: 14vw;
   }
+
   @include respond(2016) {
-    //margin: 0 20vw;
-    margin: 14vh auto 0 auto;
-    max-width: 1920px;
+    --case-text-gutter: 22rem;
+    --case-text-start: 0px;
+    --case-text-end: 0px;
+  }
+}
+
+.hero-text {
+  padding-inline: var(--case-text-gutter);
+  margin-inline: var(--case-text-start) var(--case-text-end);
+
+  @include respond(500) {
+    font-size: 75%;
+  }
+
+  @include respond(1000) {
+    font-size: 100%;
+  }
+
+  @include respond(2016) {
+    margin: 9.5vh auto 0;
+    padding-block: 10rem 1rem;
+  }
+}
+
+.wrapper > .hero-img:first-child {
+  @media only screen and (1000px <= width < 1300px) {
+    margin-top: 5rem;
+  }
+
+  @include respond(1300) {
+    margin-inline: 0;
+  }
+
+  @include respond(2016) {
+    margin: 14vh auto 0;
     padding: 0;
     //background-color: darken($background-primary, 5%);
-    background: var(--bg-3);
   }
 }
 
@@ -187,7 +208,7 @@
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////
 /* /////////////////////////////////// I M P O R T   S L I D E R  ////////////////////////////////////// */
-@import '_slider';
+@include meta.load-css('_slider');
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 .fade {
@@ -199,8 +220,6 @@
   //background: darken($background-primary, 5%);
   display: grid;
   //scroll to show two and one in a carousel
-  grid-template-rows: minmax(auto);
-  grid-template-columns: minmax(auto);
   max-width: 1920px;
   width: auto;
   margin: 0;
@@ -209,14 +228,12 @@
   @include respond(666) {
     //show one, two hidden in carousel
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: minmax(auto);
     gap: 0 3%;
   }
 
   @include respond(1000) {
     //scroll to show two and one in a carousel
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: minmax(auto);
     //gap: 0 3%;
     //grid-template-areas: '. . .' '. . .' '. . .';
     //grid-template-columns: 580px 580px 580px;
@@ -228,9 +245,6 @@
   }
   @include respond(1400) {
     gap: 0 2.5%;
-  }
-  @include respond(1500) {
-    //gap: 1.8% 5%; //removed Mar 2021 to stop multiple full-col-width x 3 falling out of box
   }
 }
 
@@ -351,14 +365,24 @@ grid-row-gap: 0px;
   }
 }
 
+.two-col-left div:nth-child(2),
+.two-col-right div:nth-child(1) {
+  margin: $me;
+
+  @include respond(500) {
+    margin: $mel * 1.5;
+  }
+
+  @include respond(768) {
+    margin: 2.2rem;
+  }
+}
+
 ////////////// T W O  C O L  L E F T - I M G / T X T /////////////////
 .two-col-left {
   background: var(--bg-3);
   @include respond(1000) {
     padding: 3rem 0;
-  }
-  @include respond(1300) {
-    padding: 5rem 0 3rem 0;
   }
 }
 //image
@@ -386,14 +410,6 @@ grid-row-gap: 0px;
 }
 //text
 .two-col-left div:nth-child(2) {
-  margin: $me;
-  //outline: 1px dotted #333;
-  @include respond(500) {
-    margin: $mel * 1.5;
-  }
-  @include respond(768) {
-    margin: 2.2rem;
-  }
   @include respond(1000) {
     margin-left: $mel * 1.75;
     margin-top: 0;
@@ -433,20 +449,16 @@ grid-row-gap: 0px;
   @include respond(1000) {
     padding-bottom: 3.5rem;
   }
+}
+
+.two-col-left,
+.two-col-right {
   @include respond(1300) {
-    padding: 5rem 0 3rem 0;
+    padding: 5rem 0 3rem;
   }
 }
 //text
 .two-col-right div:nth-child(1) {
-  margin: $me;
-  //background-color: brown;
-  @include respond(500) {
-    margin: $mel * 1.5;
-  }
-  @include respond(768) {
-    margin: 2.2rem;
-  }
   @include respond(1000) {
     margin-left: $mel * 1.75;
     margin-bottom: 1rem;
@@ -492,8 +504,6 @@ grid-row-gap: 0px;
   //background: darken($background-primary, 5%);
   display: grid;
   //scroll to show two and one in a carousel
-  grid-template-rows: minmax(auto);
-  grid-template-columns: minmax(auto);
   max-width: 1920px;
   width: auto;
   margin: 0;
@@ -502,24 +512,8 @@ grid-row-gap: 0px;
   @include respond(666) {
     //show one, two hidden in carousel
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: minmax(auto);
     gap: 2% 0; //taken out nov 16th to get margins right on 768px wide - was 2% 3%
     //padding: 6vh 0 5vw;
-  }
-
-  @include respond(1000) {
-    //scroll to show two and one in a carousel
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: minmax(auto);
-    //gap: 0 3%;
-    //grid-template-areas: '. . .' '. . .' '. . .';
-    //grid-template-columns: 580px 580px 580px;
-    //grid-template-columns: minmax(0, 3fr);
-    //grid-template-rows: minmax(0, 3fr);
-    //width: auto;
-    //margin: 0 auto;
-    //padding: 6vh 0 5vw;
-    //background-color: red;
   }
 
   //@include respond(1500) {
@@ -681,11 +675,8 @@ grid-row-gap: 0px;
   //padding-bottom: $me * 0.5;
   //padding-right: $me;
   @include respond(666) {
-    margin-top: 2.6rem;
-    padding-bottom: 0;
-  }
-  @include respond(666) {
     margin-top: 1.3rem;
+    padding-bottom: 0;
   }
 }
 
@@ -694,50 +685,12 @@ grid-row-gap: 0px;
   //border: 4px solid red;
 }
 
-// this CSS (.static-trio > div) below is duplication!??!?!?! ///////////
-// this CSS below is duplication!??!?!?! ///////////
-
 .static-quad > div {
-  //declare styles
-  //margin: 2rem 0;
-  //background-color: red;
-  //padding: 0 1.3rem; //for mobile only this is good, removed dec 2020 due to video overflow
   margin-bottom: 2rem;
-  //border: 1px dotted #ffcc00;
-  //text-align: center;
-  //align-self: center;
   justify-self: center;
-  //align-items: center;
-  //grid-column: 1 / 3;
+
   @include respond(500) {
     padding: 0;
-    //background-color: green;
-  }
-  @include respond(768) {
-    padding: 0;
-    //background-color: red;
-  }
-  @include respond(1000) {
-    //background-color: red;
-  }
-  @include respond(1600) {
-    //background-color: red;
-    //padding: 2rem;
-  }
-}
-
-.static-quad > div img,
-.static-quad > div video {
-  //width: 320px;
-  //object-fit: contain; //added oct 2022 to fit larger images in the quad //removed 2023 to fix iksuda shadow gap on mobile
-  //max-height: 70vh; //added oct 2022 to fit larger images in the quad
-  @include respond(666) {
-    //max-height: unset;
-    //max-height: 60vh; //added oct 2022 to fit larger images in the quad //removed 2023 to fix iksuda shadow gap on mobile
-  }
-  @include respond(1000) {
-    //max-height: unset;
-    //max-height: 70vh; //was 60vh added oct 2022 to fit larger images in the quad //removed 2023 to fix iksuda shadow gap on mobile
   }
 }
 
@@ -751,38 +704,51 @@ grid-row-gap: 0px;
   @include shadow;
 }
 
+.panel-text,
+.project-role {
+  padding-inline: calc(var(--case-text-gutter) + var(--case-text-start))
+    calc(var(--case-text-gutter) + var(--case-text-end));
+
+  @include respond(2016) {
+    margin-inline: auto;
+    max-width: 1920px;
+  }
+}
+
 .panel-text {
-  //width: 90vw;
-  //margin: 4rem auto 4rem auto;
-  padding: 2rem 1.3rem;
+  padding-block: 1.5rem 2rem;
+
   @include respond(500) {
-    font-size: 75%; //needs checking
-    padding: 3rem 2.45rem;
-    //background-color: red;
+    font-size: 75%;
+    padding-block: 2.5rem 3rem;
   }
   @include respond(1000) {
-    --panel-left-padding: 3.75vw;
-    --panel-inline-space: max(0px, calc(100% - 60vw));
     font-size: 100%;
-    padding-block: 6vh 6vw;
-    padding-left: min(var(--panel-left-padding), var(--panel-inline-space));
-    padding-right: max(0px, calc(var(--panel-inline-space) - var(--panel-left-padding)));
-  }
-  @include respond(1200) {
-    --panel-left-padding: 3.25vw;
+    padding-block: calc(6vh - 1rem) 6vw;
   }
   @include respond(1500) {
-    --panel-left-padding: 16vw;
-    padding-block: 7vh 5vw;
+    padding-block: calc(7vh - 1rem) 5vw;
   }
   @include respond(2016) {
-    --panel-left-padding: 22rem;
-    --panel-inline-space: max(0px, calc(min(100%, 1920px) - 60vw));
-    margin: 0 auto 0 auto;
-    max-width: 1920px;
-    padding-block: 4rem 6rem;
+    padding-block: 3rem 4rem;
     background: var(--bg-3);
   }
+}
+
+:where(
+  img,
+  picture,
+  video,
+  :is(.hero-img, .color-wrap, .static-trio, .static-quad, .static-quad2, .split5050, .slider-wrap, .player):has(img, video)
+) + .panel-text:not(.quote)::before {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  margin-bottom: 0.8rem;
+  background-color: var(--text-2);
+  -webkit-mask: url('../img/icons/panel-arrow-up.svg') center / contain no-repeat;
+  mask: url('../img/icons/panel-arrow-up.svg') center / contain no-repeat;
+  content: '';
 }
 
 .split5050 {
@@ -922,7 +888,7 @@ grid-row-gap: 0px;
 ////////////////////////////////////////////////////////////////////////////////////////////////////
 ////  I M PO R T   V I D E  O   P L A Y E R  ///////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////////////////////////////////
-@import '_videoPlayer';
+@include meta.load-css('_videoPlayer');
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////
 // JS animation classes for fading /////////////////////////////////////////////////////////////////
@@ -1135,14 +1101,9 @@ grid-row-gap: 0px;
 }
 
 .project-role {
-  padding: clamp(2rem, 5vw, 4rem) clamp(1.3rem, 4vw, 3rem);
+  padding-block: clamp(2rem, 5vw, 4rem);
   background: var(--bg-6);
   color: color-mix(in srgb, var(--highlight) 50%, transparent);
-
-  .project-role__content {
-    max-width: 76rem;
-    margin-inline: auto;
-  }
 
   h2,
   h3,
@@ -1158,6 +1119,10 @@ grid-row-gap: 0px;
   p {
     margin: 0;
   }
+}
+
+.project--ampere-analysis .project-role a:not(:hover, :focus-visible, :active) {
+  color: inherit;
 }
 
 .work-item .comments-page {
@@ -1192,19 +1157,6 @@ grid-row-gap: 0px;
     border-top: 1px solid var(--bg-5);
     color: var(--text-1);
     background-color: transparent;
-  }
-
-  .testimonial--lead {
-    column-span: all;
-    padding-top: 0;
-    border-top: 0;
-
-    @include respond(1000) {
-      blockquote {
-        column-count: 2;
-        column-gap: clamp(1.75rem, 3.5vw, 4rem);
-      }
-    }
   }
 
   blockquote p {

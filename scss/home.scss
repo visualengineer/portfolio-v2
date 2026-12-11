@@ -1,5 +1,4 @@
-@use '_colors';
-@import 'mixins';
+@use '_mixins' as *;
 
 #home header {
   margin-bottom: 2rem; //too compressed on mobile

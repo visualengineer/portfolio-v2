@@ -22,20 +22,25 @@ button, input[type="submit"], input[type="reset"] {
 .martop {
   margin: 2rem 0 0 0;
 }
-.gen-btn:hover, a.gen-btn {
-  //font-size: initial;
-  //border: 1px solid colors.$field-border;
+a.gen-btn,
+.gen-btn:hover {
   text-decoration: none;
   color: var(--bg-1);
-  background-color: var(--text-1); //colors.$text-primary;
-  //border-radius: 1.5rem;
 }
-.gen-btn:hover, a:hover.gen-btn {
-  //border: 1px solid colors.$text-primary;
-  background-color:  var(--highlight); //colors.$text-highlight;
-  color:  var(--bg-1); //colors.$blue-primary;
+
+a.gen-btn {
+  background-color: var(--text-1);
+}
+
+.gen-btn:hover,
+a.gen-btn:hover {
+  background-color: var(--highlight);
   transition: background-color 0.2s;
   transition-timing-function: cubic-bezier(.78,.22,1,.99);
+}
+
+a.gen-btn:hover {
+  color: var(--bg-1);
 }
 
 input:active {

@@ -4,9 +4,9 @@ Line numbers refer to the source at the time of review and may move as edits are
 
 | # | Status | Page URL | Source file and line | Edit |
 |---|---|---|---|---|
-| 2 | To do | [City Spare Space](https://jamesgarnham.com/work/city-spare-space/) | `dist/work/city-spare-space/index.html:111` | Story slide. Remove the source with `srcset="x"` and remove the `media` attribute from the remaining source. Keep the fallback image. |
-| 3 | To do | [City Spare Space](https://jamesgarnham.com/work/city-spare-space/) | `dist/work/city-spare-space/index.html:120` | Market slide. Remove the source with `srcset="x"` and remove the `media` attribute from the remaining source. Keep the fallback image. |
-| 5 | To do | [Bates Wells](https://jamesgarnham.com/work/bates-wells/) | `dist/work/bates-wells/index.html:61` | The 320w and 640w hero files are missing. Keep the working `src` and remove `srcset` and `sizes` for now. When smaller variants are available, restore both attributes using the actual image widths and a fallback size. |
+| 2 | Done | [City Spare Space](https://jamesgarnham.com/work/city-spare-space/) | `dist/work/city-spare-space/index.html:111` | ~~Story slide. Remove the source with `srcset="x"` and remove the `media` attribute from the remaining source. Keep the fallback image.~~ |
+| 3 | Done | [City Spare Space](https://jamesgarnham.com/work/city-spare-space/) | `dist/work/city-spare-space/index.html:120` | ~~Market slide. Remove the source with `srcset="x"` and remove the `media` attribute from the remaining source. Keep the fallback image.~~ |
+| 5 | Done | [Bates Wells](https://jamesgarnham.com/work/bates-wells/) | `dist/work/bates-wells/index.html:61` | ~~The 320w and 640w hero files are missing. Keep the working `src` and remove `srcset` and `sizes` for now. When smaller variants are available, restore both attributes using the actual image widths and a fallback size.~~ |
 | 6 | Done | [Bates Wells](https://jamesgarnham.com/work/bates-wells/) | `dist/work/bates-wells/index.html:114` | ~~Style guide. Remove the mobile `<source>` pointing to My Stylist. Keep the Bates Wells image.~~ |
 | 7 | Done | [Bates Wells](https://jamesgarnham.com/work/bates-wells/) | `dist/work/bates-wells/index.html:120` | ~~Grid and mobile panels. Remove the mobile `<source>` pointing to My Stylist. Keep the Bates Wells image.~~ |
 | 8 | Done | [Bates Wells](https://jamesgarnham.com/work/bates-wells/) | `dist/work/bates-wells/index.html:126` | ~~Inner page header. Remove the mobile `<source>` pointing to My Stylist. Keep the Bates Wells image.~~ |

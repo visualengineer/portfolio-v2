@@ -1,7 +1,7 @@
 // all below copied from home-test
 
-@use '_colors';
-@import 'mixins';
+@use '../colors';
+@use '../mixins' as *;
 
 /////////////////// START NEW
 

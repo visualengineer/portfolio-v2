@@ -7,14 +7,13 @@
 @use '_about-probono';
 @use '_controls';
 @use '_icons';
-@use '_project-styles';
+@use '_client-specific-styles';
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 //NEED TO DECLARE PADDINGS AND MARGINS AS VARIABLES WITHIN CLASSES THAT GET APPLIED TO ELEMENTS - ALSO FONTS
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 html {
   font-family: $font;
-  color: var(--text-1);
   color: var(--text-1);
   background: var(--bg-1);
   scroll-behavior: smooth;
