@@ -1043,7 +1043,7 @@ grid-row-gap: 0px;
   color: #FFF !important;
 }
 
-.project-contact {
+.sayhello {
   --contact-blue: #2c06ff;
   display: flex;
   flex-direction: column;
@@ -1063,7 +1063,7 @@ grid-row-gap: 0px;
     text-align: left;
   }
 
-  .project-contact__portrait {
+  .sayhello__portrait {
     position: relative;
     width: 215px;
     max-width: 100%;
@@ -1077,12 +1077,7 @@ grid-row-gap: 0px;
     }
 
     img {
-      position: absolute;
-      inset: -26.24% auto auto -63.09%;
-      width: 357.39%;
-      max-width: none;
-      height: auto;
-      transform: rotate(-1.98deg);
+      width: 100%;
     }
 
     &::after {
@@ -1095,7 +1090,7 @@ grid-row-gap: 0px;
     }
   }
 
-  .project-contact__content {
+  .sayhello__content {
     max-width: 345px;
     font-family: 'Helvetica Neue', $font;
 
@@ -1139,9 +1134,35 @@ grid-row-gap: 0px;
   }
 }
 
+.project-role {
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.3rem, 4vw, 3rem);
+  background: var(--bg-6);
+  color: color-mix(in srgb, var(--highlight) 50%, transparent);
+
+  .project-role__content {
+    max-width: 76rem;
+    margin-inline: auto;
+  }
+
+  h2,
+  h3,
+  p {
+    color: inherit;
+  }
+
+  h2 {
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
 .work-item .comments-page {
   max-width: 1600px;
-  padding: 8rem clamp(1.3rem, 4.5vw, 4.5rem) 4rem;
+  padding: 8rem clamp(1.3rem, 4.5vw, 4.5rem) 0;
 }
 
 .comments-heading {

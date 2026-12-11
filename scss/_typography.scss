@@ -12,7 +12,7 @@ $font: system-ui, -apple-system, BlinkMacSystemFont, 'Inter UI', 'SegoeUI', 'Hel
   background: var(--highlight); //colors.$text-highlight;
 }
 
-p, .color-wrap p, table, ul {
+p, h3, .color-wrap p, table, ul {
   font-size: 1.3rem;
   font-family: inherit; // font-family: $font;
   font-weight: 350; // font-weight: inherit;
@@ -28,12 +28,18 @@ p, .color-wrap p, table, ul {
 
 h1,
 h2,
+h3,
 p {
   text-wrap: balance;
   @include respond(1000) {
     //letter-spacing: -0.5px;
     letter-spacing: -0.01em;
   }
+}
+
+h3 {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
 }
 
 h1 {
@@ -162,7 +168,7 @@ h4::before, h5::before {
 
 // Project tags
 
-.tags h3 {
+.tags h4 {
   //font-weight: 600;
   letter-spacing: 0.02rem;
   margin: 2.2rem 0 0.5rem 0.1rem;
@@ -257,7 +263,10 @@ p a:hover {
   }
 }
 
-.istesso h2, .panel-text.istesso p, .istesso .asterisk,  .istesso .asterisk a {
+:is(.istesso, .panel--branded) h2,
+.panel-text:is(.istesso, .panel--branded) p,
+:is(.istesso, .panel--branded) .asterisk,
+:is(.istesso, .panel--branded) .asterisk a {
   color: var(--text-2);
 }
 

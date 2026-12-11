@@ -19,84 +19,9 @@
     <meta name="msapplication-config" content="../../img/icons/browser/browserconfig.xml" />
     <link rel="mask-icon" href="../../img/icons/browser/safari-pinned-tab.svg" color="#5bbad5" />
     <link rel="stylesheet" media="screen" href="../../css/main.css" />
-    <style>
-      :root {
-        --main-bg-color: #092a3b;
-      }
-      .none {
-        background-color: #161e36;
-      }
-      .brands {
-        max-width: 100%;
-      }
-       /* All for the sake of consistent shadows... huff... */
-      .static-quad2.mystylist div img, .static-quad2.mystylist div.player {
-        box-shadow: 7px 7px 30px #D9C9CA;
-        /*width: 320px;*/
-      }
-      .static-quad2.mystylist img, .static-quad2.mystylist div.player video {
-        max-width: 300px;
-      }
-      .static-quad2.mystylist div.player {
-        border-radius: 1rem;
-      }
-      .player {
-        margin-top: 1.3rem;
-      }
-      .player .desktop {
-        display:none;
-      }
-      @media screen and (min-width: 666px) {
-        .player {
-          margin-top: 2.6rem;
-        }
-        .static-quad2 div:nth-child(4) img {
-          margin-top: 2.6rem;
-        }
-      }
-      @media screen and (min-width: 768px) {
-        .static-quad2 div:nth-child(4) img {
-          margin-top: 1.3rem;
-        }
-      }
-      @media screen and (min-width: 1000px) {
-        .static-quad2.mystylist img, .static-quad2.mystylist div.player video {
-          max-width:320px;
-        }
-        .player .desktop {
-        display:block;
-      }
-      .player .mobile {
-        display: none;
-      }
-      }
-
-      @media screen and (min-width: 1300px) {
-        .player {
-          margin-top: 0;
-        }
-        .static-quad2.mystylist img, .static-quad2.mystylist div.player video {
-          max-width:280px;
-        }
-        .brands {
-          max-width: 70%;
-        }
-      }
-      @media screen and (min-width: 1500px) {
-      .static-quad2.mystylist img, .static-quad2.mystylist div.player video {
-          max-width: 320px;
-        }
-      }
-
-      /* master reset */
-      .static-quad2 div video {
-        margin-top: 0 !important;
-      }
-
-    </style>
   </head>
 
-  <body class="work-item">
+  <body class="work-item project--my-stylist">
     <nav>
       <div class="james">
         <!-- link one -->
@@ -159,7 +84,7 @@
         <p>The homepage for My Stylist needed to be inclusive, catering for women of all shapes and sizes; be light, friendly and communicate joy. The image I used spanned those concepts well; the human diversity is beautiful, the palette: gentle, feminine and modern; the joy, palpable.</p>
       </div>
 
-      <div class="color-wrap rounded" style="background-color: #f7ece9; margin-top: 0;">
+      <div class="color-wrap rounded panel--blush-flush">
         <!--#fff7f8-->
         <div class="static-quad2 mystylist from-left slide-in appear">
           <div>
@@ -234,14 +159,44 @@
 
       <div class="panel-text"><p>At the end of the styling discovery process - the user journey - three outfits are suggested based on their personal criteria. Here is one of the outfits. A user can then click affiliate links to purchase items they liked.</p></div>
       <picture>
-        <source media="(max-width:768px)" srcset="../../img/clients/my-stylist/other-styles-smaller@2x.png" />
-        <img src="../../img/clients/my-stylist/other-styles@2x.png" loading="lazy" width="1920" height="2635" alt="The two other style options shown on desktop" title="My Stylist - Other style options on desktop" />
+        <source
+          media="(max-width: 768px)"
+          type="image/webp"
+          srcset="../../img/clients/my-stylist/other-styles-smaller.webp 768w,
+                  ../../img/clients/my-stylist/other-styles-smaller@2x.webp 1536w"
+          sizes="100vw"
+          width="768"
+          height="1382"
+        />
+        <source
+          media="(min-width: 769px)"
+          type="image/avif"
+          srcset="../../img/clients/my-stylist/other-styles.avif 1920w,
+                  ../../img/clients/my-stylist/other-styles@2x.avif 3840w"
+          sizes="(min-width: 1920px) 1920px, 100vw"
+        />
+        <img src="../../img/clients/my-stylist/other-styles.webp" loading="lazy" decoding="async" width="1920" height="2635" alt="Two outfit recommendations in the My Stylist interface" />
       </picture>
       <div class="panel-text"><p>Other outfit style examples that could be recommended.</p></div>
 
       <picture>
-        <source media="(max-width:768px)" srcset="../../img/clients/my-stylist/outfits-mobile-2x@2x.png" />
-        <img src="../../img/clients/my-stylist/outfits-mobile-4x@2x.png" loading="lazy" alt="Outfit styles and outfit overview mobile UI design pages" title="Mobile UI design for outfit pages" />
+        <source
+          media="(max-width: 768px)"
+          type="image/avif"
+          srcset="../../img/clients/my-stylist/outfits-mobile-2x-768.avif 768w,
+                  ../../img/clients/my-stylist/outfits-mobile-2x-1536.avif 1536w"
+          sizes="100vw"
+          width="1620"
+          height="7144"
+        />
+        <source media="(max-width: 768px)" type="image/webp" srcset="../../img/clients/my-stylist/outfits-mobile-2x.webp" width="768" height="3387" />
+        <source
+          type="image/avif"
+          srcset="../../img/clients/my-stylist/outfits-mobile-4x.avif 1920w,
+                  ../../img/clients/my-stylist/outfits-mobile-4x@2x.avif 3840w"
+          sizes="(min-width: 1920px) 1920px, 100vw"
+        />
+        <img src="../../img/clients/my-stylist/outfits-mobile-4x.webp" width="1920" height="3985" loading="lazy" decoding="async" alt="Outfit styles and outfit overview mobile UI design pages" title="Mobile UI design for outfit pages" />
       </picture>
 
       <div class="panel-text"><p>Here is how those three outfits would be displayed on mobile along with the overview page, where all outfits are previewed alongside helpful styling information for the user. (If you're viewing on handheld devices I just put two of the outfits)</p></div>
@@ -249,7 +204,7 @@
       <!--<img src="../../img/clients/my-stylist/body-shape-desktop@2x.png" loading="lazy" alt="Shown here are outfit styles and outfit overview pages on mobile" title="Mobile outfit pages for mobile" />
       <div class="panel-text"><h2>Body shape.</h2></div>-->
 
-      <div class="static-trio" style="background-color: #F2E6E7">
+      <div class="static-trio panel--rose">
         <div class="col-full-wdith">
           <div class="player">
             <video class="player-video brands" src="../../video/brand-selection-desktop.mp4#t=0.001" width="2728" height="1532" muted playsinline autoplay loop></video>
@@ -265,13 +220,13 @@
       <img src="../../img/clients/my-stylist/colour-breakdown.png" alt="A model to demonstrate how colour balance should be through the brand communications" title="Brand colour balance" />
       <div class="panel-text"><h2>This visual shows the brand colour balance I had in mind.</h2></div>
 
-            <div class="static-trio" style="background-color: #c9b5ac">
+            <div class="static-trio panel--taupe">
               <div class="col-full-wdith"><img src="../../img/clients/my-stylist/home-1.png" alt="Home 1" title="Home 1" /></div>
             </div>
 
             <div class="panel-text"><h2>Shown above is the full homepage on mobile</h2></div>
 
-            <div class="static-trio" style="background-color: #f7ece9">
+            <div class="static-trio panel--blush">
               <div class="col-full-wdith"><img src="../../img/clients/my-stylist/outfit-2.png" alt="Outfit 2" title="Outfit 2" /></div>
      
             </div>-->
@@ -313,18 +268,18 @@
 
       <div class="work-nav" id="jumper">
         <h3>Project navigation</h3>
-        <div class="holder"><a href="../mill-hill-schools/" class="disc-btn nudge-right">Prev</a><a href="../origami-energy/" class="disc-btn">Next</a></div>
+        <div class="holder"><a href="../iksuda-therapeutics/" class="disc-btn nudge-right">Prev</a><a href="../city-spare-space/" class="disc-btn">Next</a></div>
       </div>
       <a href="#" class="vanillatop" aria-label="Back to top"></a>
 
-      <section class="project-contact" aria-labelledby="project-contact-title">
-        <div class="project-contact__portrait">
-          <img src="../../img/resume/contact-portrait.png" alt="" width="3290" height="2112" loading="lazy" decoding="async" />
+      <section class="sayhello" aria-labelledby="sayhello-title">
+        <div class="sayhello__portrait">
+          <img src="../../img/resume/contact-portrait.avif" srcset="../../img/resume/contact-portrait.avif 1x, ../../img/resume/contact-portrait@2x.avif 2x" alt="" width="262" height="262" loading="lazy" decoding="async" />
         </div>
-        <div class="project-contact__content">
-          <h2 id="project-contact-title">Have a project in mind?</h2>
+        <div class="sayhello__content">
+          <h2 id="sayhello-title">Have a project in mind?</h2>
           <p>Let’s talk about what you’re working on and how I could help.</p>
-          <a href="../../about.html#contactDeats" class="gen-btn">Say hello</a>
+          <a href="&#x6d;&#x61;&#x69;&#x6c;&#x74;&#x6f;&#x3a;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x40;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x67;&#x61;&#x72;&#x6e;&#x68;&#x61;&#x6d;&#x2e;&#x63;&#x6f;&#x6d;&#x3f;&#x73;&#x75;&#x62;&#x6a;&#x65;&#x63;&#x74;&#x3d;&#x50;&#x72;&#x6f;&#x6a;&#x65;&#x63;&#x74;&#x25;&#x32;&#x30;&#x65;&#x6e;&#x71;&#x75;&#x69;&#x72;&#x79;" class="gen-btn">Say hello</a>
         </div>
       </section>
     </main><!--close wrapper-->

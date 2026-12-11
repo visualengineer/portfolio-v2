@@ -13,19 +13,21 @@
   --bg-3:#E6E5E5;      // --color-panel
   --bg-4: ＃E4E1E1;
   --bg-5: #D9D6D6;
+  --bg-6: #CCCFE6; //#C0B5FF; //role only
   --lighter: #F5F5F5;
 }
 .theme-dark {
   --text-1:#CCCCCC;
   --text-2:#999;
   --highlight:#FFFF00; //#1202fb;
-  --highlight-2:#FFFF00 //#FF7109; 
+  --highlight-2:#FFFF00; //#FF7109; 
   --highlight-3:#FF7109; 
   --bg-1:#181818;       // --color-primary
   --bg-2:#1Е1Е1E;
   --bg-3:#121212;      // --color-panel
   --bg-4:#OFOFOF;
   --bg-5: #303030;
+  --bg-6: #080131; //#15037A; //role only
   --lighter: #272727; //XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 } // goes in html tag on index page class="theme-light" //head of index page:
 

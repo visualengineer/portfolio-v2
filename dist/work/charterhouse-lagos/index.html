@@ -19,31 +19,9 @@
     <meta name="msapplication-config" content="../../img/icons/browser/browserconfig.xml" />
     <link rel="mask-icon" href="../../img/icons/browser/safari-pinned-tab.svg" color="#5bbad5" />
     <link rel="stylesheet" media="screen" href="../../css/main.css" />
-    <style>
-      .none {
-        background-color: #161e36;
-      }
-      .white {
-        background-color: #FFF;
-      }
-      .awake {
-        background-color: #F7F7F7;
-      }
-      
-      .player-controls {
-        display: none;
-      }
-
-       /* All for the sake of consistent shadows... huff... */
-       .static-quad2 div img, .static-quad2 div.player {
-        box-shadow: 7px 3px 10px #D9C9CA;
-        /*width: 320px;*/
-      }
-
-    </style>
   </head>
 
-  <body class="work-item">
+  <body class="work-item project--charterhouse-lagos">
     <nav>
       <div class="james">
         <!-- link one -->
@@ -83,13 +61,18 @@
               <source media="(min-width:769px)" srcset="../../img/clients/traffic-matters/score-hero.webp" />
               <img src="../../img/clients/awake/awake-logo-1920@2x.png" alt="Awake - Logo design" />
             </picture>-->
-      <div class="static-trio" style="background-color: rgb(1, 39, 110)">
+      <div class="static-trio panel--blue">
         <div class="col-full-wdith magnify">
           
           <picture class="fade-in">
-            <source media="(max-width:768px)" srcset="../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage@2x.png" />
-            <source media="(min-width:768px)" srcset="../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage@2x.png" />
-            <img src="../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage@2x.png" width="1366" height="7100" loading="lazy" decoding="async" alt="Information architecture flow map of the Prominet app" />
+            <source
+              type="image/avif"
+              srcset="../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage-768.avif 768w,
+                      ../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage.avif 1366w,
+                      ../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage@2x.avif 2732w"
+              sizes="(min-width: 1920px) 1920px, 100vw"
+            />
+            <img src="../../img/clients/charterhouse-lagos/charterhouse-lagos-homepage.webp" width="1366" height="7100" loading="lazy" decoding="async" alt="Full-page screenshot of the Charterhouse Lagos homepage" />
           </picture>
         </div>
       </div>
@@ -213,27 +196,27 @@
         <p>Add animation code and transitions. Glossary motion and navigation video. Brand animations.</p>
       </div>
 
+      <div class="work-nav" id="jumper">
+        <h3>Project navigation</h3>
+        <div class="holder"><a href="../city-spare-space/" class="disc-btn nudge-right">Prev</a><a href="../mill-hill-schools/" class="disc-btn">Next</a></div>
+      </div>
+
       <div class="panel-text quote" id="quote">
         <p>
           <q>I cannot recommend James highly enough. His ability to translate the most complex ideas into simple, elegant solutions, his keen eye for detail, and deep understanding of user design principles mean he consistently delivers intuitive and visually brilliant interfaces. His empathy with users ensures he creates designs that massively exceed expectations. James is head and shoulders (quite literally too!) above all the other designers I have worked with over the years, and am confident he will quickly become an invaluable asset to any team striving to create a compelling, best-in-class digital experience.</q>
         </p>
         <cite>Venetia Wynter-Blyth &ndash; Founder and CEO</cite>
       </div>
-
-      <div class="work-nav" id="jumper">
-        <h3>Project navigation</h3>
-        <div class="holder"><a href="../weconvene/" class="disc-btn nudge-right">Prev</a><a href="../bates-wells/" class="disc-btn">Next</a></div>
-      </div>
       <a href="#" class="vanillatop" aria-label="Back to top"></a>
 
-      <section class="project-contact" aria-labelledby="project-contact-title">
-        <div class="project-contact__portrait">
-          <img src="../../img/resume/contact-portrait.png" alt="" width="3290" height="2112" loading="lazy" decoding="async" />
+      <section class="sayhello" aria-labelledby="sayhello-title">
+        <div class="sayhello__portrait">
+          <img src="../../img/resume/contact-portrait.avif" srcset="../../img/resume/contact-portrait.avif 1x, ../../img/resume/contact-portrait@2x.avif 2x" alt="" width="262" height="262" loading="lazy" decoding="async" />
         </div>
-        <div class="project-contact__content">
-          <h2 id="project-contact-title">Have a project in mind?</h2>
+        <div class="sayhello__content">
+          <h2 id="sayhello-title">Have a project in mind?</h2>
           <p>Let’s talk about what you’re working on and how I could help.</p>
-          <a href="../../about.html#contactDeats" class="gen-btn">Say hello</a>
+          <a href="&#x6d;&#x61;&#x69;&#x6c;&#x74;&#x6f;&#x3a;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x40;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x67;&#x61;&#x72;&#x6e;&#x68;&#x61;&#x6d;&#x2e;&#x63;&#x6f;&#x6d;&#x3f;&#x73;&#x75;&#x62;&#x6a;&#x65;&#x63;&#x74;&#x3d;&#x50;&#x72;&#x6f;&#x6a;&#x65;&#x63;&#x74;&#x25;&#x32;&#x30;&#x65;&#x6e;&#x71;&#x75;&#x69;&#x72;&#x79;" class="gen-btn">Say hello</a>
         </div>
       </section>
     </main><!--close wrapper-->

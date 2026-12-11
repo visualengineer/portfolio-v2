@@ -19,26 +19,9 @@
     <meta name="msapplication-config" content="../../img/icons/browser/browserconfig.xml" />
     <link rel="mask-icon" href="../../img/icons/browser/safari-pinned-tab.svg" color="#5bbad5" />
     <link rel="stylesheet" media="screen" href="../../css/main.css" />
-    <style>
-      .none {
-        background-color: #161e36;
-      }
-      .istesso {
-        background-color: #092a3b;
-      }
-      .player-controls {
-        display: none;
-      }
-      /* lil video fix */
-      @media screen and (min-width: 666px) {
-        .static-quad2 div img, .static-quad2 div video {
-          margin-top: 0;
-        }
-      }
-    </style>
   </head>
 
-  <body class="work-item">
+  <body class="work-item project--istesso">
     <nav>
       <div class="james">
         <a href="../../index.html">James Garnham</a>
@@ -81,7 +64,7 @@
       <div class="panel-text">
         <p>The Istesso logo contains a line preceeding and following the logotype, representing normal immunity, I call it the, 'line of normality'. The logotype echos both autoimmune disease and their life-changing drug response to it. Scientific elegance and the roots of musicality are echoed by its beautiful flow.</p>
       </div>
-      <div class="color-wrap istesso fade-in">
+      <div class="color-wrap panel--branded fade-in">
         <div class="static-trio">
           <div class="col-full-wdith"><img src="../../img/clients/istesso/istesso-home-1@2x.webp" loading="lazy" decoding="async" alt="Istesso website homepage" /></div>
         </div>
@@ -89,7 +72,7 @@
       <div class="panel-text">
         <p>This is the homepage of the Istesso website, it had three image variations that randomly changed when users visited the site, all based on the theme of Finding Nature's rhythm. A line I came up with that really represents what they are about. Shown here are Icelandic fjords showing the veins of consistent water movement over years of flow.</p>
       </div>
-      <div class="slider-wrap istesso">
+      <div class="slider-wrap panel--branded">
         <div class="glide from-right slide-in">
           <div class="glide__track" data-glide-el="track">
             <ul class="glide__slides">
@@ -119,7 +102,7 @@
         <p>Shown here is a selection of screenshots from the mobile version of the Istesso website. The typography is elegant and understated and the imagery continues to reflect the theme of 'nature's rhythm'.</p>
       </div>
 
-      <div class="color-wrap istesso">
+      <div class="color-wrap panel--branded">
         <div class="static-quad2 fade-in">
           <div><img src="../../img/clients/istesso/sam-portrait-l.jpg" loading="lazy" decoding="async" alt="sams portrait photo" title="sams portrait photo" /></div>
           <div><img src="../../img/clients/istesso/lisa-portrait-l.jpg" loading="lazy" decoding="async" alt="lisas portrait photo" title="lisas portrait photo" /></div>
@@ -127,11 +110,11 @@
           <div><img src="../../img/clients/istesso/peter-portrait-l.jpg" loading="lazy" decoding="async" alt="peters portrait photo" title="peters portrait photo" /></div>
         </div>
       </div>
-      <div class="panel-text istesso">
+      <div class="panel-text panel--branded">
         <p>I was so taken with the spirit of the individuals behind this business, I wanted their portrait shots to convey this. To achieve this I decided to have Nerf gun battles during the photoshoot, in the hope that by being playfully engaged we might spontaneously capture their individual essence on camera.</p>
         <p class="asterisk">Photographer: <a href="http://www.colinstreater.com/people" target="_blank">Colin Streater</a></p>
       </div>
-      <div class="color-wrap rounded" style="background-color: #BBBBBB;">
+      <div class="color-wrap rounded panel--grey">
         <div class="static-quad2 from-left slide-in">
           <div><img src="../../img/clients/istesso/rejected-1@2x.png" loading="lazy" decoding="async" alt="Istesso mobile homepage - rejected concept" title="Istesso mobile homepage - rejected concept" /></div>
           <div><img src="../../img/clients/istesso/rejected-2@2x.png" loading="lazy" decoding="async" alt="Istesso mobile homepage - rejected concept" title="Istesso mobile homepage - rejected concept" /></div>
@@ -154,7 +137,7 @@
       <div class="panel-text">
         <p>Shown above are a few Istesso homepage visuals I liked, but that were not selected. Also a video of the final animated menu style for the site; I call it the 'ripple nav' as the motion echos 'nature's rhythm'.</p>
       </div>
-      <div class="color-wrap istesso">
+      <div class="color-wrap panel--branded">
         <div class="static-trio">
           <div class="col-full-wdith fade-in">
             <picture>
@@ -168,7 +151,7 @@
       <div class="panel-text">
         <p>The desktop and mobile UI design for an inner page of the wesbite – Istesso's scientific pipeline. Getting it to work well for mobile and convey accuracy with clarity was tricky...</p>
       </div>
-      <div class="color-wrap istesso">
+      <div class="color-wrap panel--branded">
         <div class="static-trio">
           <div class="col-full-wdith fade-in">
             <picture>
@@ -182,6 +165,11 @@
       <div class="panel-text">
         <p>The final Istesso business card and letterhead design. The business card was foiled yellow and white on duplexed Curious Skin Dark Blue 270g. It looked utterly stunning!</p>
       </div>
+      <div class="work-nav" id="jumper">
+        <h3>Project navigation</h3>
+        <div class="holder"><a href="../awake/" class="disc-btn nudge-right">Prev</a><a href="../co-mix/" class="disc-btn">Next</a></div>
+      </div>
+
       <div class="panel-text quote" id="quote">
         <p>
           <!--<q
@@ -194,20 +182,16 @@
         </p>
         <cite>Lisa Patel &ndash; Chief Scientific Officer</cite>
       </div>
-      <div class="work-nav" id="jumper">
-        <h3>Project navigation</h3>
-        <div class="holder"><a href="../iksuda-therapeutics/" class="disc-btn nudge-right">Prev</a><a href="../logos/" class="disc-btn">Next</a></div>
-      </div>
       <a href="#" class="vanillatop" aria-label="Back to top"></a>
 
-      <section class="project-contact" aria-labelledby="project-contact-title">
-        <div class="project-contact__portrait">
-          <img src="../../img/resume/contact-portrait.png" alt="" width="3290" height="2112" loading="lazy" decoding="async" />
+      <section class="sayhello" aria-labelledby="sayhello-title">
+        <div class="sayhello__portrait">
+          <img src="../../img/resume/contact-portrait.avif" srcset="../../img/resume/contact-portrait.avif 1x, ../../img/resume/contact-portrait@2x.avif 2x" alt="" width="262" height="262" loading="lazy" decoding="async" />
         </div>
-        <div class="project-contact__content">
-          <h2 id="project-contact-title">Have a project in mind?</h2>
+        <div class="sayhello__content">
+          <h2 id="sayhello-title">Have a project in mind?</h2>
           <p>Let’s talk about what you’re working on and how I could help.</p>
-          <a href="../../about.html#contactDeats" class="gen-btn">Say hello</a>
+          <a href="&#x6d;&#x61;&#x69;&#x6c;&#x74;&#x6f;&#x3a;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x40;&#x6a;&#x61;&#x6d;&#x65;&#x73;&#x67;&#x61;&#x72;&#x6e;&#x68;&#x61;&#x6d;&#x2e;&#x63;&#x6f;&#x6d;&#x3f;&#x73;&#x75;&#x62;&#x6a;&#x65;&#x63;&#x74;&#x3d;&#x50;&#x72;&#x6f;&#x6a;&#x65;&#x63;&#x74;&#x25;&#x32;&#x30;&#x65;&#x6e;&#x71;&#x75;&#x69;&#x72;&#x79;" class="gen-btn">Say hello</a>
         </div>
       </section>
     </main><!--close wrapper-->

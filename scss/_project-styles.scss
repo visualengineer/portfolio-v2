@@ -1,0 +1,279 @@
+// Case study overrides. Each scope matches the project class on the page body.
+
+:where(.project--alvie-health, .project--awake, .project--charterhouse-lagos, .project--personal-projects, .project--traffic-matters) {
+  .white {
+    background-color: #fff;
+  }
+}
+
+:where(.project--alvie-health, .project--awake, .project--charterhouse-lagos) {
+  .awake {
+    background-color: #f7f7f7;
+  }
+}
+
+:where(.project--alvie-health, .project--awake, .project--charterhouse-lagos, .project--co-mix, .project--istesso, .project--personal-projects, .project--traffic-matters) {
+  .player-controls {
+    display: none;
+  }
+}
+
+:where(.project--awake, .project--charterhouse-lagos, .project--personal-projects) {
+  .static-quad2 div img,
+  .static-quad2 div.player {
+    box-shadow: 7px 3px 10px #d9c9ca;
+  }
+}
+
+:where(.project--city-spare-space, .project--prominet, .project--sarasin-partners) {
+  @media (max-width: 1300px) and (min-width: 300px) {
+    .static-trio > div.magnify {
+      margin-bottom: 0;
+    }
+  }
+}
+
+:where(.project--co-mix) {
+  .panel--branded {
+    background-color: #3f3302;
+  }
+
+  @media screen and (min-width: 666px) {
+    .static-quad2 div img,
+    .static-quad2 div video {
+      margin-top: 0;
+    }
+  }
+}
+
+:where(.project--istesso) {
+  .panel--branded {
+    background-color: #092a3b;
+  }
+
+  @media screen and (min-width: 666px) {
+    .static-quad2 div img,
+    .static-quad2 div video {
+      margin-top: 0;
+    }
+  }
+}
+
+.project--iksuda-therapeutics {
+  --main-bg-color: #2603d6;
+}
+
+.project--mill-hill-schools,
+.project--my-stylist {
+  --main-bg-color: #092a3b;
+}
+
+:where(.project--trinity-london, .project--weconvene) {
+  .weconvene {
+    background-color: #f7f7f7;
+    box-shadow: none;
+  }
+}
+
+// Project-specific layout and media.
+
+:where(.project--alvie-health) {
+  .static-quad2 div img,
+  .static-quad2 div.player {
+    box-shadow: 8px 8px 20px 0px rgba(51, 57, 52, 0.25);
+    border-radius: 10px;
+  }
+
+  #originalImage {
+    transition: opacity 0.5s ease-in-out;
+  }
+}
+
+:where(.project--clarisford) {
+  @media (min-width: 768px) {
+    .hideImage {
+      display: none;
+    }
+  }
+}
+
+:where(.project--iksuda-therapeutics) {
+  .iksuda {
+    background-color: #d30505;
+  }
+}
+
+:where(.project--mill-hill-schools) {
+  .none {
+    background-color: #161e36;
+  }
+
+  .millhill {
+    background-color: #373642;
+  }
+}
+
+:where(.project--my-stylist) {
+  .brands {
+    max-width: 100%;
+  }
+
+  .static-quad2.mystylist div img,
+  .static-quad2.mystylist div.player {
+    box-shadow: 7px 7px 30px #d9c9ca;
+  }
+
+  .static-quad2.mystylist img,
+  .static-quad2.mystylist div.player video {
+    max-width: 300px;
+  }
+
+  .static-quad2.mystylist div.player {
+    border-radius: 1rem;
+  }
+
+  .player {
+    margin-top: 1.3rem;
+  }
+
+  .player .desktop {
+    display: none;
+  }
+
+  @media screen and (min-width: 666px) {
+    .player {
+      margin-top: 2.6rem;
+    }
+    .static-quad2 div:nth-child(4) img {
+      margin-top: 2.6rem;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    .static-quad2 div:nth-child(4) img {
+      margin-top: 1.3rem;
+    }
+  }
+
+  @media screen and (min-width: 1000px) {
+    .static-quad2.mystylist img,
+    .static-quad2.mystylist div.player video {
+      max-width: 320px;
+    }
+    .player .desktop {
+      display: block;
+    }
+    .player .mobile {
+      display: none;
+    }
+  }
+
+  @media screen and (min-width: 1300px) {
+    .player {
+      margin-top: 0;
+    }
+    .static-quad2.mystylist img,
+    .static-quad2.mystylist div.player video {
+      max-width: 280px;
+    }
+    .brands {
+      max-width: 70%;
+    }
+  }
+
+  @media screen and (min-width: 1500px) {
+    .static-quad2.mystylist img,
+    .static-quad2.mystylist div.player video {
+      max-width: 320px;
+    }
+  }
+
+  .static-quad2 div video {
+    margin-top: 0 !important;
+  }
+}
+
+:where(.project--origami-energy) {
+  @media only screen and (max-width: 630px) {
+    .mobile-shots {
+      display: none;
+    }
+  }
+
+  @media only screen and (min-width: 631px) {
+    .player {
+      display: none;
+    }
+  }
+}
+
+:where(.project--personal-projects) {
+  .personal {
+    background-color: #1b3d4b;
+  }
+}
+
+:where(.project--veblen-wine) {
+  .veblen {
+    background-color: rgb(40, 40, 87);
+    box-shadow: none;
+  }
+
+  .glide__slide img {
+    box-shadow: none;
+  }
+}
+
+// Panel and text styles previously set on individual elements.
+
+.project--alvie-health .panel--olive {
+  background-color: #5a5e57;
+}
+
+.project--alvie-health .quote--preserve-line-breaks {
+  white-space: pre-line;
+}
+
+:is(.project--charterhouse-lagos, .project--origami-energy, .project--prominet, .project--sarasin-partners) .panel--blue {
+  background-color: rgb(1, 39, 110);
+}
+
+.project--city-spare-space .speed-unit {
+  font-size: 80%;
+  vertical-align: top;
+  position: relative;
+  top: 0.6rem;
+}
+
+:is(.project--co-mix, .project--istesso) .panel--grey {
+  background-color: #bbbbbb;
+}
+
+.project--logos .panel--theme-surface {
+  background: var(--bg-3);
+}
+
+.project--my-stylist .panel--blush-flush {
+  background-color: #f7ece9;
+  margin-top: 0;
+}
+
+.project--my-stylist .panel--rose {
+  background-color: #f2e6e7;
+}
+
+.project--my-stylist .panel--taupe {
+  background-color: #c9b5ac;
+}
+
+.project--my-stylist .panel--blush {
+  background-color: #f7ece9;
+}
+
+.project--veblen-wine .panel--feature-width {
+  max-width: 1366px;
+}
+
+:is(.project--veblen-wine, .project--weconvene) .panel--wine {
+  background-color: rgb(40, 40, 87);
+}
