@@ -1,0 +1,59 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -92,13 +92,5 @@
+               <p>I worked with James on a project to improve branding, UI/UX, and promotional materials. He was very good at design and presenting a range of options. He listened well to what I needed, and he delivered. I look forward to working again with James again on another project. I highly recommend!</p>
+             </blockquote>
+-            <figcaption class="testimonial-credit">
+-              <svg viewBox="130 0 220 216" fill="currentColor" aria-hidden="true" focusable="false">
+-                <path d="m266.695 40.9737h-12.253v-26.8003c0-.5066-.413-.92-.92-.92h-27.547c-.507 0-.92.4134-.92.92v26.8003h-12.253v-26.8003c0-7.26668 5.906-13.1734 13.173-13.1734h27.547c7.267 0 13.173 5.90672 13.173 13.1734z" />
+-                <path d="m256.349 200.548c2.04 7.96 9.253 13.867 17.84 13.867s15.8-5.907 17.84-13.867z" />
+-                <path d="m187.468 200.548c2.04 7.96 9.254 13.867 17.84 13.867 8.587 0 15.8-5.907 17.84-13.867z" />
+-                <path d="m291.789 49.6004h-18.52v15.9334h4.973c1.507 0 2.734 1.2267 2.734 2.7334v29.2935c0 1.5067-1.227 2.7333-2.734 2.7333h-16.067c-1.506 0-2.733-1.2266-2.733-2.7333v-29.2935c0-1.5067 1.227-2.7334 2.733-2.7334h4.974v-15.9334h-79.428c-6.08 0-11.066 4.9734-11.066 11.0667v122.1479c0 4.893 3.96 8.853 8.853 8.853h108.481c4.893 0 8.853-3.96 8.853-8.853v-122.1479c0-6.08-4.973-11.0667-11.066-11.0667zm-13.307 76.1336c0 21.347-17.373 38.721-38.72 38.721s-38.72-17.374-38.72-38.721v-9.04h12.56v9.04c0 14.427 11.733 26.16 26.16 26.16s26.16-11.733 26.16-26.16v-9.04h12.56zm-71.16-32.5466c-5.667 0-10.28-4.6134-10.28-10.2801s4.613-10.2801 10.28-10.2801c5.666 0 10.28 4.6134 10.28 10.2801s-4.614 10.2801-10.28 10.2801z" />
+-              </svg>
+-              <span>Caleb Conner – Founder and CEO <a href="work/city-spare-space/">City Spare Space</a></span>
+-            </figcaption>
++            <figcaption>Caleb Conner – Founder and CEO <a href="work/city-spare-space/">City Spare Space</a></figcaption>
+           </figure>
+ 
+@@ -129,10 +121,5 @@
+             <p>James comes with my highest recommendation and will undoubtedly adapt and understand any business from any sector – achieving the highest results.</p>
+           </blockquote>
+-          <figcaption class="testimonial-credit">
+-            <svg viewBox="181 165 217 202" fill="currentColor" aria-hidden="true" focusable="false">
+-              <path d="M397.06 365.79L289.61 166L289.5 166.28L289.39 166L182 365.79H182.54H397H397.06ZM256.91 321.29L289.75 260.19L323 321.29H256.91Z" />
+-            </svg>
+-            <span>David Simpson – CEO <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></span>
+-          </figcaption>
++          <figcaption>David Simpson – CEO <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></figcaption>
+         </figure>
+ 
+@@ -149,11 +136,5 @@
+               <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heart beat.</p>
+             </blockquote>
+-            <figcaption class="testimonial-credit">
+-              <svg viewBox="439 372 281 242" fill="currentColor" aria-hidden="true" focusable="false">
+-                <path d="M922.43 682.29H846.7L947.261 442.5h75.483Z" transform="translate(-406.7 -69.5)" />
+-                <path d="M931.5 442.5h75.482l100.562 239.79h-75.73L931.5 442.5Z" transform="translate(-390.95 -69.5)" />
+-              </svg>
+-              <span>Thomas van Berckel – Awake Co-founder <a href="work/awake/">Awake</a></span>
+-            </figcaption>
++            <figcaption>Thomas van Berckel – Awake Co-founder <a href="work/awake/">Awake</a></figcaption>
+           </figure>
+ 
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -205,14 +205,2 @@
+   }
+ }
+-
+-.comments-list .testimonial-credit {
+-  display: flex;
+-  align-items: center;
+-  gap: 0.875rem;
+-
+-  svg {
+-    flex: none;
+-    width: 2.5rem;
+-    height: 2.5rem;
+-  }
+-}

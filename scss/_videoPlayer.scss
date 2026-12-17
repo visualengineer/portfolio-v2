@@ -137,7 +137,7 @@ transition: opacity 150ms;
   display: grid;
   place-items: center;
   position: relative;
-  background: rgba(44, 6, 255, 0.5);
+  background: var(--blue-300-alpha-50);
   //background-color: rgba(0, 0, 0, 0.7); //background: none;
   //top: 50%;
   top: calc(50% - 3rem);
@@ -157,7 +157,7 @@ transition: opacity 150ms;
   //outline: 1px dotted red;
 
   svg {
-    fill: #ffffff;
+    fill: var(--white);
 
     // Centre the play triangle within its 45-unit viewBox.
     > path {
@@ -214,7 +214,7 @@ transition: opacity 150ms;
 
 .filled-progress {
   width: 100%; //50%
-  background: var(--text-1); //colors.$text-primary;
+  background: var(--theme-text-1); //colors.$text-primary;
   //will-change: flex-basis;
   //will-change: transition;
   //transform: translateX(-1000%);

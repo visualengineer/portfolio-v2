@@ -1,0 +1,26 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -256,13 +256,4 @@
+     </footer>
+     <script src="js/main.min.js" nonce="rAnd0mNo"></script>
+-    <script nonce="rAnd0mNo">
+-      if ('IntersectionObserver' in window && typeof appearOnScroll !== 'undefined' && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+-        document.querySelectorAll('.comments-list figure').forEach(quote => {
+-          if (quote.getBoundingClientRect().top < window.innerHeight) return;
+-          quote.classList.add('fade-in');
+-          appearOnScroll.observe(quote);
+-        });
+-      }
+-    </script>
+ 
+     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DMMBE3ZN0W">
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -205,7 +205,2 @@
+   }
+ }
+-
+-.comments-list .fade-in {
+-  transition-duration: 450ms;
+-  transition-timing-function: ease-out;
+-}

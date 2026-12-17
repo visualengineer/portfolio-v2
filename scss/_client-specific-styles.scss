@@ -1,14 +1,44 @@
+@use '_mixins' as *;
+
 // Case study overrides. Each scope matches the project class on the page body.
+
+.project--perfectly-watered-garden .garden-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  padding-inline: clamp(1.3rem, 4vw, 4rem);
+
+  @include respond(1000) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    justify-self: center;
+  }
+
+  &--phones {
+    grid-template-columns: repeat(2, minmax(0, 375px));
+    justify-content: center;
+  }
+
+  &--single {
+    grid-template-columns: minmax(0, 972px);
+    justify-content: center;
+  }
+}
 
 :where(.project--alvie-health, .project--awake, .project--charterhouse-lagos, .project--personal-projects, .project--traffic-matters) {
   .white {
-    background-color: #fff;
+    background-color: var(--white);
   }
 }
 
 :where(.project--alvie-health, .project--awake, .project--charterhouse-lagos) {
   .awake {
-    background-color: #f7f7f7;
+    background-color: var(--off-white);
   }
 }
 
@@ -18,10 +48,16 @@
   }
 }
 
-:where(.project--awake, .project--charterhouse-lagos, .project--personal-projects) {
-  .static-quad2 div img,
-  .static-quad2 div.player {
-    box-shadow: 7px 3px 10px #d9c9ca;
+:where(.project--awake, .project--charterhouse-lagos, .project--personal-projects) .static-quad2 div img,
+:where(.project--charterhouse-lagos, .project--personal-projects) .static-quad2 div.player,
+:where(.project--awake) .static-quad2 .player-video {
+  box-shadow: 7px 3px 10px var(--dusty-pink);
+}
+
+:where(.project--awake) {
+  .static-quad2 .player {
+    // Let the shadow follow the rounded video instead of the player box.
+    overflow: visible;
   }
 }
 
@@ -35,7 +71,7 @@
 
 :where(.project--co-mix) {
   .panel--branded {
-    background-color: #3f3302;
+    background-color: var(--dark-ochre);
   }
 
   @media screen and (min-width: 666px) {
@@ -48,7 +84,7 @@
 
 :where(.project--istesso) {
   .panel--branded {
-    background-color: #092a3b;
+    background-color: var(--deep-teal);
   }
 
   @media screen and (min-width: 666px) {
@@ -60,17 +96,17 @@
 }
 
 .project--iksuda-therapeutics {
-  --main-bg-color: #2603d6;
+  --main-bg-color: var(--blue-500);
 }
 
 .project--mill-hill-schools,
 .project--my-stylist {
-  --main-bg-color: #092a3b;
+  --main-bg-color: var(--deep-teal);
 }
 
 :where(.project--trinity-london, .project--weconvene) {
   .weconvene {
-    background-color: #f7f7f7;
+    background-color: var(--off-white);
     box-shadow: none;
   }
 }
@@ -80,7 +116,7 @@
 :where(.project--alvie-health) {
   .static-quad2 div img,
   .static-quad2 div.player {
-    box-shadow: 8px 8px 20px 0px rgba(51, 57, 52, 0.25);
+    box-shadow: 8px 8px 20px 0px var(--olive-grey-25);
     border-radius: 10px;
   }
 
@@ -99,17 +135,17 @@
 
 :where(.project--iksuda-therapeutics) {
   .iksuda {
-    background-color: #d30505;
+    background-color: var(--deep-red);
   }
 }
 
 :where(.project--mill-hill-schools) {
   .none {
-    background-color: #161e36;
+    background-color: var(--blue-900);
   }
 
   .millhill {
-    background-color: #373642;
+    background-color: var(--slate-charcoal);
   }
 }
 
@@ -120,7 +156,7 @@
 
   .static-quad2.mystylist div img,
   .static-quad2.mystylist div.player {
-    box-shadow: 7px 7px 30px #d9c9ca;
+    box-shadow: 7px 7px 30px var(--dusty-pink);
   }
 
   .static-quad2.mystylist img,
@@ -209,13 +245,13 @@
 
 :where(.project--personal-projects) {
   .personal {
-    background-color: #1b3d4b;
+    background-color: var(--muted-teal);
   }
 }
 
 :where(.project--veblen-wine) {
   .veblen {
-    background-color: rgb(40, 40, 87);
+    background-color: var(--blue-650);
     box-shadow: none;
   }
 
@@ -227,7 +263,7 @@
 // Panel and text styles previously set on individual elements.
 
 .project--alvie-health .panel--olive {
-  background-color: #5a5e57;
+  background-color: var(--olive-grey);
 }
 
 .project--alvie-health .quote--preserve-line-breaks {
@@ -235,7 +271,7 @@
 }
 
 :is(.project--charterhouse-lagos, .project--origami-energy, .project--prominet, .project--sarasin-partners) .panel--blue {
-  background-color: rgb(1, 39, 110);
+  background-color: var(--blue-700);
 }
 
 .project--city-spare-space .speed-unit {
@@ -246,28 +282,28 @@
 }
 
 :is(.project--co-mix, .project--istesso) .panel--grey {
-  background-color: #bbbbbb;
+  background-color: var(--silver-grey);
 }
 
 .project--logos .panel--theme-surface {
-  background: var(--bg-3);
+  background: var(--theme-bg-3);
 }
 
 .project--my-stylist .panel--blush-flush {
-  background-color: #f7ece9;
+  background-color: var(--warm-white);
   margin-top: 0;
 }
 
 .project--my-stylist .panel--rose {
-  background-color: #f2e6e7;
+  background-color: var(--rose-mist);
 }
 
 .project--my-stylist .panel--taupe {
-  background-color: #c9b5ac;
+  background-color: var(--dusty-taupe);
 }
 
 .project--my-stylist .panel--blush {
-  background-color: #f7ece9;
+  background-color: var(--warm-white);
 }
 
 .project--veblen-wine .panel--feature-width {
@@ -275,5 +311,5 @@
 }
 
 :is(.project--veblen-wine, .project--weconvene) .panel--wine {
-  background-color: rgb(40, 40, 87);
+  background-color: var(--blue-650);
 }

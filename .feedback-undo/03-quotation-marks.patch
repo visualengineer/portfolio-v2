@@ -1,0 +1,59 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -49,5 +49,5 @@
+       <div class="comments-list">
+         <div class="comments-columns comments-columns--two">
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--marked">
++          <figure class="panel-text quote testimonial testimonial--medium">
+             <blockquote>
+               <p>I cannot recommend James highly enough. His ability to translate the most complex ideas into simple, elegant solutions, his keen eye for detail, and deep understanding of user design principles mean he consistently delivers intuitive and visually brilliant interfaces. His empathy with users ensures he creates designs that massively exceed expectations. James is head and shoulders (quite literally too!) above all the other designers I have worked with over the years, and am confident he will quickly become an invaluable asset to any team striving to create a compelling, best-in-class digital experience.</p>
+@@ -95,5 +95,5 @@
+           </figure>
+ 
+-          <figure class="panel-text quote testimonial testimonial--upright testimonial--marked">
++          <figure class="panel-text quote testimonial testimonial--upright">
+             <blockquote>
+               <p>I’ve worked with James for two and a half years on several projects, including a rebrand of my company including logo, website and development of stationary and presentation materials for meetings and conferences. James is one of a kind! He has a passion for art and design and an eye for detail which is so well developed that when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose and beautiful.</p>
+@@ -132,5 +132,5 @@
+ 
+         <div class="comments-columns comments-columns--three">
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--marked">
++          <figure class="panel-text quote testimonial testimonial--medium">
+             <blockquote>
+               <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heart beat.</p>
+@@ -189,5 +189,5 @@
+           </figure>
+ 
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--upright testimonial--marked">
++          <figure class="panel-text quote testimonial testimonial--medium testimonial--upright">
+             <blockquote>
+               <p>He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed until we find an opportunity to have him back.</p>
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -205,26 +205,2 @@
+   }
+ }
+-
+-.comments-list .testimonial--marked blockquote {
+-  position: relative;
+-  isolation: isolate;
+-
+-  &::before {
+-    content: '';
+-    position: absolute;
+-    z-index: -1;
+-    top: -1rem;
+-    left: 0;
+-    width: clamp(6rem, 9vw, 9rem);
+-    aspect-ratio: 8.73 / 7.89;
+-    background: var(--blue-500);
+-    mask: var(--quote) center / contain no-repeat;
+-    opacity: 0.09;
+-    pointer-events: none;
+-  }
+-
+-  .theme-dark &::before,
+-  .theme-blue &::before {
+-    background: var(--pale-lavender);
+-  }
+-}

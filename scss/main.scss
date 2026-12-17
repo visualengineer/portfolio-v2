@@ -1,9 +1,10 @@
 @use '_reset';
-@use '_colors'; 
+@use '_themes';
 @use '_mixins' as *;
 @use '_typography' as *;
 @use '_main-nav';
 @use '_client-pages';
+@use '_feedback';
 @use '_about-probono';
 @use '_controls';
 @use '_icons';
@@ -14,8 +15,8 @@
 ///////////////////////////////////////////////////////////////////////////////////////////////////
 html {
   font-family: $font;
-  color: var(--text-1);
-  background: var(--bg-1);
+  color: var(--theme-text-1);
+  background: var(--theme-bg-1);
   scroll-behavior: smooth;
   //overflow: hidden; //addded in Feb 2021 to try to prevent overscorll
   //height: 100%; //addded in Feb 2021 to try to prevent overscorll
@@ -66,6 +67,8 @@ body {
   //background: url('../img/bg.svg') no-repeat;
   //background-position: top left;
   overflow-x: hidden; //added to allow for js animation faders etc 
+  //-webkit-font-smoothing: antialiased;
+  //text-rendering: geometricPrecision;
 }
 
 ///////////////////////////////////////////////////////////////////////
@@ -102,9 +105,9 @@ footer .container { // Footer theme switch
 footer {
   margin: 0 auto;
   padding: 5rem 2.5rem 1rem;
-  //background-color: rgba(var(--bg-1), 0.4);
-  color: var(--text-1);
-  background: var(--bg-3);
+  //background-color: rgba(var(--theme-bg-1), 0.4);
+  color: var(--theme-text-1);
+  background: var(--theme-bg-3);
   //background-color: darken($background-primary, 5%);
 }
 .footerBut {
@@ -137,25 +140,25 @@ footer ul {
 .li:hover,
 .in:hover,
 .pi:hover {
-  background: var(--highlight);
+  background: var(--theme-highlight);
 }
 .tw {
-  background: var(--text-1);
+  background: var(--theme-text-1);
   mask: var(--x) no-repeat 7px 4px;
   background-size: 58%;
 }
 .li {
-  background: var(--text-1);
+  background: var(--theme-text-1);
   mask: var(--li) no-repeat 7px 1px;
   background-size: 66%;
 }
 .in {
-  background: var(--text-1);
+  background: var(--theme-text-1);
   mask: var(--in) no-repeat 7px 3px;
   background-size: 65%;
 }
 .pi {
-  background: var(--text-1);
+  background: var(--theme-text-1);
   mask: var(--pin) no-repeat 7px 2px;
   background-size: 65%;
 }

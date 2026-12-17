@@ -160,7 +160,7 @@
   /*color: white;*/
   /*text-transform: uppercase;*/
   padding: 2.25rem;
-  background-color: rgba(44, 6, 255, 1);
+  background-color: var(--blue-300);
   /*border: 2px solid #fff;*/
   border-radius: 2.25rem;
   /*box-shadow: 0 0.25em 0.5em 0 rgba(0, 0, 0, 0.1);
@@ -184,7 +184,7 @@
 }
 
 .glide__arrow:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--white);
   outline-offset: 2px;
 }
 
@@ -195,13 +195,13 @@
 .glide__arrow--left {
   left: 2vw;
   background: url('../img/icons/sub-nav-arrow.svg') no-repeat 1.4rem 1.35rem;
-  background-color: rgba(44, 6, 255, 0.4);
+  background-color: var(--blue-300-alpha-40);
   background-size: 40%;
 }
 .glide__arrow--right {
   right: 2vw;
   background: url('../img/icons/sub-nav-arrow-r.svg') no-repeat 1.25rem 1.35rem;
-  background-color: rgba(44, 6, 255, 0.4);
+  background-color: var(--blue-300-alpha-40);
   background-size: 40%;
 }
 
@@ -259,7 +259,7 @@
 }
 
 .glide__bullet {
-  background-color: rgba(255, 255, 255, 0.3);
+  background-color: var(--white-30);
   width: 9px;
   height: 9px;
   padding: 0;
@@ -268,7 +268,7 @@
   transition: all 300ms ease-in-out;
   cursor: pointer;
   line-height: 0;
-  box-shadow: 0 0.25em 0.5em 0 rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0.25em 0.5em 0 var(--black-10);
   margin: 0 0.25em;
 }
 .glide__bullet:focus {
@@ -276,11 +276,11 @@
 }
 .glide__bullet:hover,
 .glide__bullet:focus {
-  border: 2px solid white;
-  background-color: rgba(255, 255, 255, 0.5);
+  border: 2px solid var(--white);
+  background-color: var(--white-50);
 }
 .glide__bullet--active {
-  background-color: white;
+  background-color: var(--white);
 }
 
 .glide--swipeable {

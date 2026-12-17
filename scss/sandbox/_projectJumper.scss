@@ -190,9 +190,9 @@
 }
 
 .mixitup-control-active {
-  color: blue;
-  background: #fff;
-  border: 1px dotted #fff !important;
+  color: var(--blue-400);
+  background: var(--white);
+  border: 1px dotted var(--white) !important;
 }
 /*
   .mixitup-control-active[data-filter]:after {

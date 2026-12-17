@@ -1,0 +1,40 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -72,5 +72,5 @@
+           </figure>
+ 
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--editorial">
++          <figure class="panel-text quote testimonial testimonial--medium">
+             <blockquote>
+               <p>James is an absolute delight to partner with. Over the past two years, his reliability, kindness, initiative, dedication, and authenticity have impressed me immensely. I could not have asked for a better collaborator. More importantly, the client is extremely satisfied with the results of his work. His meticulous attention to detail, strong work ethic, and significant contributions to the project have added remarkable value to the business. James' skills as a UX designer truly shine through his work.</p>
+@@ -165,5 +165,5 @@
+ 
+         <div class="comments-columns comments-columns--three">
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--editorial">
++          <figure class="panel-text quote testimonial testimonial--medium">
+             <blockquote>
+               <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heart beat.</p>
+@@ -246,5 +246,5 @@
+           </figure>
+ 
+-          <figure class="panel-text quote testimonial testimonial--medium testimonial--upright testimonial--editorial">
++          <figure class="panel-text quote testimonial testimonial--medium testimonial--upright">
+             <blockquote>
+               <p>He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed until we find an opportunity to have him back.</p>
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -141,14 +141,4 @@
+   //   }
+   // }
+-
+-  .testimonial--editorial blockquote p {
+-    font-family: Georgia, 'Times New Roman', serif;
+-    font-size: clamp(1.65rem, calc(1.35rem + 0.9vw), 2.25rem);
+-    font-style: italic;
+-    font-weight: 400;
+-    letter-spacing: -0.025em;
+-    line-height: 1.18;
+-    text-wrap: pretty;
+-  }
+ 
+   .testimonial--short {

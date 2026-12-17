@@ -1,4 +1,3 @@
-@use '_colors';
 @use '_mixins' as *;
 
 nav {
@@ -13,7 +12,7 @@ nav {
   transition: box-shadow 0.75s, background-color 0.25s;
   top: 0;
   left: 0;
-  background: var(--bg-1);
+  background: var(--theme-bg-1);
 
   @include respond(666) {
     padding: 1.5rem 1.25rem;
@@ -80,7 +79,7 @@ nav > div {
 }
 
 a.current {
-  color: var(--highlight) !important;
+  color: var(--theme-highlight) !important;
 }
 
 .nav-theme-toggle {
@@ -109,17 +108,17 @@ a.current {
     content: '';
     width: 1.35rem;
     height: 1.35rem;
-    background-color: var(--text-1);
+    background-color: var(--theme-text-1);
     -webkit-mask: var(--theme-icon) center / contain no-repeat;
     mask: var(--theme-icon) center / contain no-repeat;
   }
 
   &:hover::before {
-    background-color: var(--highlight);
+    background-color: var(--theme-highlight);
   }
 
   &:focus-visible {
-    outline: 2px solid var(--highlight);
+    outline: 2px solid var(--theme-highlight);
     outline-offset: 2px;
   }
 }
@@ -130,29 +129,29 @@ a.current {
 
 .active {
   transition: box-shadow 0.5s;
-  box-shadow: 3px 3px 6px -2px var(--bg-5);
+  box-shadow: 3px 3px 6px -2px var(--theme-bg-5);
 }
 
 nav.active {
   transition: box-shadow 0.5s, background-color 0.25s;
 
   @supports (backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px)) {
-    background-color: color-mix(in srgb, var(--bg-1) 86%, transparent);
+    background-color: color-mix(in srgb, var(--theme-bg-1) 86%, transparent);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
   }
 }
 
 .theme-dark nav.active {
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.5);
+  box-shadow: 3px 3px 6px -2px var(--black-50);
 }
 
 nav a {
   font-size: 1.3rem;
-  color: var(--text-1);
+  color: var(--theme-text-1);
   text-decoration: none;
 }
 
 nav a:hover {
-  color: var(--highlight);
+  color: var(--theme-highlight);
 }

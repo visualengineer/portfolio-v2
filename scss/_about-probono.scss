@@ -1,4 +1,3 @@
-@use '_colors';
 @use '_mixins' as *;
 @use '_icons';
 
@@ -57,11 +56,11 @@ ul.dash > li:before {
 }
 .dash a {
   text-decoration: none;
-  color: var(--text-1);
+  color: var(--theme-text-1);
   border-bottom: 1px dotted;
 }
 .dash a:hover {
-  color: var(--highlight);
+  color: var(--theme-highlight);
   border-bottom: 0px dotted;
 }
 
@@ -98,19 +97,19 @@ ul.subnav {
 .subnav li a {
   display: block;
   width: auto;
-  border-top: 1px solid var(--bg-5);
+  border-top: 1px solid var(--theme-bg-5);
   padding: 1rem 0;
   margin: 0;
   transition: color $hover-timing;
   transition-timing-function: ease-out;
 }
 .subnav li:last-child {
-  border-bottom: 1px solid var(--bg-5); //rgba(var(--text-1), 0.3); //rgba(colors.$text-primary, .3);
+  border-bottom: 1px solid var(--theme-bg-5); //rgba(var(--theme-text-1), 0.3); //rgba(colors.$text-primary, .3);
   margin-bottom: $la;
 }
 .subnav li a:hover, .subnav li a:active, .subnav li a:focus {
   display: block;
-  color: var(--highlight);
+  color: var(--theme-highlight);
   text-decoration: none;
   width: auto;
   padding: 1rem 0;
@@ -125,11 +124,11 @@ ul.subnav {
 // hold text 'live' text colour 
 .subnav li.live a {
   display: block;
-  color: var(--highlight);
+  color: var(--theme-highlight);
   text-decoration: none;
-  //border-bottom: 1px solid var(--highlight);
+  //border-bottom: 1px solid var(--theme-highlight);
   //box-shadow: 1px 1px 0px ;
-  //box-shadow: 0px 2px 0px 0px var(--highlight);
+  //box-shadow: 0px 2px 0px 0px var(--theme-highlight);
   z-index: 100;
   width: auto;
   padding: 1rem 0;
@@ -149,7 +148,7 @@ ul.subnav {
   width: 2rem;
   background-size: 2rem;
   border: 1px dotted #CCC;
-  background: var(--highlight);
+  background: var(--theme-highlight);
   mask: var(--arrow-right) right center no-repeat;
   opacity: 1;
 }
@@ -160,8 +159,8 @@ ul.subnav {
   content: '\00a0';
   width: 2rem;
   background-size: 2rem;
-  border: 1px dotted #CCC;
-  background: var(--highlight);
+  border: 1px dotted var(--light-grey);
+  background: var(--theme-highlight);
   mask: var(--arrow-right) right center no-repeat;
   transition: opacity $hover-timing;
   transition-timing-function: ease-in-out;
@@ -178,7 +177,7 @@ ul.subnav {
 }
 .subnav li.download a:hover, .subnav li.download a:active, .subnav li.download a:focus {
   display: block;
-  color: var(--highlight);
+  color: var(--theme-highlight);
   text-decoration: none;
   width: auto;
   padding: 1rem 0;
@@ -189,7 +188,7 @@ ul.subnav {
 .pdf {
   display: inline-block;
   font-size: 0.7rem;
-  border: 1px solid var(--bg-5);
+  border: 1px solid var(--theme-bg-5);
   vertical-align: text-top;
   padding: 0.3rem 0.4rem 0.3rem 0.5rem;
   margin-top: 0.05rem;
@@ -202,15 +201,15 @@ ul.subnav {
 }
 .subnav li.download a:hover > .pdf {
   /*do anything with this child*/
-  border: 1px solid  var(--highlight);
+  border: 1px solid  var(--theme-highlight);
 }
 .subnav li.download a::after, .subnav li.download a:hover::after {
   float:right;
   content: '\00a0';
   width: 2rem;
   background-size: 2rem;
-  border: 1px dotted #CCC;
-  background: var(--highlight);
+  border: 1px dotted var(--light-grey);
+  background: var(--theme-highlight);
   mask: var(--download) right center no-repeat;
   //transition: opacity $hover-timing;
   transition: opacity $hover-timing;
@@ -278,8 +277,8 @@ ul.subnav {
 .email-ad,
 .my-location {
   padding: 1.1rem 0 1.3rem;
-  border-top: 1px solid var(--bg-5);
-  border-bottom: 1px solid var(--bg-5);
+  border-top: 1px solid var(--theme-bg-5);
+  border-bottom: 1px solid var(--theme-bg-5);
   margin-bottom: 2rem;
 
   @include respond(1000) {
@@ -298,7 +297,7 @@ ul.subnav {
 // .my-location previously shared the section declarations below.
 .my-intro, .my-skills, .my-employers {
   padding-bottom: 1.3rem;
-  border-bottom: 1px solid var(--bg-5); // rgba(colors.$text-primary, .3);
+  border-bottom: 1px solid var(--theme-bg-5); // rgba(colors.$text-primary, .3);
   margin-bottom: 2rem !important;
   @include respond(1000) {
     padding-bottom: 2rem;
@@ -367,7 +366,7 @@ ul.subnav {
   font-size: smaller;
   padding: 1rem 2rem 1rem 1.3rem; // was padding: 1rem;
   margin-bottom: 2rem;
-  background: var(--bg-3);
+  background: var(--theme-bg-3);
   background-size: 0.65rem;
   background-position: 1rem 1.2rem;
 
@@ -399,7 +398,7 @@ section + section {
 hr {
   margin: 2rem 0;
   height: 1px;
-  background-color: var(--text-1); //colors.$text-primary;;
+  background-color: var(--theme-text-1); //colors.$text-primary;;
   //filter: opacity(0.10);
   border: 0;
   @include respond(1500) {
@@ -409,7 +408,7 @@ hr {
 hr.small {
   margin: 1.5rem 0 1rem 0;
   height: 1px;
-  background-color: var(--text-1); //colors.$text-primary;;
+  background-color: var(--theme-text-1); //colors.$text-primary;;
   border: 0;
   @include respond(1500) {
     margin: 2rem 0;

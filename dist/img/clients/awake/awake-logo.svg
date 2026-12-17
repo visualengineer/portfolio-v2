@@ -1,71 +1,44 @@
-
-
-
-
-
-
-
-
-
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 1080">
   <defs>
-        <style>
+    <style>
+      .logo {
+        transform: translate(-3%, 0%);
+      }
+
+      .awake-text {
+        fill: #000;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
         .bg {
-            animation-name: bgChange;
-            animation-duration: 30s; 
-            /* animation-timing-function: ease-in-out;*/
-            animation-iteration-count: infinite;
+          animation: background-colour 5s ease-in-out both;
         }
 
-        @keyframes bgChange {
-            0%, 20%, 50%, 70%, 100% {
-                fill: #FFF;
-            }
-            25%, 45%, 75%, 95% {
-                fill: #2C2626;
-            }
+        .awake-text {
+          animation: logo-colour 5s ease-in-out both;
         }
+      }
 
-        @keyframes awakeChange {
-            0%, 20%, 50%, 70%, 100% {
-                 fill: #000;
-                 opacity: 1;
-            }
-            25%, 45%, 75%, 95%  {
-                fill: #fff;
-                opacity: 1;
-            }
+      @keyframes background-colour {
+        0%, 4%, 86%, 100% { fill: #fff; }
+        14%, 80% { fill: #2c2626; }
+      }
 
-        }
+      @keyframes logo-colour {
+        0%, 4%, 100% { fill: #000; opacity: 1; }
+        14%, 67% { fill: #fff; opacity: 1; }
+        80% { fill: #fff; opacity: 0; }
+        86% { fill: #000; opacity: 0; }
+      }
 
-          .awake-text {
-            fill: #26ee2b;
-            animation-name: awakeChange;
-            animation-duration: 30s; 
-            animation-timing-function: ease-in-out;
-            animation-iteration-count: infinite;
-        }
+      @media screen and (max-width: 1024px) {
+        .logo { transform: scale(1.25) translate(-10%, -8%); }
+      }
 
-
-        /*svg g { opacity: 0; } .bg { opacity: 0.5; }*/
-
-        @media screen and (max-width: 7000px) {
-        .logo  {transform: translate(-3%, 0%);}
-        }
-
-        @media screen and (max-width: 1024px) {
-        .logo  { transform: scale(1.25) translate(-10%, -8%);}
-        }
-        @media screen and (max-width: 768px) {
-        .logo  {transform: scale(1.35) translate(-14.5%, -10%);}
-        /*.bg {transform: scaleY(2) !important;}*/
-        }
-
-        </style>
-
-
-
-
+      @media screen and (max-width: 768px) {
+        .logo { transform: scale(1.35) translate(-14.5%, -10%); }
+      }
+    </style>
   </defs>
   <path data-name="Rectangle 11874" class="bg" fill="#fff" d="M0 0h1920v1080H0z"/>
   <g data-name="Group 17657" class="logo">

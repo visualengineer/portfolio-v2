@@ -1,0 +1,79 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -57,5 +57,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-alvie-health.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">VW</span>
+               <span><strong>Venetia Wynter-Blyth</strong>Founder and CEO, <a href="work/alvie-health/">Alvie Health</a></span>
+             </figcaption>
+@@ -77,5 +77,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-robert-half.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">MB</span>
+               <span><strong>Madeleine Barne</strong>1st Director, <span>Robert Half</span></span>
+             </figcaption>
+@@ -91,5 +91,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-alvie-health.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">MR</span>
+               <span><strong>Martyn Rankin</strong>Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></span>
+             </figcaption>
+@@ -111,5 +111,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-city-spare-space.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">CC</span>
+               <span><strong>Caleb Conner</strong>Founder and CEO, <a href="work/city-spare-space/">City Spare Space</a></span>
+             </figcaption>
+@@ -125,5 +125,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-istesso.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">LP</span>
+               <span><strong>Lisa Patel</strong>CEO, <a href="work/istesso/">Istesso</a></span>
+             </figcaption>
+@@ -149,5 +149,5 @@
+           </blockquote>
+           <figcaption class="testimonial-profile">
+-            <img src="img/icons/icon-iksuda.svg" width="120" height="120" loading="lazy" alt="" />
++            <span class="testimonial-profile__avatar" aria-hidden="true">DS</span>
+             <span><strong>David Simpson</strong>CEO, <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></span>
+           </figcaption>
+@@ -170,5 +170,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-awake.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">TB</span>
+               <span><strong>Thomas van Berckel</strong>Co-founder, <a href="work/awake/">Awake</a></span>
+             </figcaption>
+@@ -190,5 +190,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-clarisford.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">CV</span>
+               <span><strong>Colin Varley</strong>Owner, <a href="work/clarisford/">Clarisford</a></span>
+             </figcaption>
+@@ -210,5 +210,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-traffic-matters.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">RL</span>
+               <span><strong>Rolandas Lakavicius</strong>Co-founder, <a href="work/traffic-matters/">Traffic Matters</a></span>
+             </figcaption>
+@@ -231,5 +231,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-christianity-magazine.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">RM</span>
+               <span><strong>Ruth Mawhinney</strong>Editor, <a href="work/christianity-magazine/">Christianity Magazine</a></span>
+             </figcaption>
+@@ -251,5 +251,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-virgin-media.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">AS</span>
+               <span><strong>Ade Spooner</strong>Creative Director, Virgin Media</span>
+             </figcaption>

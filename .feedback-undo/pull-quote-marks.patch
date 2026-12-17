@@ -1,0 +1,14 @@
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -230,6 +230,11 @@
+       text-wrap: pretty;
+     }
+ 
++    blockquote p:first-child::before,
++    blockquote p:last-child::after {
++      content: none;
++    }
++
+     figcaption {
+       margin-top: 1.5rem;
+       text-wrap: pretty;

@@ -1,4 +1,7 @@
+@use '_colors';
 @use '_mixins' as *;
+
+@include colors.fixed-colour-properties;
 
 #home header {
   margin-bottom: 2rem; //too compressed on mobile
@@ -100,7 +103,7 @@
   transform: translateZ(0); //fixes Safari freaking oiut edges corener shadows etc
   transition: filter 0.25s ease-in-out; ///////GOOD ///////
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
+  box-shadow: 3px 3px 6px -2px var(--black-10);
   overflow: hidden; //added Mar 2024 - to fix Safari bug
   //overflow: hidden; https://stackoverflow.com/questions/39842614/image-in-second-and-third-column-randomly-disappear-on-hover
   //-webkit-backface-visibility: hidden; /* actual workaround */
@@ -298,7 +301,7 @@
   //right: 0;
   width: 14px;
   margin-right: 0.25rem;
-  background-color: var(--text-1);
+  background-color: var(--theme-text-1);
   mask: var(--quote) no-repeat 0px 1px;
   //background: url('../img/icons/quote.svg') no-repeat 0px 1px;
   //background-color: rgba(44,6,255,0.4);
@@ -325,31 +328,13 @@
 ///   L O G O   S T R I P     /////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////
 ///////////////////////////////////////////////////////////////////////
-.logo-strip {
-  margin-top: 4rem;
-  background: #000;
+.archive-intro {
+  padding: clamp(3rem, 7vw, 6rem) 1.5rem;
+  background: var(--theme-bg-3);
   text-align: center;
-  @include respond(1000) {
-    margin-top: 10rem;
-  }
-}
-.logo-strip img {
-  margin-left: auto;
-  margin-right: auto;
-  padding-bottom: 3rem;
-  @include respond(768) {
-    width:400px;
-  }
-  @include respond(1000) {
-    width:480px;
-    padding-bottom: 2rem;
-  }
-}
-.logo-strip h2 {
-  color: #fff;
-  padding: 4rem 0 0;
-  @include respond(1000) {
-    padding: 6rem 0 0;
-  }
-}
 
+  p {
+    max-width: 36ch;
+    margin: 0.75rem auto 1.5rem;
+  }
+}

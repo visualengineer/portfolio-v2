@@ -1,6 +1,5 @@
 // all below copied from home-test
 
-@use '../colors';
 @use '../mixins' as *;
 
 /////////////////// START NEW
@@ -136,7 +135,7 @@
   display: block;
   transition: filter 0.25s ease-in-out; ///////GOOD ///////
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
+  box-shadow: 3px 3px 6px -2px var(--black-10);
   //overflow: hidden; https://stackoverflow.com/questions/39842614/image-in-second-and-third-column-randomly-disappear-on-hover
   //-webkit-backface-visibility: hidden; /* actual workaround */
   //backface-visibility: hidden; /* perhaps this is not needed */
@@ -158,7 +157,7 @@
   display: block;
   transition: filter 0.25s ease-in-out; ///////GOOD ///////
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
+  box-shadow: 3px 3px 6px -2px var(--black-10);
 
 }
 
@@ -399,7 +398,7 @@
   //right: 0;
   width: 14px;
   margin-right: 0.25rem;
-  background-color: var(--text-1);
+  background-color: var(--theme-text-1);
   mask: var(--quote) no-repeat 0px 1px;
   //background: url('../img/icons/quote.svg') no-repeat 0px 1px;
   //background-color: rgba(44,6,255,0.4);
@@ -428,7 +427,7 @@
 ///////////////////////////////////////////////////////////////////////
 .logo-strip {
   margin-top: 4rem;
-  background: #000;
+  background: var(--black);
   text-align: center;
   @include respond(1000) {
     margin-top: 10rem;
@@ -447,7 +446,7 @@
   }
 }
 .logo-strip h2 {
-  color: #fff;
+  color: var(--white);
   padding: 4rem 0 0;
   @include respond(1000) {
     padding: 6rem 0 0;

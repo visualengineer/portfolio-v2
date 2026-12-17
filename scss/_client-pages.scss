@@ -1,15 +1,14 @@
 @use 'sass:meta';
-@use '_colors';
 @use '_mixins' as *;
 @use '_typography' as *;
 
 // UXUI - .ux | naming – .na | brand – .br | print – .pr | photography – .po | naming – .n | strategy – .st | guidelines – .gu |
 
 .announce {
-  background-color: var(--highlight-2); // colors.$highlight;
+  background-color: var(--theme-highlight-2); // colors.$highlight;
   //background-color: #FF7109;
   padding: 1.5rem 2rem;
-  color: #000000;
+  color: var(--black);
   font-size: 1.2rem;
   border-radius: 0.5rem;
 }
@@ -65,14 +64,14 @@
 
   @include respond(2016) {
     max-width: 1920px;
-    background: var(--bg-3);
-    border-bottom: 1px solid var(--bg-1);
+    background: var(--theme-bg-3);
+    border-bottom: 1px solid var(--theme-bg-1);
   }
 }
 
 .hero-text,
 .panel-text,
-.project-role {
+.case-study-role {
   --case-text-gutter: 1.3rem;
   --case-text-start: 0px;
   --case-text-end: 0px;
@@ -327,7 +326,7 @@
 
 .static-trio > .col-full-wdith video {
   border-radius: 0.7rem;
-  box-shadow: 7px 7px 30px #D9C9CA;
+  box-shadow: 7px 7px 30px var(--dusty-pink);
   text-align: center;
   margin: 0 auto 2rem;
 }
@@ -380,7 +379,7 @@ grid-row-gap: 0px;
 
 ////////////// T W O  C O L  L E F T - I M G / T X T /////////////////
 .two-col-left {
-  background: var(--bg-3);
+  background: var(--theme-bg-3);
   @include respond(1000) {
     padding: 3rem 0;
   }
@@ -388,7 +387,7 @@ grid-row-gap: 0px;
 //image
 .two-col-left div:nth-child(1) {
   margin: 2rem 0 2rem 0;
-  background-color: yellow; //??????
+  background-color: var(--yellow); //??????
   @include respond(768) {
     margin-top: 3rem;
   }
@@ -444,7 +443,7 @@ grid-row-gap: 0px;
 ////////////// T W O  C O L  R I G H T - T X T / I M G /////////////////
 .two-col-right {
   background: var(--color-secondary);
-  box-shadow: inset 4px 4px 15px 0px #000000;
+  box-shadow: inset 4px 4px 15px 0px var(--black);
   padding: 2.45rem 0;
   @include respond(1000) {
     padding-bottom: 3.5rem;
@@ -481,7 +480,7 @@ grid-row-gap: 0px;
 // right col styles merged above at 419
 //image
 .two-col-right div:nth-child(2) {
-  background-color: red;
+  background-color: var(--red);
   @include respond(1000) {
     margin: 0 $mel * 1.75 2rem;
   }
@@ -705,7 +704,7 @@ grid-row-gap: 0px;
 }
 
 .panel-text,
-.project-role {
+.case-study-role {
   padding-inline: calc(var(--case-text-gutter) + var(--case-text-start))
     calc(var(--case-text-gutter) + var(--case-text-end));
 
@@ -731,7 +730,7 @@ grid-row-gap: 0px;
   }
   @include respond(2016) {
     padding-block: 3rem 4rem;
-    background: var(--bg-3);
+    background: var(--theme-bg-3);
   }
 }
 
@@ -745,7 +744,7 @@ grid-row-gap: 0px;
   width: 1rem;
   height: 1rem;
   margin-bottom: 0.8rem;
-  background-color: var(--text-2);
+  background-color: var(--theme-text-2);
   -webkit-mask: url('../img/icons/panel-arrow-up.svg') center / contain no-repeat;
   mask: url('../img/icons/panel-arrow-up.svg') center / contain no-repeat;
   content: '';
@@ -772,101 +771,7 @@ grid-row-gap: 0px;
   object-position: top left;
 }
 
-//////////////////////////////////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////////////////////////////////
-//////////// O V E R L A Y S  F O R  L O G O  P A G E  ///////////////////////////////////
-//////////////////////////////////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////////////////////////////////
-.overlay-btn {
-  position: absolute;
-  cursor: pointer !important;
-  height: 99%;
-  width: 99%; //changed from 87.5% on 17th Nov
-  z-index: 10;
-  -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
 
-  @include respond(500) {
-    width: 100%;
-    height: 100%;
-  }
-}
-
-.overlay-content {
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%; //changed from 89% on 17th Nov
-  margin: 0; //changed from margin: 0 5.5%; on 17th Nov
-  overflow: hidden;
-  height: 100%;
-  -webkit-box-sizing: border-box;
-  -moz-box-sizing: border-box;
-  box-sizing: border-box;
-  @include slide;
-  background-color: var(--bg-1);
-
-  @include respond(500) {
-    width: 100%;
-    margin: 0;
-  }
-}
-
-.overlay-content p {
-  padding: 1.3rem;
-
-  @include respond(500) {
-    padding: 2rem;
-    font-size: 1.5rem;
-  }
-  @include respond(666) {
-    padding: 1rem;
-    font-size: 1.05rem;
-  }
-  @include respond(768) {
-    padding: 1.5rem;
-    font-size: 1.2rem;
-  }
-  @include respond(1000) {
-    padding: 1rem;
-    font-size: 1.05rem;
-  }
-  @include respond(1200) {
-    padding: 1.5rem;
-    font-size: 1.25rem;
-  }
-  @include respond(1200) {
-    padding: 2rem;
-    font-size: 1.2rem;
-  }
-  @include respond(1300) {
-    font-size: 1.3rem;
-  }
-  @include respond(1300) {
-    font-size: 1.4rem;
-  }
-  @include respond(1666) {
-    font-size: 1.6rem;
-  }
-  @include respond(1921) {
-    font-size: 1.8rem;
-  }
-  @include respond(2016) {
-    font-size: 1.9rem;
-  }
-}
-
-.over-show {
-  left: 0;
-  height: 100%;
-  //width: 100%;
-  @include easeOut;
-  //background-color: aqua;
-}
-//adds to overlay button to hide it on logos page
-.js-fade {
-  opacity: 0;
-  transition: 0.5s ease-in-out;
-}
 .hide {
   //max-height: 650px;
   //height: auto;
@@ -969,7 +874,7 @@ grid-row-gap: 0px;
   justify-items: center;
   //@include outLine;
   padding: 4rem 0;
-  background-color: var(--lighter); //colors.$text-highlight; //#161e36;
+  background-color: var(--theme-lighter); //colors.$text-highlight; //#161e36;
 }
 .work-nav h5 {
   display: grid;
@@ -984,14 +889,14 @@ grid-row-gap: 0px;
 }
 
 .work-nav .disc-btn {
-  //border: 1px solid var(--bg-3);
-  color: var(--bg-3);
-  background-color: var(--text-1);
+  //border: 1px solid var(--theme-bg-3);
+  color: var(--theme-bg-3);
+  background-color: var(--theme-text-1);
 }
 .work-nav .disc-btn:hover {
-  //border: 1px solid var(--bg-3);
-  color: var(--bg-3);
-  background-color: var(--highlight);
+  //border: 1px solid var(--theme-bg-3);
+  color: var(--theme-bg-3);
+  background-color: var(--theme-highlight);
 }
 
 ////////////////////////////////////////////////////////////////////////////
@@ -1000,25 +905,71 @@ grid-row-gap: 0px;
 ////////////////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////////
 .quote {
-  color: #FFF;
-  background-color: #1000dc;
+  color: var(--white);
+  background-color: var(--blue-500);
 }
 
 .quote h2,
+.panel-text.quote > h3,
 .panel-text.quote > p {
-  color: #FFF !important;
+  color: var(--white) !important;
+}
+
+.work-item .panel-text.quote > p {
+  font-style: italic;
+  font-size: 1.4rem;
+
+  @include respond(1300) {
+    font-size: 1.75rem;
+  }
+}
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////// S A Y   H E L L O   P A N E L  //////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+.logo-strip {
+  margin-top: 4rem;
+  background: var(--black);
+  text-align: center;
+  @include respond(1000) {
+    margin-top: 10rem;
+  }
+}
+
+.archive-intro + .logo-strip {
+  margin-top: 0;
+}
+
+.logo-strip img {
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 3rem;
+  @include respond(768) {
+    width:400px;
+  }
+  @include respond(1000) {
+    width:480px;
+    padding-bottom: 2rem;
+  }
+}
+.logo-strip h2 {
+  color: var(--white);
+  padding: 4rem 0 0;
+  @include respond(1000) {
+    padding: 6rem 0 0;
+  }
 }
 
 .sayhello {
-  --contact-blue: #2c06ff;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 24px;
   padding: 84px 22px 96px;
-  background: var(--contact-blue);
-  color: #fff;
+  background: var(--blue-300);
+  color: var(--white);
   text-align: center;
 
   @include respond(768) {
@@ -1044,15 +995,6 @@ grid-row-gap: 0px;
 
     img {
       width: 100%;
-    }
-
-    &::after {
-      position: absolute;
-      inset: 42.94% auto auto -13.54%;
-      width: 23.62%;
-      height: 30.68%;
-      background: #0c0900;
-      content: '';
     }
   }
 
@@ -1083,164 +1025,319 @@ grid-row-gap: 0px;
     .gen-btn {
       margin-top: 25px;
       padding: 16px 32px;
-      background-color: #fff;
-      color: var(--contact-blue);
+      background-color: var(--white);
+      color: var(--blue-300);
       font-size: 1.2375rem;
       line-height: 1.36;
 
       &:hover {
-        background-color: #efefff;
+        background-color: var(--pale-lavender);
       }
 
       &:focus-visible {
-        outline: 2px solid #fff;
+        outline: 2px solid var(--white);
         outline-offset: 4px;
       }
     }
   }
 }
 
-.project-role {
-  padding-block: clamp(2rem, 5vw, 4rem);
-  background: var(--bg-6);
-  color: color-mix(in srgb, var(--highlight) 50%, transparent);
+// Retired role panel styles, kept for reference.
+// .project-role {
+//   padding-block: clamp(2rem, 5vw, 4rem);
+//   background: var(--theme-bg-6);
+//   color: color-mix(in srgb, var(--theme-highlight) 50%, transparent);
+//
+//   h2,
+//   h3,
+//   p {
+//     color: inherit;
+//   }
+//
+//   h2 {
+//     margin-bottom: 0.75rem;
+//     font-weight: 500;
+//   }
+//
+//   p {
+//     margin: 0;
+//   }
+// }
+// .project-role a:not(:hover, :focus-visible, :active) {
+//   color: inherit; //ensure role links are the same colour as text
+// }
+
+// Keep bottom spacing inside the case study header.
+.work-item .hero-text {
+  margin-block-end: 0;
+  padding-block-end: clamp(1.5rem, 4vw, 4rem);
+}
+
+// Shared case study role panel.
+.case-study-role {
+  --theme-role-heading: var(--blue-500); //#e3dbff;
+  --theme-role-body: var(--role-text); // #5147a5; Previous dark mode: #ccc5ef. #6f67e1;
+  --theme-role-tag-text: var(--role-tag-text); // #4e418c; Previous dark mode: #e3dbff.
+  --theme-role-tag-border: var(--role-tag-border);  // #7c70c2; Previous dark mode: #9c8ed4.
+
+  // Let the shared project-role inline gutters align this panel with the hero text.
+  padding-block: 2.5rem 3.125rem;
+  background: var(--role-mobile-background); // Previous dark-mode background: #302a46.
+  color: var(--theme-role-body);
+  font-size: 1rem;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+
+  // Stack the overview on narrow screens and keep role and duration side by side.
+  .project-role__content,
+  .project-role__overview,
+  .project-role__details {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: fit-content(60%) minmax(0, 1fr);
+    gap: 2rem;
+  }
 
   h2,
   h3,
-  p {
-    color: inherit;
-  }
-
-  h2 {
-    margin-bottom: 0.75rem;
+  dt {
+    margin: 0 0 0.3125rem;
+    color: var(--theme-role-heading);
+    font-size: 1.0625rem;
     font-weight: 500;
+    line-height: 1.3;
   }
 
   p {
     margin: 0;
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    text-wrap: wrap;
   }
-}
 
-.project--ampere-analysis .project-role a:not(:hover, :focus-visible, :active) {
-  color: inherit;
-}
+  a:not(:hover, :focus-visible, :active) {
+    color: inherit;
+  }
 
-.work-item .comments-page {
-  max-width: 1600px;
-  padding: 8rem clamp(1.3rem, 4.5vw, 4.5rem) 0;
-}
+  ol,
+  ul {
+    padding-inline-start: 1.5rem;
+  }
 
-.comments-heading {
-  margin: 0 0 1.5rem;
-  padding: 0;
-  width: auto;
-  text-align: left;
-}
+  ol {
+    list-style: decimal;
+  }
 
-.comments-list {
-  column-gap: clamp(1.75rem, 3.5vw, 4rem);
-  column-rule: 1px solid var(--bg-5);
+  ul {
+    color: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    list-style: disc;
+    margin: 0;
+  }
+
+  li + li {
+    margin-block-start: 0.3125rem;
+  }
+
+  // Reuse the case-study pills with a lavender palette and even wrapping gaps.
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.625rem 0 0;
+
+    > .disc-btn {
+      margin: 0;
+      color: var(--theme-role-tag-text);
+      border-color: var(--theme-role-tag-border);
+      line-height: 1.2;
+    }
+  }
+
+  .project-role__palette-toggle {
+    display: none;
+  }
 
   @include respond(1000) {
-    column-count: 2;
-  }
+    padding-block: 3.125rem 4.625rem;
+    background: var(--role-desktop-background); // Previously inherited var(--theme-bg-6) in light mode.
+    font-size: 1.25rem;
 
-  @include respond(1666) {
-    column-count: 3;
-  }
-
-  .testimonial {
-    break-inside: avoid;
-    max-width: none;
-    margin: 0;
-    padding: 2rem 0 2.5rem;
-    border-top: 1px solid var(--bg-5);
-    color: var(--text-1);
-    background-color: transparent;
-  }
-
-  blockquote p {
-    color: inherit;
-    margin: 0;
-    font-family: $font;
-    font-style: italic;
-    line-height: 1.4;
-
-    @include respond(1000) {
-      font-family: Georgia, 'Times New Roman', serif;
-    }
-  }
-
-  .testimonial--medium blockquote p {
-    font-size: 1.5rem;
-    font-weight: 700;
-
-    @include respond(1300) {
-      font-size: 1.8rem;
-    }
-  }
-
-  .testimonial--condensed blockquote p {
-    font-style: normal;
-    font-weight: 600;
-    line-height:1.1;
-
-    @include respond(1000) {
-      font-family: 'Aptos Narrow', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
-    }
-  }
-
-  .testimonial--upright blockquote p,
-  .testimonial--compact blockquote p {
-    font-style: normal;
-  }
-
-  .testimonial--compact blockquote p {
-    font-family: $font;
-    font-size: 1.15rem;
-
-    @include respond(1300) {
-      font-size: 1.35rem;
-    }
-  }
-
-  .testimonial--short {
-    text-align: center;
-  }
-
-  .testimonial--short blockquote p {
-    font-size: 1.7rem;
-    font-style: normal;
-    font-weight: 700;
-    line-height: 1.2;
-
-    @include respond(1000) {
-      font-family: Helvetica;
+    .project-role__content {
+      gap: 2.5rem;
     }
 
-    @include respond(1300) {
-      font-size: 2rem;
+    .project-role__overview {
+      grid-template-columns: minmax(0, 535fr) minmax(0, 516fr);
+      gap: 3.125rem;
     }
-  }
 
-  blockquote p + p {
-    margin-top: 1em;
-  }
+    .project-role__details {
+      align-content: start;
+      gap: 1.25rem;
+    }
 
-  blockquote p:first-child::before {
-    content: open-quote;
-  }
+    h2,
+    h3,
+    dt,
+    dd {
+      font-size: 1.125rem;
+      line-height: 1.05;
+    }
 
-  blockquote p:last-child::after {
-    content: close-quote;
-  }
+    ol,
+    ul {
+      padding-inline-start: 1.875rem;
+    }
 
-  figcaption a {
-    color: inherit;
-    text-decoration: underline dotted;
-    text-decoration-color: color-mix(in srgb, currentColor 65%, transparent);
-    text-decoration-thickness: 0.75px;
-    text-underline-offset: 0.12em;
+    .tags {
+      gap: 0.875rem;
+      margin-top: 1rem;
+    }
   }
 }
 
+// Use the Ampere role panel's dark theme background and text colours.
+.theme-dark .case-study-role {
+  --theme-role-heading: var(--theme-highlight);
+  --theme-role-body: color-mix(in srgb, var(--theme-highlight) 65%, transparent);
+  --theme-role-tag-text: var(--theme-role-body);
+  --theme-role-tag-border: color-mix(in srgb, var(--theme-highlight) 10%, transparent);
+
+  background: var(--theme-bg-6);
+
+  // Give the comparison control the current palette's text and border colours.
+  .project-role__palette-toggle {
+    display: block;
+    margin: 0.75rem 0 0 auto;
+    border: 1px solid var(--theme-role-tag-border);
+    background: transparent;
+    color: var(--theme-role-body);
+    font-size: 0.8125rem;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentColor;
+      color: var(--theme-role-heading);
+    }
+  }
+
+  // Use the original lavender palette while the toggle is pressed.
+  &:has(.project-role__palette-toggle[aria-pressed='true']) {
+    --theme-role-body: var(--role-dark-text);
+    --theme-role-tag-border: var(--muted-lavender);
+
+    background: var(--dark-lavender);
+
+    h2,
+    h3,
+    dt,
+    .tags > .disc-btn,
+    .project-role__palette-toggle:is(:hover, :focus-visible) {
+      color: var(--role-dark-heading);
+    }
+  }
+}
+
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////// O V E R L A Y S  F O R  L O G O  P A G E  ///////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////
+.overlay-btn {
+  position: absolute;
+  cursor: pointer !important;
+  height: 99%;
+  width: 99%; //changed from 87.5% on 17th Nov
+  z-index: 10;
+  -webkit-tap-highlight-color: var(--white-0);
+
+  @include respond(500) {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.overlay-content {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%; //changed from 89% on 17th Nov
+  margin: 0; //changed from margin: 0 5.5%; on 17th Nov
+  overflow: hidden;
+  height: 100%;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  @include slide;
+  background-color: var(--theme-bg-1);
+
+  @include respond(500) {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+.overlay-content p {
+  padding: 1.3rem;
+
+  @include respond(500) {
+    padding: 2rem;
+    font-size: 1.5rem;
+  }
+  @include respond(666) {
+    padding: 1rem;
+    font-size: 1.05rem;
+  }
+  @include respond(768) {
+    padding: 1.5rem;
+    font-size: 1.2rem;
+  }
+  @include respond(1000) {
+    padding: 1rem;
+    font-size: 1.05rem;
+  }
+  @include respond(1200) {
+    padding: 1.5rem;
+    font-size: 1.25rem;
+  }
+  @include respond(1200) {
+    padding: 2rem;
+    font-size: 1.2rem;
+  }
+  @include respond(1300) {
+    font-size: 1.3rem;
+  }
+  @include respond(1300) {
+    font-size: 1.4rem;
+  }
+  @include respond(1666) {
+    font-size: 1.6rem;
+  }
+  @include respond(1921) {
+    font-size: 1.8rem;
+  }
+  @include respond(2016) {
+    font-size: 1.9rem;
+  }
+}
+
+.over-show {
+  left: 0;
+  height: 100%;
+  //width: 100%;
+  @include easeOut;
+  //background-color: aqua;
+}
+//adds to overlay button to hide it on logos page
+.js-fade {
+  opacity: 0;
+  transition: 0.5s ease-in-out;
+}

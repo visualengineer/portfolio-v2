@@ -1,0 +1,121 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -55,3 +55,3 @@
+             <blockquote>
+-              <p>I cannot recommend James highly enough. His ability to translate the most complex ideas into simple, elegant solutions, his keen eye for detail, and his deep understanding of user design principles mean he consistently delivers intuitive and visually brilliant interfaces. His empathy with users ensures he creates designs that massively exceed expectations. James is head and shoulders (quite literally too!) above all the other designers I have worked with over the years, and I am confident he will quickly become an invaluable asset to any team striving to create a compelling, best-in-class digital experience.</p>
++              <p>I cannot recommend James highly enough. His ability to translate the most complex ideas into simple, elegant solutions, his keen eye for detail, and deep understanding of user design principles mean he consistently delivers intuitive and visually brilliant interfaces. His empathy with users ensures he creates designs that massively exceed expectations. James is head and shoulders (quite literally too!) above all the other designers I have worked with over the years, and am confident he will quickly become an invaluable asset to any team striving to create a compelling, best-in-class digital experience.</p>
+             </blockquote>
+@@ -65,3 +65,3 @@
+             <blockquote>
+-              <p>He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before.</p>
++              <p>He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before</p>
+             </blockquote>
+@@ -75,3 +75,3 @@
+             <blockquote>
+-              <p>James is an absolute delight to partner with. Over the past two years, his reliability, kindness, initiative, dedication, and authenticity have impressed me immensely. I could not have asked for a better collaborator. More importantly, the client is extremely satisfied with the results of his work. His meticulous attention to detail, strong work ethic, and significant contributions to the project have added remarkable value to the business. James’s skills as a UX designer truly shine through his work.</p>
++              <p>James is an absolute delight to partner with. Over the past two years, his reliability, kindness, initiative, dedication, and authenticity have impressed me immensely. I could not have asked for a better collaborator. More importantly, the client is extremely satisfied with the results of his work. His meticulous attention to detail, strong work ethic, and significant contributions to the project have added remarkable value to the business. James' skills as a UX designer truly shine through his work.</p>
+             </blockquote>
+@@ -85,7 +85,7 @@
+             <blockquote>
+-              <p>I had the pleasure of working with James over the past year, during which he played a key role in helping Alvie deliver a reimagined patient-facing app.</p>
+-              <p>From the outset, James brought a deep sense of empathy to his work, creating a design that was not only functional but also welcoming and reassuring for our users. He was able to take the complexities and challenges with the previous version of the app and translate these into intuitive, empathetic experiences, which resulted in a significant uplift in key business metrics as well as a better user experience.</p>
++              <p>I had the pleasure of working with James over the past year where he played a key role in Alvie delivering a reimagined patient-facing app.</p>
++              <p>From the outset, James brought a deep sense of empathy to his work, creating a design that was not only functional but also welcoming and reassuring for our users. He was able to take the complexities and challenges with the previous version of the app and translate these into intuitive, empathetic experiences which resulted in a significant uplift to key business metrics as well as a better user experience.</p>
+               <p>Beyond his design expertise, James quickly became a key part of the team and the wider company. He integrated seamlessly, feeling more like an internal team member than an external consultant. His enthusiasm, professionalism and passion for our mission were contagious, making him a joy to work with. Everyone who collaborated with him appreciated his positive energy and commitment to excellence.</p>
+               <p>One of his most impactful contributions was professionalising our design processes. By creating a structured design system, he brought efficiency and consistency to our workflows, ensuring that future iterations of the product would be both scalable and maintainable. He also struck a great balance between thinking strategically about the long-term vision and delivering high-quality work in the present.</p>
+-              <p>I would highly recommend James to any team looking for a talented, thoughtful design lead. His skills, attitude and collaborative approach make him an asset to any project, and I look forward to working with him again in the future!</p>
++              <p>I would highly recommend James to any team looking for a talented, thoughtful, design lead. His skills, attitude and collaborative approach make him an asset to any project and I look forward to working with him again in the future!</p>
+             </blockquote>
+@@ -99,3 +99,3 @@
+             <blockquote>
+-              <p>He has a passion for art and design and an eye for detail which is so well developed that, when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose.</p>
++              <p>He has a passion for art and design and an eye for detail which is so well developed that when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose</p>
+             </blockquote>
+@@ -109,3 +109,3 @@
+             <blockquote>
+-              <p>I worked with James on a project to improve branding, UI/UX, and promotional materials. He was very good at design and presenting a range of options. He listened well to what I needed, and he delivered. I look forward to working with James again on another project. I highly recommend him!</p>
++              <p>I worked with James on a project to improve branding, UI/UX, and promotional materials. He was very good at design and presenting a range of options. He listened well to what I needed, and he delivered. I look forward to working again with James again on another project. I highly recommend!</p>
+             </blockquote>
+@@ -119,3 +119,3 @@
+             <blockquote>
+-              <p>I’ve worked with James for two and a half years on several projects, including a rebrand of my company that covered the logo, website, stationery and presentation materials for meetings and conferences. James is one of a kind! He has a passion for art and design and an eye for detail which is so well developed that, when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose and beautiful.</p>
++              <p>I’ve worked with James for two and a half years on several projects, including a rebrand of my company including logo, website and development of stationary and presentation materials for meetings and conferences. James is one of a kind! He has a passion for art and design and an eye for detail which is so well developed that when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose and beautiful.</p>
+               <p>James brings a thoughtful, considered approach to his projects and in our work has always put our needs front and centre, delivering above and beyond what we would have expected to achieve. He is considered in his approach, practical and thoughtful and engages with questions to understand the brief at a granular level at each stage.</p>
+@@ -133,3 +133,3 @@
+             <blockquote>
+-              <p>He brought efficiency and consistency to our workflows.</p>
++              <p>he brought efficiency and consistency to our workflows</p>
+             </blockquote>
+@@ -144,6 +144,6 @@
+           <blockquote>
+-            <p>Glythera had grown its capabilities and was transitioning from an emerging biotech developing enabling technology platforms to an oncology-focused drug development company. It needed to distinguish its new, higher-value proposition from its previous offering. This change in focus needed to be distinct but also representative of the team we had built and our ethos that created the very cornerstone of our business.</p>
+-            <p>James led the creation of the Iksuda Therapeutics brand by not only understanding the benefits that our treatments bring to patients living with cancer but also by understanding what drives each and every one of our team, developing a deep understanding of our personalities, which is reflected in our brand and message. This is particularly important to us as a business, as we work closely with our major partners and our brand clearly sets out our mission and intent for ultimate success for our patients.</p>
+-            <p>James not only developed our brand, including all of our website and marketing collateral, but also developed an emotional link to the business which was a game changer in how the company is now presented.</p>
+-            <p>James comes with my highest recommendation and will undoubtedly adapt to and understand any business from any sector – achieving the highest results.</p>
++            <p>Glythera had grown its capabilities and was transitioning from an emerging biotech developing enabling technology platforms to becoming an oncology focussed drug development company and needed to delineate its previous existence to a new, higher value proposition. This change in focus needed to be distinct but also representative of the team we had built and our ethos that created the very cornerstone of our business.</p>
++            <p>James led the creation of the Iksuda Therapeutics brand by not only understanding the benefits that our treatments bring to patients living with cancer but by understanding what drives each and every one of our team, developing a deep understanding of our personalities which is reflected in our brand and message. This is particularly important to us as a business, as we work closely with our major partners and our brand clearly sets out our mission and intent for ultimate success for our patients.</p>
++            <p>James not only developed our brand including all of our website and marketing collateral but developed an emotional link to the business which was a game changer in how the company is now presented.</p>
++            <p>James comes with my highest recommendation and will undoubtedly adapt and understand any business from any sector – achieving the highest results.</p>
+           </blockquote>
+@@ -157,3 +157,3 @@
+           <blockquote>
+-            <p>He cares deeply about the work he does and the impact it has, and that really shows in the end product.</p>
++            <p>He cares deeply about the work he does and the impact it has, and that really shows in the end product</p>
+           </blockquote>
+@@ -168,3 +168,3 @@
+             <blockquote>
+-              <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer, he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heartbeat.</p>
++              <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heart beat.</p>
+             </blockquote>
+@@ -188,3 +188,3 @@
+             <blockquote>
+-              <p>We were looking for someone to pay as much attention to detail in rebranding and creating our website as they would if it were their own, and we were not disappointed.</p>
++              <p>We were looking for someone to pay as much attention to detail in rebranding and creating our website as they would if it was their own and we were not disappointed</p>
+             </blockquote>
+@@ -198,3 +198,3 @@
+             <blockquote>
+-              <p>James not only developed our brand, including all of our website and marketing collateral, but also developed an emotional link to the business.</p>
++              <p>James not only developed our brand including all of our website and marketing collateral but developed an emotional link to the business</p>
+             </blockquote>
+@@ -208,3 +208,3 @@
+             <blockquote>
+-              <p>We were consistently pleased with James’s work ethic, creative process, exceptional attention to detail and fantastic visuals! He helped us develop and launch our first product and brand, leading to lots of happy customers. James offered creative solutions to difficult problems, ensuring a great user experience and consistency throughout the project. His experience and skills ensured work was done on time and within budget, while communication was a breeze.</p>
++              <p>We were consistantly pleased with James' work ethic, creative process, exceptional attention to detail and fantastic visuals! He helped us develop and launch our first product and brand leading to lots of happy customers. James offered creative solutions to difficult problems, ensuring great user experience and consistency throughout the project. His experience and skills ensured work was done on time and within budget, while communication was a breeze.</p>
+             </blockquote>
+@@ -218,3 +218,3 @@
+             <blockquote>
+-              <p>James brought a deep sense of empathy to his work.</p>
++              <p>James brought a deep sense of empathy to his work</p>
+             </blockquote>
+@@ -228,4 +228,4 @@
+             <blockquote>
+-              <p>James Garnham is a hugely talented art director and a brilliant verbal and visual communicator. He combines creative vision with a real ability to listen to what is needed and an affable, honest and humorous personality that makes him really great to work with. He has an almost unique ability to combine passion, perfectionism and masses of creativity with an open willingness to take feedback and implement changes. Because of these skills, he developed a great relationship with our in-house magazine designer, as well as the rest of the editorial team.</p>
+-              <p>As well as producing beautiful, bespoke feature designs for us for a number of years, James was also the chief architect of a full-scale redesign of Christianity magazine. He listened to and clearly understood our brand values, and produced a logo and style guide which perfectly reflected them. The totally transformed magazine had an overwhelmingly positive reaction from the readers. In a climate where print magazine circulations are rapidly declining, Christianity magazine has held steady. This is, I believe, largely down to a fresh, contemporary design which supports its content.</p>
++              <p>James Garnham is a hugely talented art director and a brilliant verbal and visual communicator. He combines creative vision with a real ability to listen to what is needed and affable, honest and humorous personality which makes him really great to work with. He has an almost unique ability to combine passion, perfectionism and masses of creativity with an open willingness to take feedback and implement changes. Because of these skills, he developed a great relationship with our in house magazine designer, as well as the rest of the editorial team.</p>
++              <p>As well as producing beautiful, bespoke feature designs for us for a number of years, James was also the chief architect of a full scale redesign of Christianity magazine. He listened to and clearly understood our brand values, and produced a logo and style guide which perfectly reflected them. The totally transformed magazine had an overwhelmingly positive reaction from the readers. In a climate where print magazine circulations are rapidly declining, Christianity magazine has held steady. This is, I believe, largely down to a fresh, contemporary design which supports its content.</p>
+             </blockquote>
+@@ -239,3 +239,3 @@
+             <blockquote>
+-              <p>In an industry where many service providers lack integrity and transparency, James is a breath of fresh air.</p>
++              <p>In an industry where many service providers lack integrity and transparency, James is a breath of fresh air</p>
+             </blockquote>
+@@ -249,3 +249,3 @@
+             <blockquote>
+-              <p>He has invigorated our digital design capabilities and always delivered well-thought-out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much-loved member of the team, he will be sorely missed until we find an opportunity to have him back.</p>
++              <p>He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed until we find an opportunity to have him back.</p>
+             </blockquote>
+@@ -259,3 +259,3 @@
+             <blockquote>
+-              <p>…exceptional attention to detail and fantastic visuals.</p>
++              <p>...exceptional attention to detail and fantastic visuals</p>
+             </blockquote>
+@@ -270,3 +270,3 @@
+               <p>Working with James has been brilliant. From day one, he really invested time in understanding our business and what we were trying to achieve, not just from a UX perspective, but from a wider organisational point of view, which is so important to us as a mission-led charity.</p>
+-              <p>He’s incredibly collaborative. He was always happy to come into the office, run workshops, bounce ideas around, and challenge our thinking in a really positive way. He brought a fresh perspective that really helped move things forward, while always being open to feedback and adapting as we went.</p>
++              <p>He’s incredibly collaborative, he was always happy to come into the office, run workshops, bounce ideas around, and challenge our thinking in a really positive way. He brought a fresh perspective that really helped move things forward, while always being open to feedback and adapting as we went.</p>
+               <p>James genuinely felt like part of our team. He cares deeply about the work he does and the impact it has, and that really shows in the end product. He’s played a big part in helping us bring our vision to life.</p>
+@@ -281,3 +281,3 @@
+             <blockquote>
+-              <p>…hugely talented art director and a brilliant verbal and visual communicator.</p>
++              <p>hugely talented art director and a brilliant verbal and visual communicator</p>
+             </blockquote>

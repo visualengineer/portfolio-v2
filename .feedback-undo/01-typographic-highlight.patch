@@ -1,0 +1,43 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -131,11 +131,4 @@
+         </figure>
+ 
+-        <figure class="feedback-highlight">
+-          <blockquote>
+-            <p>James is an absolute delight to partner with.</p>
+-          </blockquote>
+-          <figcaption>Madeleine Barne – Robert Half</figcaption>
+-        </figure>
+-
+         <div class="comments-columns comments-columns--three">
+           <figure class="panel-text quote testimonial testimonial--medium">
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -205,26 +205,2 @@
+   }
+ }
+-
+-.comments-list .feedback-highlight {
+-  column-span: all;
+-  margin: 0;
+-  padding-block: clamp(3rem, 7vw, 7rem);
+-  text-align: center;
+-
+-  blockquote p {
+-    max-width: 19ch;
+-    margin-inline: auto;
+-    color: var(--theme-highlight);
+-    font-size: clamp(2.25rem, 6vw, 5.75rem);
+-    font-weight: 500;
+-    font-style: normal;
+-    letter-spacing: -0.045em;
+-    line-height: 1.04;
+-    text-wrap: balance;
+-  }
+-
+-  figcaption {
+-    margin-top: 1.5rem;
+-    color: var(--theme-text-1);
+-  }
+-}

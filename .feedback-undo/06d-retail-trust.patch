@@ -1,0 +1,9 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -273,5 +273,5 @@
+             </blockquote>
+             <figcaption class="testimonial-profile">
+-              <img src="img/icons/icon-retail-trust.svg" width="120" height="120" loading="lazy" alt="" />
++              <span class="testimonial-profile__avatar" aria-hidden="true">PF</span>
+               <span><strong>Poppie Foakes</strong>Director of Product and Innovation, <span>Retail Trust</span></span>
+             </figcaption>

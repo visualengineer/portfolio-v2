@@ -1,0 +1,297 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -47,7 +47,4 @@
+       </header>
+ 
+-      <!-- For a circular portrait, replace the initials inside the avatar with <img src="img/portrait.png" alt="" />.
+-           For an uncropped logo, replace the entire avatar span with <img src="img/logo.svg" alt="" />.
+-           Both options accept PNG or SVG. -->
+       <div class="comments-list">
+         <div class="comments-columns comments-columns--two">
+@@ -56,8 +53,5 @@
+               <p>I cannot recommend James highly enough. His ability to translate the most complex ideas into simple, elegant solutions, his keen eye for detail, and deep understanding of user design principles mean he consistently delivers intuitive and visually brilliant interfaces. His empathy with users ensures he creates designs that massively exceed expectations. James is head and shoulders (quite literally too!) above all the other designers I have worked with over the years, and am confident he will quickly become an invaluable asset to any team striving to create a compelling, best-in-class digital experience.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">VW</span>
+-              <span><strong>Venetia Wynter-Blyth</strong>Founder and CEO, <a href="work/alvie-health/">Alvie Health</a></span>
+-            </figcaption>
++            <figcaption>Venetia Wynter-Blyth – Founder and CEO <a href="work/alvie-health/">Alvie Health</a></figcaption>
+           </figure>
+ 
+@@ -66,8 +60,5 @@
+               <p>He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">AS</span> -->
+-              <span><strong>Ade Spooner</strong>Creative Director, Virgin Media</span>
+-            </figcaption>
++            <figcaption>Ade Spooner<br />Creative Director, Virgin Media</figcaption>
+           </figure>
+ 
+@@ -76,8 +67,5 @@
+               <p>James is an absolute delight to partner with. Over the past two years, his reliability, kindness, initiative, dedication, and authenticity have impressed me immensely. I could not have asked for a better collaborator. More importantly, the client is extremely satisfied with the results of his work. His meticulous attention to detail, strong work ethic, and significant contributions to the project have added remarkable value to the business. James' skills as a UX designer truly shine through his work.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">MB</span>
+-              <span><strong>Madeleine Barne</strong>1st Director, <span>Robert Half</span></span>
+-            </figcaption>
++            <figcaption>Madeleine Barne – 1st Director, <span>Robert Half</span></figcaption>
+           </figure>
+ 
+@@ -90,8 +78,5 @@
+               <p>I would highly recommend James to any team looking for a talented, thoughtful, design lead. His skills, attitude and collaborative approach make him an asset to any project and I look forward to working with him again in the future!</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">MR</span>
+-              <span><strong>Martyn Rankin</strong>Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></span>
+-            </figcaption>
++            <figcaption>Martyn Rankin – Head of Product/Engineering &amp; Agile Delivery Lead <a href="work/alvie-health/">Alvie Health</a></figcaption>
+           </figure>
+ 
+@@ -100,8 +85,5 @@
+               <p>He has a passion for art and design and an eye for detail which is so well developed that when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">LP</span> -->
+-              <span><strong>Lisa Patel</strong>CEO, <a href="work/istesso/">Istesso</a></span>
+-            </figcaption>
++            <figcaption>Lisa Patel<br />CEO, <a href="work/istesso/">Istesso</a></figcaption>
+           </figure>
+ 
+@@ -110,8 +92,5 @@
+               <p>I worked with James on a project to improve branding, UI/UX, and promotional materials. He was very good at design and presenting a range of options. He listened well to what I needed, and he delivered. I look forward to working again with James again on another project. I highly recommend!</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">CC</span>
+-              <span><strong>Caleb Conner</strong>Founder and CEO, <a href="work/city-spare-space/">City Spare Space</a></span>
+-            </figcaption>
++            <figcaption>Caleb Conner – Founder and CEO <a href="work/city-spare-space/">City Spare Space</a></figcaption>
+           </figure>
+ 
+@@ -124,8 +103,5 @@
+               <p>I would not hesitate to recommend James and his work. James is a pleasure to work with.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">LP</span>
+-              <span><strong>Lisa Patel</strong>CEO, <a href="work/istesso/">Istesso</a></span>
+-            </figcaption>
++            <figcaption>Lisa Patel – CEO <a href="work/istesso/">Istesso</a></figcaption>
+           </figure>
+ 
+@@ -134,8 +110,5 @@
+               <p>he brought efficiency and consistency to our workflows</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">MR</span> -->
+-              <span><strong>Martyn Rankin</strong>Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></span>
+-            </figcaption>
++            <figcaption>Martyn Rankin<br />Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></figcaption>
+           </figure>
+         </div>
+@@ -148,8 +121,5 @@
+             <p>James comes with my highest recommendation and will undoubtedly adapt and understand any business from any sector – achieving the highest results.</p>
+           </blockquote>
+-          <figcaption class="testimonial-profile">
+-            <span class="testimonial-profile__avatar" aria-hidden="true">DS</span>
+-            <span><strong>David Simpson</strong>CEO, <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></span>
+-          </figcaption>
++          <figcaption>David Simpson – CEO <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></figcaption>
+         </figure>
+ 
+@@ -158,8 +128,5 @@
+             <p>He cares deeply about the work he does and the impact it has, and that really shows in the end product</p>
+           </blockquote>
+-          <figcaption class="testimonial-profile">
+-            <!-- <span class="testimonial-profile__avatar" aria-hidden="true">PF</span> -->
+-            <span><strong>Poppie Foakes</strong>Director of Product and Innovation, Retail Trust</span>
+-          </figcaption>
++          <figcaption>Poppie Foakes<br />Director of Product and Innovation, Retail Trust</figcaption>
+         </figure>
+ 
+@@ -169,8 +136,5 @@
+               <p>James is a talented and creative designer. In an industry where many service providers lack integrity and transparency, James is a breath of fresh air. He genuinely cares about the work he does and the people he works with. As a designer he delivers focused, detailed work which is always based around the needs of the client. Not only is he talented, but he’s also one of the good guys. I would recommend James in a heart beat.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">TB</span>
+-              <span><strong>Thomas van Berckel</strong>Co-founder, <a href="work/awake/">Awake</a></span>
+-            </figcaption>
++            <figcaption>Thomas van Berckel – Awake Co-founder <a href="work/awake/">Awake</a></figcaption>
+           </figure>
+ 
+@@ -179,8 +143,5 @@
+               <p>His empathy with users ensures he creates designs that massively exceed expectations.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">VW</span> -->
+-              <span><strong>Venetia Wynter-Blyth</strong>Founder and CEO, <a href="work/alvie-health/">Alvie Health</a></span>
+-            </figcaption>
++            <figcaption>Venetia Wynter-Blyth<br />Founder and CEO, <a href="work/alvie-health/">Alvie Health</a></figcaption>
+           </figure>
+ 
+@@ -189,8 +150,5 @@
+               <p>We were looking for someone to pay as much attention to detail in rebranding and creating our website as they would if it was their own and we were not disappointed</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">CV</span>
+-              <span><strong>Colin Varley</strong>Owner, <a href="work/clarisford/">Clarisford</a></span>
+-            </figcaption>
++            <figcaption>Colin Varley – Owner <a href="work/clarisford/">Clarisford</a></figcaption>
+           </figure>
+ 
+@@ -199,8 +157,5 @@
+               <p>James not only developed our brand including all of our website and marketing collateral but developed an emotional link to the business</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">DS</span> -->
+-              <span><strong>David Simpson</strong>CEO, <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></span>
+-            </figcaption>
++            <figcaption>David Simpson<br />CEO, <a href="work/iksuda-therapeutics/">Iksuda Therapeutics</a></figcaption>
+           </figure>
+ 
+@@ -209,8 +164,5 @@
+               <p>We were consistantly pleased with James' work ethic, creative process, exceptional attention to detail and fantastic visuals! He helped us develop and launch our first product and brand leading to lots of happy customers. James offered creative solutions to difficult problems, ensuring great user experience and consistency throughout the project. His experience and skills ensured work was done on time and within budget, while communication was a breeze.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">RL</span>
+-              <span><strong>Rolandas Lakavicius</strong>Co-founder, <a href="work/traffic-matters/">Traffic Matters</a></span>
+-            </figcaption>
++            <figcaption>Rolandas Lakavicius – Traffic Matters Co-founder <a href="work/traffic-matters/">Traffic Matters</a></figcaption>
+           </figure>
+ 
+@@ -219,8 +171,5 @@
+               <p>James brought a deep sense of empathy to his work</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">MR</span> -->
+-              <span><strong>Martyn Rankin</strong>Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></span>
+-            </figcaption>
++            <figcaption>Martyn Rankin<br />Head of Product/Engineering &amp; Agile Delivery Lead, <a href="work/alvie-health/">Alvie Health</a></figcaption>
+           </figure>
+ 
+@@ -230,8 +179,5 @@
+               <p>As well as producing beautiful, bespoke feature designs for us for a number of years, James was also the chief architect of a full scale redesign of Christianity magazine. He listened to and clearly understood our brand values, and produced a logo and style guide which perfectly reflected them. The totally transformed magazine had an overwhelmingly positive reaction from the readers. In a climate where print magazine circulations are rapidly declining, Christianity magazine has held steady. This is, I believe, largely down to a fresh, contemporary design which supports its content.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">RM</span>
+-              <span><strong>Ruth Mawhinney</strong>Editor, <a href="work/christianity-magazine/">Christianity Magazine</a></span>
+-            </figcaption>
++            <figcaption>Ruth Mawhinney, Editor, Christianity magazine <a href="work/christianity-magazine/">Christianity Magazine</a></figcaption>
+           </figure>
+ 
+@@ -240,8 +186,5 @@
+               <p>In an industry where many service providers lack integrity and transparency, James is a breath of fresh air</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">TB</span> -->
+-              <span><strong>Thomas van Berckel</strong>Co-founder, <a href="work/awake/">Awake</a></span>
+-            </figcaption>
++            <figcaption>Thomas van Berckel<br />Co-founder, <a href="work/awake/">Awake</a></figcaption>
+           </figure>
+ 
+@@ -250,8 +193,5 @@
+               <p>He has invigorated our digital design capabilities and always delivered well thought out work, on and offline. He has shown a passion for the brand and a desire to understand its values beyond any freelancer I have worked with before. A much loved member of the team he will be sorely missed until we find an opportunity to have him back.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">AS</span>
+-              <span><strong>Ade Spooner</strong>Creative Director, Virgin Media</span>
+-            </figcaption>
++            <figcaption>Ade Spooner, Creative Director, Virgin Media</figcaption>
+           </figure>
+ 
+@@ -260,8 +200,5 @@
+               <p>...exceptional attention to detail and fantastic visuals</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">RL</span> -->
+-              <span><strong>Rolandas Lakavicius</strong>Co-founder, <a href="work/traffic-matters/">Traffic Matters</a></span>
+-            </figcaption>
++            <figcaption>Rolandas Lakavicius<br />Co-founder, <a href="work/traffic-matters/">Traffic Matters</a></figcaption>
+           </figure>
+ 
+@@ -272,8 +209,5 @@
+               <p>James genuinely felt like part of our team. He cares deeply about the work he does and the impact it has, and that really shows in the end product. He’s played a big part in helping us bring our vision to life.</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <span class="testimonial-profile__avatar" aria-hidden="true">PF</span>
+-              <span><strong>Poppie Foakes</strong>Director of Product and Innovation, <span>Retail Trust</span></span>
+-            </figcaption>
++            <figcaption>Poppie Foakes – Director of Product and Innovation <span>Retail Trust</span></figcaption>
+           </figure>
+ 
+@@ -282,8 +216,5 @@
+               <p>hugely talented art director and a brilliant verbal and visual communicator</p>
+             </blockquote>
+-            <figcaption class="testimonial-profile">
+-              <!-- <span class="testimonial-profile__avatar" aria-hidden="true">RM</span> -->
+-              <span><strong>Ruth Mawhinney</strong>Editor, <a href="work/christianity-magazine/">Christianity Magazine</a></span>
+-            </figcaption>
++            <figcaption>Ruth Mawhinney<br />Editor, <a href="work/christianity-magazine/">Christianity Magazine</a></figcaption>
+           </figure>
+         </div>
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -38,52 +38,4 @@
+   .testimonial figcaption {
+     margin-top: 1.2rem;
+-  }
+-
+-  figcaption.testimonial-profile {
+-    display: flex;
+-    align-items: center;
+-    gap: 0.875rem;
+-    font-size: 0.9375rem;
+-    font-style: normal;
+-    line-height: 1.4;
+-
+-    strong {
+-      display: block;
+-      font-size: 1.0625rem;
+-      font-weight: 600;
+-    }
+-
+-    > img,
+-    .testimonial-profile__avatar {
+-      flex: none;
+-      width: clamp(2.565rem, 4.275vw, 3.42rem);
+-      height: auto;
+-      aspect-ratio: 1;
+-      object-fit: contain;
+-    }
+-  }
+-
+-  .testimonial-profile__avatar {
+-    display: grid;
+-    place-items: center;
+-    overflow: hidden;
+-    border-radius: 50%;
+-    background: var(--blue-500);
+-    color: var(--white);
+-    font-size: 1.06875rem;
+-    font-weight: 600;
+-
+-    img {
+-      width: 100%;
+-      height: 100%;
+-      object-fit: cover;
+-    }
+-  }
+-
+-  .pull-quote .testimonial-profile__avatar,
+-  .theme-dark & .testimonial-profile__avatar,
+-  .theme-blue & .testimonial-profile__avatar {
+-    background: var(--white);
+-    color: var(--blue-500);
+   }
+ 
+@@ -223,5 +175,11 @@
+     figcaption {
+       margin-top: 1.5rem;
++      font-size: 0.9375rem;
++      line-height: 1.4;
+       text-wrap: pretty;
++
++      &::first-line {
++        font-weight: 600;
++      }
+     }
+   }

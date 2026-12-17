@@ -1,0 +1,65 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -81,5 +81,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--lavender">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>He has a passion for art and design and an eye for detail which is so well developed that when he presents his ideas, they seem as though they must have always existed because they are so fit for purpose</p>
+@@ -106,5 +106,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--outline">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>he brought efficiency and consistency to our workflows</p>
+@@ -139,5 +139,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--lavender">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>His empathy with users ensures he creates designs that massively exceed expectations.</p>
+@@ -153,5 +153,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--outline">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>James not only developed our brand including all of our website and marketing collateral but developed an emotional link to the business</p>
+@@ -182,5 +182,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--lavender">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>In an industry where many service providers lack integrity and transparency, James is a breath of fresh air</p>
+@@ -196,5 +196,5 @@
+           </figure>
+ 
+-          <figure class="pull-quote pull-quote--outline">
++          <figure class="pull-quote">
+             <blockquote>
+               <p>...exceptional attention to detail and fantastic visuals</p>
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -205,18 +205,2 @@
+   }
+ }
+-
+-.comments-list .pull-quote--lavender {
+-  background: var(--pale-lavender);
+-  color: var(--blue-500);
+-}
+-
+-.comments-list .pull-quote--outline {
+-  background: transparent;
+-  color: var(--blue-500);
+-  border: 2px solid currentColor;
+-
+-  .theme-dark &,
+-  .theme-blue & {
+-    color: var(--pale-lavender);
+-  }
+-}

@@ -1,4 +1,4 @@
-@use '../colors';
+@use '../themes';
 @import '../mixins';
 
 /////// START
@@ -72,7 +72,7 @@
 }
 
 .card-content {
-  background-color: #fff;
+  background-color: var(--white);
   display: flex;
   justify-content: space-between;
   padding: 10px;
@@ -86,11 +86,11 @@ btn-nav {
 }
 .btn-nav.live {
   //display: block;
-  background: var(--highlight);
+  background: var(--theme-highlight);
   //text-decoration: none;
-  //border-bottom: 1px solid var(--highlight);
+  //border-bottom: 1px solid var(--theme-highlight);
   //box-shadow: 1px 1px 0px ;
-  //box-shadow: 0px 2px 0px 0px var(--highlight);
+  //box-shadow: 0px 2px 0px 0px var(--theme-highlight);
   //z-index: 100;
   //width: auto;
   //padding: 1rem 0;
@@ -216,7 +216,7 @@ btn-nav {
   display: block;
   transition: filter 0.25s ease-in-out; ///////GOOD ///////
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
+  box-shadow: 3px 3px 6px -2px var(--black-10);
   //overflow: hidden; https://stackoverflow.com/questions/39842614/image-in-second-and-third-column-randomly-disappear-on-hover
   //-webkit-backface-visibility: hidden; /* actual workaround */
   //backface-visibility: hidden; /* perhaps this is not needed */
@@ -238,7 +238,7 @@ btn-nav {
   display: block;
   transition: filter 0.25s ease-in-out; ///////GOOD ///////
   -webkit-font-smoothing: antialiased; ///////GOOD ///////
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.1);
+  box-shadow: 3px 3px 6px -2px var(--black-10);
 
 }
 // fix Safari's capacity to animate. Yes, this is from tailwindcss
@@ -453,7 +453,7 @@ btn-nav {
   //right: 0;
   width: 14px;
   margin-right: 0.25rem;
-  background-color: var(--text-1);
+  background-color: var(--theme-text-1);
   mask: var(--quote) no-repeat 0px 1px;
   //background: url('../../img/icons/quote.svg') no-repeat 0px 1px;
   //background-color: rgba(44,6,255,0.4);
@@ -482,7 +482,7 @@ btn-nav {
 ///////////////////////////////////////////////////////////////////////
 .logo-strip {
   margin-top: 4rem;
-  background: #000;
+  background: var(--black);
   text-align: center;
   @include respond(1000) {
     margin-top: 10rem;
@@ -501,7 +501,7 @@ btn-nav {
   }
 }
 .logo-strip h2 {
-  color: #fff;
+  color: var(--white);
   padding: 4rem 0 0;
   @include respond(1000) {
     padding: 6rem 0 0;

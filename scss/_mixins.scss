@@ -33,7 +33,7 @@ $hover-timing: 0.5s;
   transition: all 1s ease-out;
 }
 @mixin outLine {
-  outline: 1px dotted #ddd7be;
+  outline: 1px dotted var(--sand);
 }
 
 @mixin slide {
@@ -44,7 +44,7 @@ $hover-timing: 0.5s;
   //transform: translate(0, 90%);
 }
 @mixin shadow {
-  box-shadow: 3px 3px 6px -2px rgba(0, 0, 0, 0.36);
+  box-shadow: 3px 3px 6px -2px var(--black-36);
 }
 
 @mixin respond($breakpoint) {

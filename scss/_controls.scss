@@ -1,6 +1,6 @@
 button, input[type="submit"], input[type="reset"] {
-  background: var(--text-1); // colors.$text-primary;
-  color: var(--bg-1) !important;
+  background: var(--theme-text-1); // colors.$text-primary;
+  color: var(--theme-bg-1) !important;
   border: none;
   padding: 1rem 1.5rem;
   border-radius: 0.25rem;
@@ -15,7 +15,7 @@ button, input[type="submit"], input[type="reset"] {
   display: inline-block;
   //height: 10rem;
   padding: 1rem 2rem;
-  color: var(--text-1);
+  color: var(--theme-text-1);
   font-size: 1.3rem;
   border-radius: 2rem;
 }
@@ -25,40 +25,33 @@ button, input[type="submit"], input[type="reset"] {
 a.gen-btn,
 .gen-btn:hover {
   text-decoration: none;
-  color: var(--bg-1);
+  color: var(--theme-bg-1);
 }
 
 a.gen-btn {
-  background-color: var(--text-1);
+  background-color: var(--theme-text-1);
 }
 
 .gen-btn:hover,
 a.gen-btn:hover {
-  background-color: var(--highlight);
+  background-color: var(--theme-highlight);
   transition: background-color 0.2s;
   transition-timing-function: cubic-bezier(.78,.22,1,.99);
 }
 
 a.gen-btn:hover {
-  color: var(--bg-1);
+  color: var(--theme-bg-1);
 }
 
 input:active {
-  background-color: var(--text-1);  //colors.$text-primary; // yellow;
+  background-color: var(--theme-text-1);  //colors.$text-primary; // yellow;
 }
 
 @supports (-webkit-appearance: none) or (-moz-appearance: none) {
   input[type='checkbox'],
   input[type='radio'] {
     -webkit-tap-highlight-color: transparent;
-    --active: yellow;
-    --active-inner: #2c06ff;
-    --focus: 2px rgba(39, 94, 254, 0.3);
-    --border: #5e41fd;
-    --border-hover: #275efe;
-    --background: #3915ff;
-    --disabled: var(--bg-1);
-    --disabled-inner: var(--bg-1);
+    --focus: 2px var(--blue-100-alpha-30);
     -webkit-appearance: none;
     -moz-appearance: none;
     height: 32px; //21px
@@ -68,8 +61,8 @@ input:active {
     position: relative;
     margin: 0;
     cursor: pointer;
-    border: 1px solid var(--bc, var(--border));
-    background: var(--b, var(--background));
+    border: 1px solid var(--bc, var(--violet-border));
+    background: var(--b, var(--blue-200));
     transition: background 0.3s, border-color 0.3s, box-shadow 0.2s;
     &:after {
       content: '';
@@ -80,19 +73,19 @@ input:active {
       transition: transform var(--d-t, 0.3s) var(--d-t-e, ease), opacity var(--d-o, 0.2s);
     }
     &:checked {
-      --b: var(--active);
-      --bc: var(--active);
+      --b: var(--yellow);
+      --bc: var(--yellow);
       --d-o: 0.3s;
       --d-t: 0.6s;
       --d-t-e: cubic-bezier(0.2, 0.85, 0.32, 1.2);
     }
     &:disabled {
-      --b: var(--disabled);
+      --b: var(--theme-bg-1);
       cursor: not-allowed;
       opacity: 1;
       &:checked {
-        --b: var(--disabled-inner);
-        --bc: var(--border);
+        --b: var(--theme-bg-1);
+        --bc: var(--violet-border);
       }
       & + label {
         cursor: not-allowed;
@@ -101,7 +94,7 @@ input:active {
     &:hover {
       &:not(:checked) {
         &:not(:disabled) {
-          --bc: var(--border-hover);
+          --bc: var(--blue-100);
         }
       }
     }
@@ -133,7 +126,7 @@ input:active {
       &:after {
         width: 8px; //5px
         height: 16px; //9px
-        border: 3px solid var(--active-inner); //was 2px
+        border: 3px solid var(--blue-300); //was 2px
         border-top: 0;
         border-left: 0;
         left: 10px;
@@ -155,11 +148,11 @@ input:active {
         border-radius: 50%;
         width: 30px; //15px
         height: 30px; //15px
-        background: var(--ab, var(--border));
+        background: var(--ab, var(--violet-border));
         transform: translateX(var(--x, 0));
       }
       &:checked {
-        --ab: var(--active-inner);
+        --ab: var(--blue-300);
         --x: 19px; //17
       }
       &:disabled {
@@ -178,7 +171,7 @@ input:active {
       width: 28px; //was 19px
       height: 28px; //was 19px
       border-radius: 50%;
-      background: var(--active-inner);
+      background: var(--blue-300);
       opacity: 0;
       transform: scale(var(--s, 0.7));
     }
@@ -200,5 +193,5 @@ input:active {
 }
 
 button:disabled {
-  background: red;
+  background: var(--red);
 }

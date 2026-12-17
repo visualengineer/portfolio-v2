@@ -1,0 +1,44 @@
+--- a/dist/feedback.html
++++ b/dist/feedback.html
+@@ -154,5 +154,5 @@
+         </figure>
+ 
+-        <figure class="pull-quote pull-quote--band">
++        <figure class="pull-quote">
+           <blockquote>
+             <p>He cares deeply about the work he does and the impact it has, and that really shows in the end product</p>
+--- a/scss/_feedback.scss
++++ b/scss/_feedback.scss
+@@ -237,32 +237,4 @@
+   }
+ 
+-  .pull-quote--band {
+-    column-span: all;
+-    width: auto;
+-    max-width: none;
+-    margin: 1rem 0 3rem;
+-    padding: clamp(3rem, 6vw, 6rem) 0;
+-    border-radius: 0;
+-    text-align: center;
+-
+-    // Extend the background to both viewport edges without widening the columns.
+-    box-shadow: 0 0 0 100vmax var(--blue-500);
+-    clip-path: inset(0 -100vmax);
+-
+-    blockquote p {
+-      max-width: 32ch;
+-      margin-inline: auto;
+-      font-size: clamp(1.75rem, 4vw, 4rem);
+-      letter-spacing: -0.035em;
+-      line-height: 1.1;
+-      text-wrap: balance;
+-    }
+-
+-    figcaption {
+-      justify-content: center;
+-      margin-top: 2rem;
+-    }
+-  }
+-
+   blockquote p + p {
+     margin-top: 1em;
