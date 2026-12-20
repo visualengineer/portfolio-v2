@@ -1093,10 +1093,6 @@ grid-row-gap: 0px;
     text-wrap: wrap;
   }
 
-  a:not(:hover, :focus-visible, :active) {
-    color: inherit;
-  }
-
   ol,
   ul {
     padding-inline-start: 1.5rem;
@@ -1279,10 +1275,6 @@ grid-row-gap: 0px;
     overflow-wrap: anywhere;
   }
 
-  a:not(:hover, :focus-visible, :active) {
-    color: inherit;
-  }
-
   ol,
   ul {
     padding-inline-start: 1.2em;
@@ -1367,6 +1359,17 @@ grid-row-gap: 0px;
         line-height: 1;
       }
     }
+  }
+}
+
+// Inline text links in both project role layouts.
+:is(.case-study-role, .project-role-two) a:not(.gen-btn, .disc-btn) {
+  color: inherit;
+  border-bottom: 1px dotted currentColor;
+  transition: color $hover-timing ease-in-out;
+
+  &:is(:hover, :focus-visible) {
+    color: var(--theme-role-heading);
   }
 }
 
