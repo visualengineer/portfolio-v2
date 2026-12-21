@@ -923,6 +923,40 @@ grid-row-gap: 0px;
     font-size: 1.75rem;
   }
 }
+
+
+.panel-text.quote > .quote-feedback-link,
+.pull-quote--band .quote-feedback-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding: 15px clamp(1rem, 4vw, 31px);
+  border: 1px solid var(--white-60);
+  background-color: transparent;
+  color: var(--white);
+  font: 1.2375rem/1.36 'Helvetica Neue', $font;
+
+  &::after {
+    content: '';
+    flex: none;
+    width: 1em;
+    height: 1em;
+    background-color: currentColor;
+    mask: url('../img/icons/sub-nav-arrow-r.svg') center / contain no-repeat;
+  }
+
+  &:hover {
+    background-color: var(--white);
+    color: var(--blue-500);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 4px;
+  }
+}
+
 //////////////////////////////////////////////////////////////////////////////////////////
 //////////////////////////////////////////////////////////////////////////////////////////
 //////////// S A Y   H E L L O   P A N E L  //////////////////////////////////////////////
@@ -1082,10 +1116,10 @@ grid-row-gap: 0px;
 
   // Let the shared project-role inline gutters align this panel with the hero text.
   padding-block: 2.5rem 3.125rem;
-  background: var(--role-mobile-background); // Previous dark-mode background: #302a46.
+  background: var(--role-background); // Previous dark-mode background: #302a46.
   color: var(--theme-role-body);
-  font-size: 1rem;
-  line-height: 1.1;
+  font-size: 1.2rem;//font-size: 1.0625rem; //font-size: 1.2rem;//font-size: 1rem;
+  //line-height: 1.1;
   letter-spacing: -0.01em;
 
   // Stack the overview on narrow screens and keep role and duration side by side.
@@ -1105,11 +1139,11 @@ grid-row-gap: 0px;
   h2,
   h3,
   dt {
-    margin: 0 0 0.3125rem;
+    margin: 0 0 0.2125rem;
     color: var(--theme-role-heading);
-    font-size: 1.0625rem;
+    //font-size: 1.0625rem;
     font-weight: 500;
-    line-height: 1.3;
+    //line-height: 1.3;
   }
 
   p {
@@ -1166,7 +1200,6 @@ grid-row-gap: 0px;
 
   @include respond(1000) {
     padding-block: 3.125rem 4.625rem;
-    background: var(--role-desktop-background); // Previously inherited var(--theme-bg-6) in light mode.
     font-size: 1.25rem;
 
     .project-role__content {

@@ -1,0 +1,65 @@
+--- a/dist/index.html
++++ b/dist/index.html
+@@ -229,13 +229,4 @@
+         </a>
+       </div>
+-      <figure class="pull-quote--band">
+-        <blockquote>
+-          <p>“He cares deeply about the work he does and the impact it has, and that really shows in the end product.”</p>
+-        </blockquote>
+-        <figcaption>
+-          <strong>Poppie Foakes</strong><br />Director of Product and Innovation, Retail Trust
+-          <div><a class="gen-btn quote-feedback-link" href="feedback.html">View all feedback</a></div>
+-        </figcaption>
+-      </figure>
+       <section class="sayhello" aria-labelledby="sayhello-title">
+         <div class="sayhello__portrait">
+--- a/scss/home.scss
++++ b/scss/home.scss
+@@ -339,36 +339,2 @@
+   }
+ }
+-
+-.pull-quote--band {
+-  padding: clamp(3rem, 6vw, 6rem) 1.5rem;
+-  background: var(--blue-500);
+-  color: var(--white);
+-  text-align: center;
+-
+-  blockquote p {
+-    max-width: 32ch;
+-    margin: 0 auto;
+-    color: inherit;
+-    font-size: clamp(1.75rem, 4vw, 4rem);
+-    font-weight: 500;
+-    letter-spacing: -0.035em;
+-    line-height: 1.1;
+-    text-wrap: balance;
+-  }
+-
+-  figcaption {
+-    margin-top: 2rem;
+-    font-size: 0.9375rem;
+-    line-height: 1.4;
+-    text-wrap: balance;
+-  }
+-
+-  strong {
+-    font-size: 1.0625rem;
+-    font-weight: 600;
+-  }
+-
+-  figcaption .quote-feedback-link {
+-    margin-top: 3.5rem;
+-  }
+-}
+--- a/scss/_client-pages.scss
++++ b/scss/_client-pages.scss
+@@ -926,6 +926,5 @@
+ 
+ 
+-.panel-text.quote > .quote-feedback-link,
+-.pull-quote--band .quote-feedback-link {
++.panel-text.quote > .quote-feedback-link {
+   display: inline-flex;
+   align-items: center;

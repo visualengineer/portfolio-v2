@@ -9,18 +9,10 @@ $blue-300-alpha-40: #2C06FF66;
     --black: #000000; 
     --warm-black: #0C0900;
     --charcoal: #333333;
-    --slate-charcoal: #373642;
-    --olive-grey: #5A5E57;
     --medium-grey: #808080;
     --muted-grey: #999999;
-    --silver-grey: #BBBBBB;
     --light-grey: #CCCCCC;
-    --dusty-taupe: #C9B5AC;
-    --dusty-pink: #D9C9CA;
     --sand: #DDD7BE;
-    --rose-mist: #F2E6E7;
-    --warm-white: #F7ECE9;
-    --off-white: #F7F7F7;
     --white: #{$white};
 
     // Blues, lightest to darkest by OKLab lightness.
@@ -30,15 +22,10 @@ $blue-300-alpha-40: #2C06FF66;
     --blue-400: #0000FF; // --pure-blue
     --blue-500: #1000DC; // --original-blue | Formerly --royal-blue: #2603D6, --brand-indigo: #3214D5
     --blue-600: #0B00CA; // Blue theme --theme-bg-5
-    --blue-650: #282857; // --slate-indigo
-    --blue-700: #01276E; // --navy
     --blue-800: #020683; // --deep-indigo
-    --blue-900: #161E36; // --midnight-blue
     --blue-950: #030038; // Blue theme --theme-lighter
 
-    // Teals and violets.
-    --deep-teal: #092A3B;
-    --muted-teal: #1B3D4B;
+    // Violets.
     --dark-lavender: #302A46;
     --muted-lavender: #473E6A;
     --violet-border: #5E41FD;
@@ -47,15 +34,12 @@ $blue-300-alpha-40: #2C06FF66;
     --soft-violet: #7D69F0;
     --role-tag-border: #A39EEE;
     --role-dark-text: #CCC5EF;
-    --role-mobile-background: #CCCEE4;
-    --role-desktop-background: #CCCFE6;
+    --role-background: #CCCFE6;
     --role-dark-heading: #E3DBFF;
     --pale-lavender: #EFEFFF;
 
     // Warm and status colours.
-    --dark-ochre: #3F3302;
     --success-green: #198754;
-    --deep-red: #D30505;
     --error-red: #DC3545;
     --red: #FF0000;
     --orange: #FF7109;
@@ -76,10 +60,27 @@ $blue-300-alpha-40: #2C06FF66;
     --blue-100-alpha-30: #{rgba(#275EFE, 0.3)};
     --blue-300-alpha-40: #{$blue-300-alpha-40};
     --blue-300-alpha-50: #{rgba(#2C06FF, 0.5)};
-    --olive-grey-25: #{rgba(#333934, 0.25)};
     --success-green-25: #{rgba(#198754, 0.25)};
     --success-green-90: #{rgba(#198754, 0.9)};
     --error-red-25: #{rgba(#DC3545, 0.25)};
+
+    // Client-specific colours.
+    --slate-charcoal: #373642; // Mill Hill Schools
+    --olive-grey: #5A5E57; // Alvie Health
+    --silver-grey: #BBBBBB; // Co:mix, Istesso
+    --dusty-taupe: #C9B5AC; // My Stylist
+    --dusty-pink: #D9C9CA; // Awake, Charterhouse Lagos, My Stylist, Personal Projects, Prominet
+    --rose-mist: #F2E6E7; // My Stylist
+    --warm-white: #F7ECE9; // My Stylist
+    --off-white: #F7F7F7; // Alvie Health, Awake, Charterhouse Lagos, Trinity London, Weconvene
+    --blue-650: #282857; // --slate-indigo | Veblen Wine, Weconvene
+    --blue-700: #01276E; // --navy | Charterhouse Lagos, Origami Energy, Prominet, Sarasin Partners
+    --blue-900: #161E36; // --midnight-blue | Mill Hill Schools
+    --deep-teal: #092A3B; // Istesso, Mill Hill Schools, My Stylist
+    --muted-teal: #1B3D4B; // Personal Projects
+    --dark-ochre: #3F3302; // Co:mix
+    --deep-red: #D30505; // Iksuda Therapeutics
+    --olive-grey-25: #{rgba(#333934, 0.25)}; // Alvie Health
 
     // Sign-off.
     --signoff-bg: #F3F1FF;
@@ -104,7 +105,7 @@ $blue-300-alpha-40: #2C06FF66;
     --theme-bg-3:#E6E5E5;      // --color-panel
     --theme-bg-4: initial; // Preserve the existing unset background.
     --theme-bg-5: #D9D6D6;
-    --theme-bg-6: var(--role-desktop-background); //#C0B5FF; //role only
+    --theme-bg-6: var(--role-background); //#C0B5FF; //role only
     --theme-lighter: #F5F5F5;
   }
   .theme-dark {
@@ -121,19 +122,9 @@ $blue-300-alpha-40: #2C06FF66;
     --theme-bg-6: #394206; //#15037A; //role only
     --theme-lighter: #272727; //XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
   } // goes in html tag on index page class="theme-light" //head of index page:
-
-  .theme-blue {
-    --theme-text-1:var(--white);
-    --theme-text-2:var(--black);
-    --theme-highlight:var(--yellow);
-    --theme-highlight-2: initial;
-    --theme-highlight-3:var(--yellow);
-    --theme-bg-1:var(--blue-300);       // --color-primary
-    --theme-bg-2: var(--blue-200);
-    --theme-bg-3: var(--blue-300);
-    --theme-bg-4: var(--blue-500);      // --color-panel
-    --theme-bg-5: var(--blue-600);
-    --theme-lighter: var(--blue-950);
-  }
 }
-
+// these are in _client-pages.scss:
+ // --theme-role-heading: var(--blue-500); //#e3dbff;
+ // --theme-role-body: var(--role-text); // #5147a5; Previous dark mode: #ccc5ef. #6f67e1;
+ // --theme-role-tag-text: var(--role-tag-text); // #4e418c; Previous dark mode: #e3dbff.
+ // --theme-role-tag-border: var(--role-tag-border);  // #7c70c2; Previous dark mode: #9c8ed4.
