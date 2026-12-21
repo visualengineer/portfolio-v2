@@ -46,7 +46,6 @@
   //background-color: red;
 }
 
-.hero-text,
 .wrapper > .hero-img:first-child {
   margin: 7rem auto 0;
 
@@ -69,54 +68,55 @@
   }
 }
 
+// Shared case study content width and spacing.
 .hero-text,
 .panel-text,
-.case-study-role {
-  --case-text-gutter: 1.3rem;
-  --case-text-start: 0px;
-  --case-text-end: 0px;
+.case-study-role,
+.project-role-two {
+  margin: 0 auto;
+  padding-block: clamp(2rem, 4vw, 3.875rem);
+  padding-inline: max(1.3rem, calc((100% - 70.5rem) / 2));
 
-  @include respond(500) {
-    --case-text-gutter: 2.45rem;
+  @include respond(666) {
+    padding-inline: max(2.45rem, calc((100% - 70.5rem) / 2));
   }
 
   @include respond(1000) {
-    --case-text-gutter: 2.5rem;
-    --case-text-end: 15vw;
-  }
-
-  @include respond(1300) {
-    --case-text-start: 0.5rem;
-    --case-text-end: 10rem;
-  }
-
-  @include respond(1500) {
-    --case-text-start: 14vw;
-    --case-text-end: 14vw;
-  }
-
-  @include respond(2016) {
-    --case-text-gutter: 22rem;
-    --case-text-start: 0px;
-    --case-text-end: 0px;
+    padding-inline: max(2.7rem, calc((100% - 70.5rem) / 2));
   }
 }
 
 .hero-text {
-  padding-inline: var(--case-text-gutter);
-  margin-inline: var(--case-text-start) var(--case-text-end);
+  margin-top: 7rem;
+  background: var(--theme-bg-3);
+  color: var(--theme-text-1);
 
-  @include respond(500) {
-    font-size: 75%;
+  h1 {
+    margin: 0 0 0.625rem;
+    font-size: clamp(1.6rem, 2vw, 2.042rem);
+    line-height: 1.3;
+    font-weight: 510;
   }
 
-  @include respond(1000) {
-    font-size: 100%;
+  h2,
+  p:not(.asterisk) {
+    margin: 0;
+    font-size: clamp(1.5rem, 2vw, 2.074rem);
+    line-height: 1.05;
+    font-weight: 275;
+    text-wrap: wrap;
   }
 
-  @include respond(2016) {
-    margin: 9.5vh auto 0;
-    padding-block: 10rem 1rem;
+  h1 strong {
+    font-weight: inherit;
+  }
+
+  @include respond(666) {
+    margin-top: 5rem;
+  }
+
+  @include respond(1300) {
+    margin-top: 6.2rem;
   }
 }
 
@@ -703,33 +703,14 @@ grid-row-gap: 0px;
   @include shadow;
 }
 
-.panel-text,
-.case-study-role {
-  padding-inline: calc(var(--case-text-gutter) + var(--case-text-start))
-    calc(var(--case-text-gutter) + var(--case-text-end));
-
-  @include respond(2016) {
-    margin-inline: auto;
-    max-width: 1920px;
-  }
-}
-
 .panel-text {
-  padding-block: 1.5rem 2rem;
-
   @include respond(500) {
     font-size: 75%;
-    padding-block: 2.5rem 3rem;
   }
   @include respond(1000) {
     font-size: 100%;
-    padding-block: calc(6vh - 1rem) 6vw;
-  }
-  @include respond(1500) {
-    padding-block: calc(7vh - 1rem) 5vw;
   }
   @include respond(2016) {
-    padding-block: 3rem 4rem;
     background: var(--theme-bg-3);
   }
 }
@@ -1101,12 +1082,6 @@ grid-row-gap: 0px;
 //   color: inherit; //ensure role links are the same colour as text
 // }
 
-// Keep bottom spacing inside the case study header.
-.work-item .hero-text {
-  margin-block-end: 0;
-  padding-block-end: clamp(1.5rem, 4vw, 4rem);
-}
-
 // Shared case study role panel.
 .case-study-role {
   --theme-role-heading: var(--blue-500); //#e3dbff;
@@ -1154,10 +1129,6 @@ grid-row-gap: 0px;
     text-wrap: wrap;
   }
 
-  a:not(:hover, :focus-visible, :active) {
-    color: inherit;
-  }
-
   ol,
   ul {
     padding-inline-start: 1.5rem;
@@ -1200,6 +1171,7 @@ grid-row-gap: 0px;
 
   @include respond(1000) {
     padding-block: 3.125rem 4.625rem;
+    background: var(--role-desktop-background); // Previously inherited var(--theme-bg-6) in light mode.
     font-size: 1.25rem;
 
     .project-role__content {
@@ -1276,6 +1248,204 @@ grid-row-gap: 0px;
     .project-role__palette-toggle:is(:hover, :focus-visible) {
       color: var(--role-dark-heading);
     }
+  }
+}
+
+// Alvie Health role layout.
+.project-role-two {
+  --theme-role-heading: var(--role-text);
+  --theme-role-body: var(--role-text);
+  --theme-role-tag-text: var(--role-tag-text);
+  --theme-role-tag-border: var(--role-tag-border);
+  --role-skills-background: #c0bfe1;
+  --role-skills-border: #b6b5d5;
+  --role-skills-shadow: #625acd1a;
+
+  background: var(--role-desktop-background);
+  color: var(--theme-role-body);
+  font-size: 1.2rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+
+  .project-role__content,
+  .project-role__overview,
+  .project-role__details {
+    display: grid;
+    align-items: start;
+    gap: 2.25rem;
+    min-width: 0;
+  }
+
+  .project-role__content {
+    padding-bottom: clamp(2rem, 5vw, 3.75rem);
+    border-bottom: 1px solid var(--theme-role-tag-border);
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1rem;
+    margin: 0;
+  }
+
+  h2,
+  h3,
+  dt {
+    margin: 0 0 0.4375rem;
+    color: var(--theme-role-heading);
+    font-size: inherit;
+    font-weight: 590;
+    line-height: 1.2;
+    text-wrap: wrap;
+  }
+
+  p,
+  ul,
+  ol,
+  dd {
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
+    font-weight: 400;
+    line-height: inherit;
+    text-wrap: wrap;
+    overflow-wrap: anywhere;
+  }
+
+  ol,
+  ul {
+    padding-inline-start: 1.2em;
+  }
+
+  ol {
+    list-style: decimal;
+  }
+
+  ul {
+    list-style: disc;
+  }
+
+  li + li {
+    margin-block-start: 0.4375rem;
+  }
+
+  .project-role__skills {
+    padding: 1.875rem 1.25rem 2.1875rem;
+    border: 1px solid var(--role-skills-border);
+    border-radius: 0.625rem;
+    background: var(--role-skills-background);
+    box-shadow: -5px 5px 10px var(--role-skills-shadow);
+
+    h3 {
+      color: var(--theme-role-tag-text);
+    }
+
+    ul {
+      padding: 0.3125rem 0 0;
+      list-style: none;
+      font-size: 1.125rem;
+      line-height: 1.15;
+    }
+
+    li {
+      break-inside: avoid;
+      margin: 0 0 0.625rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .project-role__palette-toggle {
+    display: none;
+  }
+
+  @include respond(666) {
+    dl {
+      grid-template-columns: 1fr;
+    }
+
+    .project-role__overview {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2rem;
+    }
+
+    .project-role__skills ul {
+      columns: 2;
+      column-gap: 2rem;
+    }
+  }
+
+  @include respond(1000) {
+    .project-role__content {
+      grid-template-columns: minmax(0, 1fr) clamp(14.5rem, 21vw, 16.875rem);
+      gap: clamp(2rem, 3vw, 3.125rem);
+    }
+
+    .project-role__overview {
+      padding-top: 1.875rem;
+      gap: clamp(2rem, 3vw, 3.125rem);
+    }
+
+    .project-role__skills {
+      padding-top: calc(1.875rem - 1px);
+
+      ul {
+        columns: 1;
+        line-height: 1;
+      }
+    }
+  }
+}
+
+// Inline text links in both project role layouts.
+:is(.case-study-role, .project-role-two) a:not(.gen-btn, .disc-btn) {
+  color: inherit;
+  border-bottom: 1px dotted currentColor;
+  transition: color $hover-timing ease-in-out;
+
+  &:is(:hover, :focus-visible) {
+    color: var(--theme-role-heading);
+  }
+}
+
+// Retain the existing dark theme and Alvie's optional lavender palette.
+.theme-dark .project-role-two {
+  --theme-role-heading: var(--theme-highlight);
+  --theme-role-body: color-mix(in srgb, var(--theme-highlight) 65%, transparent);
+  --theme-role-tag-text: var(--theme-role-body);
+  --theme-role-tag-border: color-mix(in srgb, var(--theme-highlight) 10%, transparent);
+  --role-skills-background: color-mix(in srgb, var(--theme-bg-6) 90%, var(--black));
+  --role-skills-border: var(--theme-role-tag-border);
+  --role-skills-shadow: var(--black-10);
+
+  background: var(--theme-bg-6);
+
+  .project-role__palette-toggle {
+    display: block;
+    margin: 0.75rem 0 0 auto;
+    border: 1px solid var(--theme-role-tag-border);
+    background: transparent;
+    color: var(--theme-role-body);
+    font-size: 0.8125rem;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentColor;
+      color: var(--theme-role-heading);
+    }
+  }
+
+  &:has(.project-role__palette-toggle[aria-pressed='true']) {
+    --theme-role-heading: var(--role-dark-heading);
+    --theme-role-body: var(--role-dark-text);
+    --theme-role-tag-text: var(--role-dark-heading);
+    --theme-role-tag-border: var(--muted-lavender);
+    --role-skills-background: color-mix(in srgb, var(--dark-lavender) 86%, var(--white));
+
+    background: var(--dark-lavender);
   }
 }
 

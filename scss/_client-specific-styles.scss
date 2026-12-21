@@ -2,6 +2,12 @@
 
 // Case study overrides. Each scope matches the project class on the page body.
 
+@media (max-width: 768px) {
+  .project--ampere-analysis .hero-img .player-video {
+    aspect-ratio: 1;
+  }
+}
+
 .project--perfectly-watered-garden .garden-gallery {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
