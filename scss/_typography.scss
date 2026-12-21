@@ -535,7 +535,8 @@ input[type='text'] + label {
 // Buttons, project navigation and sign-offs
 
 a.disc-btn,
-.tags > span.disc-btn {
+.tags > span.disc-btn,
+.tags > li.disc-btn {
   font-size: 0.875rem;
   border: 1px solid  var(--theme-bg-5);
   text-decoration: none;

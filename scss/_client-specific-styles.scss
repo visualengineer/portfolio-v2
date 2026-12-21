@@ -280,6 +280,59 @@
   background-color: var(--blue-700);
 }
 
+.project--city-spare-space .suitcase-animation {
+  &__artwork,
+  &__artwork img {
+    display: block;
+    width: 100%;
+    height: clamp(360px, 45vw, 540px);
+  }
+
+  &__replay {
+    position: absolute;
+    inset-inline-end: $me;
+    inset-block-end: $me;
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s;
+
+    &:is(:hover, :active, :focus-visible) {
+      circle {
+        fill: #E90200;
+        stroke: #E90200;
+      }
+
+      path {
+        stroke: var(--white);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--black);
+      outline-offset: 3px;
+    }
+  }
+
+  &.is-finished .suitcase-animation__replay {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .suitcase-animation__replay {
+      display: none;
+    }
+  }
+}
+
 .project--city-spare-space .speed-unit {
   font-size: 80%;
   vertical-align: top;

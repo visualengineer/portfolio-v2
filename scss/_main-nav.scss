@@ -5,7 +5,7 @@ nav {
   position: fixed;
   display: flex;
   flex-wrap: wrap;
-  height: 6.5rem;
+  height: $mobile-nav-height;
   max-height: 6.5rem;
   width: 100%;
   padding: 1rem 1.3rem;
@@ -43,8 +43,10 @@ nav > div {
 .james {
   flex-basis: 100%;
   font-weight: 500;
+  margin-top: 0.25rem;
 
   @include respond(666) {
+    margin-top: 0;
     flex: 30;
     padding-left: 3.4vw;
   }
@@ -62,6 +64,7 @@ nav > div {
   display: flex;
   flex-basis: 100%;
   gap: 0.65rem;
+  font-weight: 350;
   min-width: 0;
   overflow-x: auto;
   white-space: nowrap;
@@ -85,7 +88,7 @@ a.current {
 .nav-theme-toggle {
   --theme-icon: url('../img/icons/theme-sun.svg');
   position: absolute;
-  inset-block-start: 0.45rem;
+  inset-block-start: 0.7rem;
   inset-inline-end: 1.1rem;
   display: grid;
   place-items: center;

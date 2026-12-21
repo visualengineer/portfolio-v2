@@ -49,6 +49,10 @@
 .wrapper > .hero-img:first-child {
   margin: 7rem auto 0;
 
+  @media (width < 666px) {
+    margin-top: $mobile-nav-height;
+  }
+
   @include respond(1000) {
     margin-bottom: 5vw;
   }
@@ -75,7 +79,7 @@
 .project-role-two {
   margin: 0 auto;
   padding-block: clamp(2rem, 4vw, 3.875rem);
-  padding-inline: max(1.3rem, calc((100% - 70.5rem) / 2));
+  padding-inline: max(1.4rem, calc((100% - 70.5rem) / 2));
 
   @include respond(666) {
     padding-inline: max(2.45rem, calc((100% - 70.5rem) / 2));
@@ -87,7 +91,7 @@
 }
 
 .hero-text {
-  margin-top: 7rem;
+  margin-top: $mobile-nav-height;
   background: var(--theme-bg-3);
   color: var(--theme-text-1);
 
@@ -1082,56 +1086,51 @@ grid-row-gap: 0px;
 //   color: inherit; //ensure role links are the same colour as text
 // }
 
-// Shared case study role panel.
-.case-study-role {
-  --theme-role-heading: var(--blue-500); //#e3dbff;
-  --theme-role-body: var(--role-text); // #5147a5; Previous dark mode: #ccc5ef. #6f67e1;
-  --theme-role-tag-text: var(--role-tag-text); // #4e418c; Previous dark mode: #e3dbff.
-  --theme-role-tag-border: var(--role-tag-border);  // #7c70c2; Previous dark mode: #9c8ed4.
+// Shared typography for both case study role layouts.
+.case-study-role,
+.project-role-two {
+  --theme-role-body: var(--role-text);
+  --theme-role-tag-text: var(--role-tag-text);
+  --theme-role-tag-border: var(--role-tag-border);
 
-  // Let the shared project-role inline gutters align this panel with the hero text.
-  padding-block: 2.5rem 3.125rem;
-  background: var(--role-background); // Previous dark-mode background: #302a46.
+  background: var(--role-background);
   color: var(--theme-role-body);
-  font-size: 1.2rem;//font-size: 1.0625rem; //font-size: 1.2rem;//font-size: 1rem;
-  //line-height: 1.1;
+  font-size: 1.3rem;
+  line-height: 1.25;
   letter-spacing: -0.01em;
 
-  // Stack the overview on narrow screens and keep role and duration side by side.
-  .project-role__content,
-  .project-role__overview,
-  .project-role__details {
-    display: grid;
-    gap: 1.5rem;
-  }
-
-  dl {
-    display: grid;
-    grid-template-columns: fit-content(60%) minmax(0, 1fr);
-    gap: 2rem;
+  @include respond(1000) {
+    font-size: 1.2rem;
+    line-height: 1.2;
   }
 
   h2,
   h3,
   dt {
-    margin: 0 0 0.2125rem;
+    margin: 0 0 0.3125rem;
     color: var(--theme-role-heading);
-    //font-size: 1.0625rem;
-    font-weight: 500;
-    //line-height: 1.3;
+    font-size: 1.2rem;
+    font-weight: 590;
+    line-height: 1.2;
+    text-wrap: wrap;
   }
 
-  p {
+  p,
+  ul,
+  ol,
+  dd {
     margin: 0;
     color: inherit;
     font-size: inherit;
+    font-weight: 350;
     line-height: inherit;
     text-wrap: wrap;
+    overflow-wrap: anywhere;
   }
 
   ol,
   ul {
-    padding-inline-start: 1.5rem;
+    padding-inline-start: 1.2em;
   }
 
   ol {
@@ -1139,15 +1138,34 @@ grid-row-gap: 0px;
   }
 
   ul {
-    color: inherit;
-    font-size: inherit;
-    line-height: inherit;
     list-style: disc;
-    margin: 0;
   }
 
   li + li {
-    margin-block-start: 0.3125rem;
+    margin-block-start: 0.4375rem;
+  }
+
+  .project-role__content {
+    padding-bottom: clamp(2rem, 5vw, 3.75rem);
+    border-bottom: 1px solid var(--theme-role-tag-border);
+  }
+
+  .project-role__palette-toggle {
+    display: none;
+  }
+}
+
+// Shared case study role panel.
+.case-study-role {
+  --theme-role-heading: var(--blue-500); //#e3dbff;
+  padding-block: 2.5rem 3.125rem;
+
+  // Stack the overview on narrow screens.
+  .project-role__content,
+  .project-role__overview,
+  .project-role__details {
+    display: grid;
+    gap: 1.5rem;
   }
 
   // Reuse the case-study pills with a lavender palette and even wrapping gaps.
@@ -1156,6 +1174,8 @@ grid-row-gap: 0px;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin: 0.625rem 0 0;
+    padding: 0;
+    list-style: none;
 
     > .disc-btn {
       margin: 0;
@@ -1165,14 +1185,8 @@ grid-row-gap: 0px;
     }
   }
 
-  .project-role__palette-toggle {
-    display: none;
-  }
-
   @include respond(1000) {
     padding-block: 3.125rem 4.625rem;
-    background: var(--role-desktop-background); // Previously inherited var(--theme-bg-6) in light mode.
-    font-size: 1.25rem;
 
     .project-role__content {
       gap: 2.5rem;
@@ -1186,19 +1200,6 @@ grid-row-gap: 0px;
     .project-role__details {
       align-content: start;
       gap: 1.25rem;
-    }
-
-    h2,
-    h3,
-    dt,
-    dd {
-      font-size: 1.125rem;
-      line-height: 1.05;
-    }
-
-    ol,
-    ul {
-      padding-inline-start: 1.875rem;
     }
 
     .tags {
@@ -1254,18 +1255,9 @@ grid-row-gap: 0px;
 // Alvie Health role layout.
 .project-role-two {
   --theme-role-heading: var(--role-text);
-  --theme-role-body: var(--role-text);
-  --theme-role-tag-text: var(--role-tag-text);
-  --theme-role-tag-border: var(--role-tag-border);
   --role-skills-background: #c0bfe1;
   --role-skills-border: #b6b5d5;
   --role-skills-shadow: #625acd1a;
-
-  background: var(--role-desktop-background);
-  color: var(--theme-role-body);
-  font-size: 1.2rem;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
 
   .project-role__content,
   .project-role__overview,
@@ -1274,59 +1266,6 @@ grid-row-gap: 0px;
     align-items: start;
     gap: 2.25rem;
     min-width: 0;
-  }
-
-  .project-role__content {
-    padding-bottom: clamp(2rem, 5vw, 3.75rem);
-    border-bottom: 1px solid var(--theme-role-tag-border);
-  }
-
-  dl {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 1rem;
-    margin: 0;
-  }
-
-  h2,
-  h3,
-  dt {
-    margin: 0 0 0.4375rem;
-    color: var(--theme-role-heading);
-    font-size: inherit;
-    font-weight: 590;
-    line-height: 1.2;
-    text-wrap: wrap;
-  }
-
-  p,
-  ul,
-  ol,
-  dd {
-    margin: 0;
-    color: inherit;
-    font-size: inherit;
-    font-weight: 400;
-    line-height: inherit;
-    text-wrap: wrap;
-    overflow-wrap: anywhere;
-  }
-
-  ol,
-  ul {
-    padding-inline-start: 1.2em;
-  }
-
-  ol {
-    list-style: decimal;
-  }
-
-  ul {
-    list-style: disc;
-  }
-
-  li + li {
-    margin-block-start: 0.4375rem;
   }
 
   .project-role__skills {
@@ -1357,15 +1296,7 @@ grid-row-gap: 0px;
     }
   }
 
-  .project-role__palette-toggle {
-    display: none;
-  }
-
   @include respond(666) {
-    dl {
-      grid-template-columns: 1fr;
-    }
-
     .project-role__overview {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 2rem;
