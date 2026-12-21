@@ -1128,6 +1128,11 @@ grid-row-gap: 0px;
     overflow-wrap: anywhere;
   }
 
+  p,
+  dd {
+    text-wrap: balance;
+  }
+
   ol,
   ul {
     padding-inline-start: 1.2em;

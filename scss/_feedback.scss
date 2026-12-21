@@ -4,6 +4,10 @@
 .work-item .comments-page {
   max-width: 1600px;
   padding: 8rem clamp(1.3rem, 4.5vw, 4.5rem) 0;
+
+  @media (1500px <= width <= 1600px) {
+    padding-inline: 3.125rem 3.675rem;
+  }
 }
 
 .comments-heading {
@@ -21,8 +25,9 @@
     column-count: 2;
   }
 
-  @include respond(1666) {
+  @include respond(1500) {
     column-count: 3;
+    column-gap: clamp(1.75rem, 4.5vw, 5rem);
   }
 
   .testimonial {
