@@ -190,8 +190,97 @@
   margin: auto;
 } 
 
+// Trinity branding transition, with the Figma artwork on separate composited layers.
+.trinity-home-animation {
+  position: relative;
+  display: block;
+  width: 580px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--black);
+  -webkit-transform-style: flat;
+  transform-style: flat;
+
+  .masonry-item & img {
+    position: absolute;
+    left: 0;
+    max-width: none;
+    height: auto;
+    transition: none;
+    pointer-events: none;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+
+  &__current {
+    top: 26.491592%;
+    width: 86.380627%;
+    transform: translate3d(6.727922%, 0, 0);
+  }
+
+  &__previous {
+    top: 30.913880%;
+    width: 146.867356%;
+    opacity: 0.8;
+    transform: translate3d(-102.340904%, 0, 0);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    &__current {
+      opacity: 0;
+    }
+
+    &__previous {
+      transform: translate3d(68.693844%, 0, 0);
+    }
+
+    .masonry-item.appear & {
+      .trinity-home-animation__current {
+        will-change: opacity;
+        animation: trinity-home-current 40.5s linear both infinite;
+      }
+
+      .trinity-home-animation__previous {
+        will-change: transform;
+        animation: trinity-home-previous 40.5s linear both infinite;
+      }
+    }
+  }
+}
+
+@keyframes trinity-home-current {
+  0% {
+    opacity: 0;
+  }
+  9.876543%,
+  98.765432% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes trinity-home-previous {
+  0% {
+    opacity: 0;
+    transform: translate3d(68.693844%, 0, 0);
+  }
+  9.876543% {
+    opacity: 0.8;
+    transform: translate3d(0.279945%, 0, 0);
+  }
+  24.691358%,
+  100% {
+    opacity: 0.8;
+    transform: translate3d(-102.340904%, 0, 0);
+  }
+}
+
 // height on container auto? fixed????!?!?
-.masonry-item img {
+.masonry-item img,
+.my-stylist-animation {
   @include respond(1300) {
     transition: transform 0.5s ease;
   }
@@ -235,7 +324,12 @@
   //outline: 1px solid #fff;
 }
 
-.masonry-item:hover img {
+.my-stylist-animation {
+  pointer-events: none;
+}
+
+.masonry-item:hover img:not(.trinity-home-animation__current, .trinity-home-animation__previous),
+.masonry-item:hover .my-stylist-animation {
   @include respond(1300) {
     transform: scale(1.1); ///////GOOD ///////
     backface-visibility: hidden; /* Remove Image flickering on hover */ ///////GOOD ///////

@@ -151,11 +151,25 @@
           </div>
 
           <div class="masonry-item fade-in">
-            <a href="work/my-stylist/">
+            <a href="work/my-stylist/" aria-label="My Stylist - Brand and UI/UX design">
+              <!-- Original static thumbnail
               <picture>
                 <source srcset="img/home/my-stylist@2x.avif" type="image/avif">
                 <img src="img/home/my-stylist@2x.jpg" width="580" height="767" alt="My Stylist - Brand and UI/UX design" title="My Stylist - Brand and UI/UX design" class="masonry-content" />
               </picture>
+              -->
+              <video
+                class="masonry-content my-stylist-animation"
+                width="580"
+                height="767"
+                poster="img/home/my-stylist@2x.jpg"
+                data-video-src="video/my-stylist-homepage.mp4"
+                preload="none"
+                muted
+                loop
+                playsinline
+                aria-hidden="true"
+              ></video>
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Web app</span>
           </div>
@@ -169,21 +183,45 @@
 
           <div class="masonry-item fade-in">
             <a href="work/awake/">
-              <img src="img/home/awake-logo.svg" width="580" height="573" alt="Awake logo" title="Veblen Wine - Brand, print and marketing" class="masonry-content" />
+              <img
+                src="img/home/awake-logo.svg"
+                data-animation-src="img/home/awake-logo-breathe-strokes.svg"
+                width="580"
+                height="573"
+                alt="Awake logo"
+                title="Awake - Brand and UI/UX design"
+                class="masonry-content"
+              />
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; <span class="quotemark"></span> - <strong>Being polished</strong></span>
           </div>
 
           <div class="masonry-item fade-in">
-            <a href="work/trinity-london/">
-              <img src="img/home/trinity.png" width="1160" height="1160" alt="Trinity - Brand and UI/UX design" title="Trinity - Brand and UI/UX design" class="masonry-content" />
+            <a href="work/city-spare-space/">
+              <!-- Original static thumbnail
+              <img src="img/home/city-spare-space@2x.png" width="580" height="580" alt="City Spare Space" class="masonry-content" />
+              -->
+              <img
+                src="img/home/city-spare-space@2x.png"
+                data-animation-src="img/home/city-spare-space-animation.svg"
+                width="580"
+                height="580"
+                alt="City Spare Space — animated smiling suitcase brand identity"
+                class="masonry-content"
+              />
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
 
           <div class="masonry-item fade-in">
-            <a href="work/city-spare-space/">
-              <img src="img/home/city-spare-space@2x.png" width="580" height="580" alt="City Spare Space" class="masonry-content" />
+            <a href="work/trinity-london/">
+              <img src="img/home/trinity.png" width="1160" height="1160" alt="Trinity - Brand and UI/UX design" title="Trinity - Brand and UI/UX design" class="masonry-content" />
+              <!-- Animated Trinity thumbnail
+              <div class="masonry-content trinity-home-animation" role="img" aria-label="Trinity London — brand identity evolution">
+                <img class="trinity-home-animation__current" src="img/home/trinity-wordmark.svg" alt="" />
+                <img class="trinity-home-animation__previous" src="img/home/trinity-previous-wordmark.svg" alt="" />
+              </div>
+              -->
             </a>
             <span class="info">Strategy &middot; Brand &middot; UI/UX &middot; Print &middot; <span class="quotemark"></span></span>
           </div>
@@ -363,6 +401,60 @@
         });
 
       */
+    </script>
+    <script nonce="rAnd0mNo">
+      (() => {
+        const thumbnails = document.querySelectorAll('[data-animation-src]');
+        if (!thumbnails.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const play = (thumbnail) => {
+          thumbnail.src = thumbnail.dataset.animationSrc;
+        };
+
+        if (!('IntersectionObserver' in window)) {
+          thumbnails.forEach(play);
+          return;
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              observer.unobserve(entry.target);
+              play(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+
+        thumbnails.forEach((thumbnail) => observer.observe(thumbnail));
+      })();
+    </script>
+    <script nonce="rAnd0mNo">
+      (() => {
+        const video = document.querySelector('.my-stylist-animation');
+        if (!video || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const play = () => {
+          video.src = video.dataset.videoSrc;
+          video.play().catch(() => {
+            video.removeAttribute('src');
+            video.load();
+          });
+        };
+
+        if (!('IntersectionObserver' in window)) {
+          play();
+          return;
+        }
+
+        const observer = new IntersectionObserver(([entry]) => {
+          if (entry.isIntersecting) {
+            observer.disconnect();
+            play();
+          }
+        }, { threshold: 0.15 });
+
+        observer.observe(video);
+      })();
     </script>
     <script src="js/main.min.js" nonce="rAnd0mNo"></script>
 
